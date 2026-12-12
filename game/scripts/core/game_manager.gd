@@ -54,8 +54,7 @@ func enter_level(level_id: StringName, checkpoint: String = "") -> void:
 	pending_checkpoint = checkpoint
 	ProgressionManager.state["current_level"] = String(level_id)
 	ProgressionManager.state["current_world"] = String(info.get("world", ""))
-	if checkpoint == "" or String(level_id) != str(ProgressionManager.state.get("current_level", "")):
-		ProgressionManager.state["current_checkpoint"] = checkpoint
+	ProgressionManager.state["current_checkpoint"] = checkpoint
 	SceneManager.change_scene(info["scene"])
 
 

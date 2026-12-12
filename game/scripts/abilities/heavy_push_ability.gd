@@ -31,4 +31,4 @@ func tick(delta: float) -> void:
 
 
 func hud_hint() -> String:
-	return tr("HINT_PUSH") if character.pushing else ""
+	return tr("HINT_PUSH_HUD") if character.pushing else ""

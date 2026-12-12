@@ -625,12 +625,14 @@ def build_defko():
         parts.append(sphere((0.085 * sx, -0.272, 1.4), 0.009, (1, 1, 1), white, "head"))
         parts.append(sphere((0.1 * sx, -0.222, 1.457), 0.064, (1.02, 0.6, 0.22), skin, "lid." + ("L" if sx > 0 else "R")))
         # Friendly raised brows (angled up toward the middle-top: happy, not angry)
-        parts.append(rbox((0.11 * sx, -0.235, 1.5), (0.1, 0.025, 0.028), brow, "head", bevel=0.01, rot=(0, math.radians(10 * sx), 0)))
+        parts.append(rbox((0.11 * sx, -0.228, 1.535), (0.1, 0.025, 0.026), brow, "head", bevel=0.01, rot=(0, math.radians(-14 * sx), 0)))
         parts.append(sphere((0.17 * sx, -0.2, 1.24), 0.045, (1, 0.4, 0.7), cheek, "head"))
     # Big friendly open smile: dark mouth + teeth + tongue (on jaw).
-    parts.append(sphere((0, -0.225, 1.2), 0.11, (1.25, 0.45, 0.42), mouth, "jaw"))
-    parts.append(rbox((0, -0.27, 1.225), (0.17, 0.02, 0.03), teeth, "jaw", bevel=0.008))
-    parts.append(sphere((0, -0.255, 1.175), 0.05, (1.2, 0.5, 0.35), tongue, "jaw"))
+    # Wide upturned "D" smile: dark open mouth (lower half-ellipse), teeth on top, tongue.
+    parts.append(smile((0, -0.252, 1.235), 0.115, 0.02, mouth, "jaw", thickness=0.03, curve=0.75, arc=170))
+    parts.append(sphere((0, -0.238, 1.2), 0.085, (1.15, 0.35, 0.42), mouth, "jaw"))
+    parts.append(rbox((0, -0.262, 1.228), (0.15, 0.02, 0.022), teeth, "jaw", bevel=0.008))
+    parts.append(sphere((0, -0.262, 1.183), 0.04, (1.2, 0.4, 0.4), tongue, "jaw"))
     # Backwards red cap
     parts.append(sphere((0, 0.0, 1.47), 0.262, (1.04, 1.04, 0.62), cap, "cap"))
     parts.append(cyl((0, 0.27, 1.45), 0.15, 0.025, cap_d, "cap", rot=(math.radians(-8), 0, 0), scale=(1.2, 0.9, 1)))
@@ -720,7 +722,7 @@ def render_previews(cid, arm, body):
     scn.render.film_transparent = True
     scn.render.resolution_x = 512
     scn.render.resolution_y = 512
-    h = max(v.co.z for v in body.data.vertices)
+    h = max((body.matrix_world @ v.co).z for v in body.data.vertices)
     cam_data = bpy.data.cameras.new("Cam")
     cam = bpy.data.objects.new("Cam", cam_data)
     scn.collection.objects.link(cam)
@@ -732,17 +734,17 @@ def render_previews(cid, arm, body):
     # Portrait (head close-up, idle pose)
     arm.animation_data.action = bpy.data.actions["idle"]
     scn.frame_set(1)
-    head_z = h * 0.78
+    head_z = h * 0.8
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = h * 0.55
-    cam.location = (0.45, -2.2, head_z + 0.05)
+    cam_data.ortho_scale = h * 0.62
+    cam.location = (0.42, -2.2, head_z)
     cam.rotation_euler = (math.radians(90), 0, math.radians(11))
     scn.render.filepath = os.path.join(icons, "portrait_%s.png" % cid)
     bpy.ops.render.render(write_still=True)
     # Pose sheet frames
-    cam_data.ortho_scale = h * 1.35
-    cam.location = (1.6, -2.6, h * 0.5)
-    cam.rotation_euler = (math.radians(88), 0, math.radians(32))
+    cam_data.ortho_scale = h * 1.6
+    cam.location = (1.4, -2.3, h * 0.55)
+    cam.rotation_euler = (math.radians(90), 0, math.radians(31))
     poses = ["idle", "run", "jump_apex", "fall", "celebrate", "wave", "carry_idle", "attack"]
     poses += ["double_jump", "grapple_travel", "crawl", "air_dash"] if cid == "caki" else ["slam_descent", "charge", "heavy_push", "companion_launch"]
     tiles = []

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w3/w3_challenge.gd" id="1"]
+
+[node name="W3_CHALLENGE" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w3_challenge"
+theme_id = &"gravity"
+kill_y = -16.0

@@ -42,6 +42,7 @@ var _look_ahead: Vector3 = Vector3.ZERO
 func _ready() -> void:
 	top_level = true
 	process_priority = 50
+	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	spring = SpringArm3D.new()
 	spring.collision_mask = GameCharacter.LAYER_WORLD
 	var sph := SphereShape3D.new()

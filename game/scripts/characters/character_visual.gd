@@ -144,7 +144,7 @@ func _space(points: Array) -> AnimationNodeBlendSpace1D:
 	bs.max_space = 20.0
 	bs.sync = true
 	for p: Array in points:
-		bs.add_blend_point(_anim_node(p[0]), float(p[1]))
+		bs.add_blend_point(_anim_node(p[0]), float(p[1]), -1, StringName(str(p[0])))
 	return bs
 
 

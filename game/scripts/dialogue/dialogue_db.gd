@@ -76,7 +76,22 @@ const CONVERSATIONS: Dictionary = {
 }
 
 
+## Segments of longer conversations used by cinematics: id -> [base, first, last] (1-based).
+const SEGMENTS: Dictionary = {
+	&"intro_01_02": [&"intro", 1, 2],
+	&"intro_03": [&"intro", 3, 3],
+	&"intro_04_08": [&"intro", 4, 8],
+	&"intro_09": [&"intro", 9, 9],
+	&"ending_01_02": [&"ending", 1, 2],
+	&"ending_03_06": [&"ending", 3, 6],
+	&"ending_07": [&"ending", 7, 7],
+}
+
+
 static func get_lines(id: StringName) -> Array:
+	if SEGMENTS.has(id):
+		var seg: Array = SEGMENTS[id]
+		return get_lines(seg[0]).slice(int(seg[1]) - 1, int(seg[2]))
 	if not CONVERSATIONS.has(id):
 		return []
 	var out: Array = []

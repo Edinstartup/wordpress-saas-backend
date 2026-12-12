@@ -7,6 +7,10 @@ extends Area3D
 @export var shallow: Color = Color(0.37, 0.78, 0.9, 0.7)
 @export var deep: Color = Color(0.12, 0.45, 0.7, 0.9)
 @export var damaging: bool = false
+## Water-level puzzles: height when powered (negative = unused).
+@export var raised_height: float = -1.0
+@export var raise_time: float = 2.5
+var _base_height: float = 0.0
 
 var surface_y: float = 0.0
 var _mesh: MeshInstance3D
@@ -35,6 +39,7 @@ func _ready() -> void:
 	_mesh.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(_mesh)
 	set_height(size.y)
+	_base_height = size.y
 	body_entered.connect(_on_enter)
 	body_exited.connect(_on_exit)
 
@@ -46,6 +51,12 @@ func set_height(h: float) -> void:
 	_shape.position.y = size.y * 0.5
 	_mesh.position.y = size.y
 	surface_y = global_position.y + size.y
+
+
+func set_powered(on: bool) -> void:
+	if raised_height < 0.0:
+		return
+	tween_height(raised_height if on else _base_height, raise_time)
 
 
 func tween_height(h: float, time: float) -> void:

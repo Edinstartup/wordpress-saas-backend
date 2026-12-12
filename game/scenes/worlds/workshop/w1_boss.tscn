@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w1/w1_boss.gd" id="1"]
+
+[node name="W1_BOSS" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w1_boss"
+theme_id = &"workshop"
+kill_y = -10.0
+intro_conversation = &"w1_boss_intro"
+boss_id = &"gardening_machine"
+outro_conversation = &"w1_boss_outro"
+arena_radius = 15.0

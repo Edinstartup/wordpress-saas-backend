@@ -81,4 +81,4 @@ func _impact() -> void:
 
 
 func hud_hint() -> String:
-	return tr("HINT_SLAM") % InputManager.prompt(&"secondary_action") if not character.is_on_floor() and character.held_object == null else ""
+	return tr("HINT_SLAM_HUD") % InputManager.prompt(&"secondary_action") if not character.is_on_floor() and character.held_object == null else ""

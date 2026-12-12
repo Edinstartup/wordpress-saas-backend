@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/hub/hub.gd" id="1"]
+
+[node name="Hub" type="Node3D"]
+script = ExtResource("1")
+level_id = &"hub"
+theme_id = &"hub"
+kill_y = -15.0

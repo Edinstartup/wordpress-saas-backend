@@ -168,4 +168,4 @@ func cancel() -> void:
 
 
 func hud_hint() -> String:
-	return tr("HINT_GRAPPLE") % InputManager.prompt(&"special_ability") if _candidate != null else ""
+	return tr("HINT_GRAPPLE_HUD") % InputManager.prompt(&"special_ability") if _candidate != null else ""

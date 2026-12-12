@@ -1,0 +1,36 @@
+{
+  "capabilities": {
+    "caki": {
+      "gap": 7.0,
+      "rise": 3.37788461538462
+    },
+    "defko": {
+      "gap": 4.2,
+      "rise": 1.56160714285714
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "errors": 0,
+  "generated": "2026-12-12T23:49:45",
+  "levels": [
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w3_l3",
+      "stats": {
+        "build_ms": 58.0,
+        "checkpoints": 2,
+        "load_ms": 347,
+        "nodes": 695,
+        "route_points": 15,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "36 collectibles have no ground within 14 m below (e.g. (2.0, 9.0, -13.5), (4.0, 11.0, -15.0), (3.1, 3.2, -11.4))"
+      ]
+    }
+  ],
+  "missing_audio": [],
+  "warnings": 1
+}

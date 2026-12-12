@@ -74,4 +74,4 @@ func physics_active(delta: float) -> bool:
 
 
 func hud_hint() -> String:
-	return tr("HINT_LAUNCH") % InputManager.prompt(&"special_ability") if available() else ""
+	return tr("HINT_LAUNCH_HUD") % InputManager.prompt(&"special_ability") if available() else ""

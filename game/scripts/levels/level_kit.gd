@@ -89,6 +89,19 @@ func platform(pos: Vector3, size: Vector3, opts: Dictionary = {}) -> StaticBody3
 	return body
 
 
+## Platform defined by the centre of its TOP surface (easier level authoring).
+func slab(top: Vector3, size_xz: Vector2, thickness: float = 1.0, opts: Dictionary = {}) -> StaticBody3D:
+	return platform(top + Vector3.DOWN * thickness * 0.5, Vector3(size_xz.x, thickness, size_xz.y), opts)
+
+
+## Round pillar whose top is at `top`, reaching down to `base_y`.
+func pillar(top: Vector3, radius: float, base_y: float, opts: Dictionary = {}) -> StaticBody3D:
+	var o: Dictionary = opts.duplicate()
+	o["cylinder"] = true
+	var h: float = maxf(top.y - base_y, 0.3)
+	return platform(Vector3(top.x, top.y - h * 0.5, top.z), Vector3(radius * 2.0, h, radius * 2.0), o)
+
+
 func ground(pos: Vector3, size: Vector3, opts: Dictionary = {}) -> StaticBody3D:
 	return platform(pos, size, opts)
 
@@ -270,6 +283,27 @@ func sparks_column(base: Vector3, height: float, n: int) -> void:
 		spark(base + Vector3.UP * (height * float(i) / float(maxi(n - 1, 1))))
 
 
+## Final designed bonus trail: places exactly the sparks still needed to
+## reach `target` (100 per main level) evenly along a polyline.
+func sparks_trail_to_total(points: Array, target: int = 100) -> void:
+	var need: int = target - spark_count
+	if need <= 0 or points.size() < 2:
+		return
+	var lengths: Array[float] = []
+	var total: float = 0.0
+	for i: int in points.size() - 1:
+		var l: float = (points[i] as Vector3).distance_to(points[i + 1])
+		lengths.append(l)
+		total += l
+	for n: int in need:
+		var d: float = total * (float(n) + 0.5) / float(need)
+		var seg: int = 0
+		while seg < lengths.size() - 1 and d > lengths[seg]:
+			d -= lengths[seg]
+			seg += 1
+		spark((points[seg] as Vector3).lerp(points[seg + 1], clampf(d / maxf(lengths[seg], 0.001), 0.0, 1.0)))
+
+
 func ticket(pos: Vector3) -> void:
 	ticket_count += 1
 	_collectible(&"ticket", "%s:ticket_%d" % [level_id, ticket_count], pos + Vector3.UP * 0.8)
@@ -303,14 +337,14 @@ func checkpoint(pos: Vector3, rot_y: float = 0.0) -> Checkpoint:
 	return cp
 
 
-func exit_portal(pos: Vector3, rot_y: float = 0.0, locked: bool = false) -> ExitPortal:
+func exit_portal(pos: Vector3, rot_y: float = 0.0, locked: bool = false, who: StringName = &"any") -> ExitPortal:
 	exit_count += 1
 	var e := ExitPortal.new()
 	e.position = pos
 	e.rotation.y = deg_to_rad(rot_y)
 	e.locked = locked
 	_add(e)
-	route_point(pos)
+	route_point(pos, who)
 	return e
 
 
@@ -411,6 +445,7 @@ func water(pos: Vector3, size: Vector3, opts: Dictionary = {}) -> WaterVolume:
 	w.shallow = opts.get("shallow", theme["water_shallow"])
 	w.deep = opts.get("deep", theme["water_deep"])
 	w.damaging = bool(opts.get("damaging", false))
+	w.raised_height = float(opts.get("raised", -1.0))
 	w.position = pos
 	_add(w)
 	return w
@@ -541,6 +576,14 @@ func bridge(pos: Vector3, size: Vector3, rot_y: float = 0.0) -> PoweredMover:
 	return mover(pos, size, Vector3.ZERO, {"appear": true, "rot_y": rot_y})
 
 
+func inverter(targets: Array) -> Inverter:
+	var inv := Inverter.new()
+	for t: Node in targets:
+		inv.targets.append(t)
+	_add(inv)
+	return inv
+
+
 func puzzle(id: String, mode: StringName, inputs: Array, outputs: Array, opts: Dictionary = {}) -> PuzzleController:
 	var p := PuzzleController.new()
 	p.puzzle_id = "%s:%s" % [level_id, id]
@@ -602,6 +645,37 @@ func camera_zone(pos: Vector3, size: Vector3, distance: float, pitch: float = NA
 	z.position = pos
 	_add(z)
 	return z
+
+
+func crusher(pos: Vector3, size: Vector3, travel: float, period: float = 3.0, offset: float = 0.0) -> Crusher:
+	var c := Crusher.new()
+	c.size = size
+	c.travel = travel
+	c.period = period
+	c.phase_offset = offset
+	c.position = pos
+	_add(c)
+	return c
+
+
+func ferris_wheel(center: Vector3, radius: float, cabins: int, dps: float, rot_y: float = 0.0, powered: bool = true) -> FerrisWheel:
+	var f := FerrisWheel.new()
+	f.radius = radius
+	f.cabin_count = cabins
+	f.degrees_per_second = dps
+	f.powered = powered
+	f.position = center
+	f.rotation.y = deg_to_rad(rot_y)
+	_add(f)
+	return f
+
+
+func pattern_display(pos: Vector3, plates: Array, controller: PuzzleController) -> PatternDisplay:
+	var p := PatternDisplay.new()
+	p.position = pos
+	_add(p)
+	p.setup(plates, controller)
+	return p
 
 
 func air_pocket(pos: Vector3, radius: float = 1.4) -> AirPocket:

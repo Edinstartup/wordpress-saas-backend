@@ -281,6 +281,7 @@ func _on_health(cur: int, mx: int) -> void:
 func _refresh_counts() -> void:
 	var lid: StringName = _level.get("level_id")
 	var total: int = int(_level.get_meta(&"spark_count", 0))
+	_spark_label.get_parent().get_parent().get_parent().visible = total > 0 or int(_level.get_meta(&"ticket_count", 0)) > 0
 	_spark_label.text = "%d / %d" % [ProgressionManager.count_collected(&"spark", lid), total]
 	_ticket_label.text = "%d / %d" % [ProgressionManager.count_collected(&"ticket", lid), int(_level.get_meta(&"ticket_count", 0))]
 

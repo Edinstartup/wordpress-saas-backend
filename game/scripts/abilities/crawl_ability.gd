@@ -43,4 +43,4 @@ func _ceiling_above() -> bool:
 
 
 func hud_hint() -> String:
-	return tr("HINT_CRAWL") if character.crawling else ""
+	return tr("HINT_CRAWL_HUD") if character.crawling else ""

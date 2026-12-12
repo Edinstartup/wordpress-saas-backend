@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w1/w1_challenge.gd" id="1"]
+
+[node name="W1_CHALLENGE" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w1_challenge"
+theme_id = &"workshop"
+kill_y = -14.0

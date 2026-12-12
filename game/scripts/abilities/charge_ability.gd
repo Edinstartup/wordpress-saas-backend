@@ -88,4 +88,4 @@ func _hit_enemies() -> void:
 
 
 func hud_hint() -> String:
-	return tr("HINT_CHARGE") % InputManager.prompt(&"secondary_action") if character.is_on_floor() and character.held_object == null else ""
+	return tr("HINT_CHARGE_HUD") % InputManager.prompt(&"secondary_action") if character.is_on_floor() and character.held_object == null else ""
