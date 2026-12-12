@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/game_character.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/characters/defko_movement.tres" id="2"]
+[ext_resource type="Script" path="res://scripts/abilities/ground_slam_ability.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/abilities/charge_ability.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/abilities/lift_throw_ability.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/abilities/heavy_push_ability.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/abilities/companion_launch_ability.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/abilities/passive_ability.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/abilities/attack_ability.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/characters/character_visual.gd" id="11"]
+
+[node name="Defko" type="CharacterBody3D"]
+script = ExtResource("1")
+character_id = &"defko"
+config = ExtResource("2")
+display_name_key = "NAME_DEFKO"
+
+[node name="GroundSlam" type="Node" parent="."]
+script = ExtResource("3")
+ability_id = &"ground_slam"
+unlock_id = &"ground_slam"
+
+[node name="Charge" type="Node" parent="."]
+script = ExtResource("4")
+ability_id = &"charge"
+unlock_id = &"charge"
+
+[node name="CompanionLaunch" type="Node" parent="."]
+script = ExtResource("7")
+ability_id = &"companion_launch"
+unlock_id = &"companion_launch"
+
+[node name="LiftThrow" type="Node" parent="."]
+script = ExtResource("5")
+ability_id = &"lift"
+unlock_id = &"lift"
+max_weight_class = 1
+
+[node name="HeavyPush" type="Node" parent="."]
+script = ExtResource("6")
+ability_id = &"push"
+unlock_id = &"push"
+
+[node name="Weight" type="Node" parent="."]
+script = ExtResource("8")
+ability_id = &"weight"
+description_key = "ABILITY_WEIGHT_DESC"
+
+[node name="Attack" type="Node" parent="."]
+script = ExtResource("9")
+ability_id = &"attack"
+radius = 1.7
+duration = 0.45
+hit_time = 0.18
+anim_name = &"attack"
+power = 2
+
+[node name="Visual" type="Node3D" parent="."]
+script = ExtResource("11")
+model_path = "res://assets/characters/defko/defko.glb"
+body_color = Color(0.24, 0.56, 0.25, 1)

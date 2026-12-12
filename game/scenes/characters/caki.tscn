@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/game_character.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/characters/caki_movement.tres" id="2"]
+[ext_resource type="Script" path="res://scripts/abilities/wall_jump_ability.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/abilities/double_jump_ability.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/abilities/air_dash_ability.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/abilities/grapple_ability.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/abilities/crawl_ability.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/abilities/passive_ability.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/abilities/attack_ability.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/abilities/lift_throw_ability.gd" id="10"]
+[ext_resource type="Script" path="res://scripts/characters/character_visual.gd" id="11"]
+
+[node name="Caki" type="CharacterBody3D"]
+script = ExtResource("1")
+character_id = &"caki"
+config = ExtResource("2")
+display_name_key = "NAME_CAKI"
+
+[node name="WallJump" type="Node" parent="."]
+script = ExtResource("3")
+ability_id = &"wall_jump"
+unlock_id = &"wall_jump"
+
+[node name="DoubleJump" type="Node" parent="."]
+script = ExtResource("4")
+ability_id = &"double_jump"
+unlock_id = &"double_jump"
+
+[node name="AirDash" type="Node" parent="."]
+script = ExtResource("5")
+ability_id = &"air_dash"
+unlock_id = &"air_dash"
+
+[node name="Grapple" type="Node" parent="."]
+script = ExtResource("6")
+ability_id = &"grapple"
+unlock_id = &"grapple"
+
+[node name="Crawl" type="Node" parent="."]
+script = ExtResource("7")
+ability_id = &"crawl"
+unlock_id = &"crawl"
+
+[node name="Mechanism" type="Node" parent="."]
+script = ExtResource("8")
+ability_id = &"mechanism"
+description_key = "ABILITY_MECHANISM_DESC"
+
+[node name="Precision" type="Node" parent="."]
+script = ExtResource("8")
+ability_id = &"precision"
+description_key = "ABILITY_PRECISION_DESC"
+
+[node name="Attack" type="Node" parent="."]
+script = ExtResource("9")
+ability_id = &"attack"
+radius = 1.4
+anim_name = &"attack"
+
+[node name="Carry" type="Node" parent="."]
+script = ExtResource("10")
+ability_id = &"carry"
+max_weight_class = 0
+
+[node name="Visual" type="Node3D" parent="."]
+script = ExtResource("11")
+model_path = "res://assets/characters/caki/caki.glb"
+body_color = Color(0.91, 0.45, 0.17, 1)

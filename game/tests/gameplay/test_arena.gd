@@ -1,0 +1,30 @@
+extends LevelBase
+## Developer test arena exercising most mechanics (not part of the campaign).
+
+
+func build(k: LevelKit) -> void:
+	k.spawn(Vector3(0, 0.5, 0), Vector3(0, 0, -1))
+	k.ground(Vector3(0, -0.5, 0), Vector3(30, 1, 30))
+	k.platform(Vector3(0, 0.75, -10), Vector3(6, 1.5, 4), {"alt": true})
+	k.platform(Vector3(6, 1.5, -12), Vector3(3, 3, 3))
+	k.platform(Vector3(-8, 0.6, -6), Vector3(3, 1.2, 3), {"cylinder": true})
+	k.wall_jump_wall(Vector3(11, 3, 0), Vector3(0.6, 6, 4))
+	k.wall_jump_wall(Vector3(14, 3, 0), Vector3(0.6, 6, 4))
+	k.platform(Vector3(12.5, 6.2, -3.5), Vector3(4, 0.6, 3))
+	k.sparks_line(Vector3(-4, 0, 4), Vector3(4, 0, 4), 6)
+	k.sparks_arc(Vector3(0, 1.5, -10), Vector3(6, 3, -12), 5, 2.0)
+	k.ticket(Vector3(12.5, 6.5, -3.5))
+	k.checkpoint(Vector3(-6, 0, 6), 45)
+	k.prop("tree_round", Vector3(-10, 0, -12))
+	k.prop("barrel", Vector3(3, 0, 6))
+	k.prop("house_a", Vector3(-12, 0, 10), 30)
+	k.grass_field(Vector3(0, 0, 8), Vector2(14, 5), 800)
+	k.liftable(Vector3(2, 0, 2))
+	k.push_block(Vector3(-3, 0, -3))
+	var p: PressurePlate = k.plate(Vector3(-6, 0, -1), 3.0)
+	var g: PoweredMover = k.gate(Vector3(0, 0, 13), 4.0)
+	k.puzzle("gate", &"all", [p], [g])
+	k.enemy(&"spring_bot", Vector3(8, 0, 8))
+	k.anchor(Vector3(-8, 6, -14))
+	k.water(Vector3(-10, -3, 0) + Vector3(0, 0, 0), Vector3(6, 3.2, 6))
+	k.exit_portal(Vector3(0, 1.5, -11), 0)

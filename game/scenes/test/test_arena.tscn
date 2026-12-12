@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/gameplay/test_arena.gd" id="1"]
+
+[node name="TestArena" type="Node3D"]
+script = ExtResource("1")
+level_id = &"test_arena"
+theme_id = &"workshop"

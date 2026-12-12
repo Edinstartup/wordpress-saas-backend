@@ -1,0 +1,1353 @@
+[
+  {
+    "name": "spring_bot",
+    "file": "assets/environments/enemies/spring_bot.glb",
+    "category": "enemy",
+    "triangles": 5944,
+    "dimensions_m": [
+      1.086,
+      0.825,
+      1.35
+    ],
+    "parts": [
+      "Antenna",
+      "Body",
+      "Eye",
+      "Foot",
+      "Spring"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    Antenna",
+      "    Eye",
+      "    Foot",
+      "    Spring"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "Antenna": [
+        0.0,
+        0.0,
+        1.07
+      ],
+      "Eye": [
+        0.0,
+        -0.27,
+        0.84
+      ],
+      "Foot": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "Spring": [
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "notes": "Hop: Spring pivot at top (body bottom); scale Spring on Z and move Foot (ankle pivot) together. Antenna wobbles from its base."
+  },
+  {
+    "name": "clean_bot",
+    "file": "assets/environments/enemies/clean_bot.glb",
+    "category": "enemy",
+    "triangles": 5268,
+    "dimensions_m": [
+      1.069,
+      1.005,
+      1.404
+    ],
+    "parts": [
+      "Body",
+      "BrushL",
+      "BrushR",
+      "Head",
+      "Wheel"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    BrushL",
+      "    BrushR",
+      "    Head",
+      "    Wheel"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.26
+      ],
+      "BrushL": [
+        -0.34,
+        -0.32,
+        0.1
+      ],
+      "BrushR": [
+        0.34,
+        -0.32,
+        0.1
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        0.86
+      ],
+      "Wheel": [
+        0.0,
+        0.05,
+        0.16
+      ]
+    },
+    "notes": "BrushL/BrushR spin around local Z. Wheel spins around X. Head bobs/tilts at neck."
+  },
+  {
+    "name": "flyer_bot",
+    "file": "assets/environments/enemies/flyer_bot.glb",
+    "category": "enemy",
+    "triangles": 4838,
+    "dimensions_m": [
+      0.71,
+      0.764,
+      0.898
+    ],
+    "parts": [
+      "Body",
+      "ClawL",
+      "ClawR",
+      "Eye",
+      "Propeller"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ClawL",
+      "    ClawR",
+      "    Eye",
+      "    Propeller"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.56
+      ],
+      "ClawL": [
+        -0.15,
+        -0.02,
+        0.33
+      ],
+      "ClawR": [
+        0.15,
+        -0.02,
+        0.33
+      ],
+      "Eye": [
+        0.0,
+        -0.2,
+        0.6
+      ],
+      "Propeller": [
+        0.0,
+        0.0,
+        0.9
+      ]
+    },
+    "notes": "Propeller spins around Z. Claws open by rotating around Y at shoulder pivots. Hover offset is game-side."
+  },
+  {
+    "name": "roller_clock",
+    "file": "assets/environments/enemies/roller_clock.glb",
+    "category": "enemy",
+    "triangles": 5746,
+    "dimensions_m": [
+      1.269,
+      0.538,
+      1.28
+    ],
+    "parts": [
+      "Body",
+      "Face",
+      "HandHour",
+      "HandMinute"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "  Face",
+      "    HandHour",
+      "    HandMinute"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.65
+      ],
+      "Face": [
+        0.0,
+        0.0,
+        0.65
+      ],
+      "HandHour": [
+        0.0,
+        -0.1,
+        0.65
+      ],
+      "HandMinute": [
+        0.0,
+        -0.12,
+        0.65
+      ]
+    },
+    "notes": "Coin-style wheel: the axle runs along Y (front-back). Spin Body around local Y while moving sideways (local X); Face stays upright and looks forward. Hands rotate around Y on the dial."
+  },
+  {
+    "name": "candy_blob",
+    "file": "assets/environments/enemies/candy_blob.glb",
+    "category": "enemy",
+    "triangles": 5556,
+    "dimensions_m": [
+      0.98,
+      1.006,
+      1.099
+    ],
+    "parts": [
+      "Body",
+      "Cherry",
+      "EyeL",
+      "EyeR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    Cherry",
+      "    EyeL",
+      "    EyeR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cherry": [
+        0.0,
+        0.0,
+        0.78
+      ],
+      "EyeL": [
+        -0.15,
+        -0.37,
+        0.42
+      ],
+      "EyeR": [
+        0.15,
+        -0.37,
+        0.42
+      ]
+    },
+    "notes": "Body pivot is at the ground: squash/stretch by scaling Body. Cherry wobbles from its stem base."
+  },
+  {
+    "name": "mech_plant",
+    "file": "assets/environments/enemies/mech_plant.glb",
+    "category": "enemy",
+    "triangles": 4460,
+    "dimensions_m": [
+      0.794,
+      0.778,
+      1.727
+    ],
+    "parts": [
+      "Head",
+      "Jaw",
+      "LegL",
+      "LegR",
+      "Pot",
+      "Stem"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Pot",
+      "    LegL",
+      "    LegR",
+      "    Stem",
+      "      Head",
+      "        Jaw"
+    ],
+    "pivots": {
+      "Pot": [
+        0.0,
+        0.0,
+        0.55
+      ],
+      "LegL": [
+        -0.17,
+        0.0,
+        0.36
+      ],
+      "LegR": [
+        0.17,
+        0.0,
+        0.36
+      ],
+      "Stem": [
+        0.0,
+        0.0,
+        0.86
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        1.1
+      ],
+      "Jaw": [
+        0.0,
+        0.2,
+        1.31
+      ]
+    },
+    "notes": "Jaw opens around X at the back hinge (spits seeds forward). Legs swing from hip pivots. Head nods on the stem top."
+  },
+  {
+    "name": "gravity_orb",
+    "file": "assets/environments/enemies/gravity_orb.glb",
+    "category": "enemy",
+    "triangles": 5314,
+    "dimensions_m": [
+      1.247,
+      0.989,
+      1.247
+    ],
+    "parts": [
+      "Core",
+      "Eye",
+      "RingA",
+      "RingB"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Core",
+      "    Eye",
+      "    RingA",
+      "    RingB"
+    ],
+    "pivots": {
+      "Core": [
+        0.0,
+        0.0,
+        0.95
+      ],
+      "Eye": [
+        0.0,
+        -0.24,
+        0.95
+      ],
+      "RingA": [
+        0.0,
+        0.0,
+        0.95
+      ],
+      "RingB": [
+        0.0,
+        0.0,
+        0.95
+      ]
+    },
+    "notes": "Floating; lowest point ~0.32 m above Root. RingA (horizontal) spins around Z, RingB (vertical, tilted) around Y."
+  },
+  {
+    "name": "carnival_puppet",
+    "file": "assets/environments/enemies/carnival_puppet.glb",
+    "category": "enemy",
+    "triangles": 4126,
+    "dimensions_m": [
+      0.734,
+      0.468,
+      1.596
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Control",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Head",
+      "    LegL",
+      "    LegR",
+      "  Control"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.46
+      ],
+      "ArmL": [
+        -0.19,
+        0.0,
+        0.8
+      ],
+      "ArmR": [
+        0.19,
+        0.0,
+        0.8
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "LegL": [
+        -0.08,
+        0.0,
+        0.46
+      ],
+      "LegR": [
+        0.08,
+        0.0,
+        0.46
+      ],
+      "Control": [
+        0.0,
+        0.0,
+        1.52
+      ]
+    },
+    "notes": "Marionette: Control bar sways; limbs dangle from shoulder/hip pivots. Strings are part of Control (rest pose)."
+  },
+  {
+    "name": "mech_fish",
+    "file": "assets/environments/enemies/mech_fish.glb",
+    "category": "enemy",
+    "triangles": 4712,
+    "dimensions_m": [
+      0.891,
+      1.342,
+      0.88
+    ],
+    "parts": [
+      "Body",
+      "FinL",
+      "FinR",
+      "Jaw",
+      "Tail"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    FinL",
+      "    FinR",
+      "    Jaw",
+      "    Tail"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.62
+      ],
+      "FinL": [
+        -0.24,
+        -0.05,
+        0.5
+      ],
+      "FinR": [
+        0.24,
+        -0.05,
+        0.5
+      ],
+      "Jaw": [
+        0.0,
+        -0.28,
+        0.44
+      ],
+      "Tail": [
+        0.0,
+        0.46,
+        0.62
+      ]
+    },
+    "notes": "Swimmer; lowest point ~0.3 m above Root. Tail wags around Z, fins flap around Y, Jaw opens around X."
+  },
+  {
+    "name": "factory_inspector",
+    "file": "assets/environments/enemies/factory_inspector.glb",
+    "category": "enemy",
+    "triangles": 5806,
+    "dimensions_m": [
+      0.747,
+      0.729,
+      1.35
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Clipboard",
+      "Eye",
+      "Head",
+      "Wheel"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "      Clipboard",
+      "    ArmR",
+      "    Head",
+      "      Eye",
+      "    Wheel"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.36
+      ],
+      "ArmL": [
+        -0.3,
+        0.0,
+        0.8
+      ],
+      "Clipboard": [
+        -0.25,
+        -0.28,
+        0.63
+      ],
+      "ArmR": [
+        0.3,
+        0.0,
+        0.8
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "Eye": [
+        0.0,
+        -0.17,
+        1.12
+      ],
+      "Wheel": [
+        0.0,
+        0.0,
+        0.18
+      ]
+    },
+    "notes": "Unicycle robot. Wheel spins around X. Clipboard is a child of ArmL. Eye can roll/scan."
+  },
+  {
+    "name": "boss_gardening_machine",
+    "file": "assets/environments/bosses/boss_gardening_machine.glb",
+    "category": "boss",
+    "triangles": 18816,
+    "dimensions_m": [
+      4.8,
+      6.724,
+      5.726
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Eye",
+      "Head",
+      "Mower",
+      "ShearL",
+      "ShearR",
+      "WeakPoint",
+      "WheelBL",
+      "WheelBR",
+      "WheelFL",
+      "WheelFR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "      ShearL",
+      "    ArmR",
+      "      ShearR",
+      "    Head",
+      "      Eye",
+      "    Mower",
+      "    WeakPoint",
+      "    WheelBL",
+      "    WheelBR",
+      "    WheelFL",
+      "    WheelFR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ArmL": [
+        -1.4,
+        -0.35,
+        2.25
+      ],
+      "ShearL": [
+        -2.15,
+        -2.0,
+        2.15
+      ],
+      "ArmR": [
+        1.4,
+        -0.35,
+        2.25
+      ],
+      "ShearR": [
+        2.15,
+        -2.0,
+        2.15
+      ],
+      "Head": [
+        0.0,
+        0.6,
+        4.15
+      ],
+      "Eye": [
+        0.0,
+        0.05,
+        4.85
+      ],
+      "Mower": [
+        0.0,
+        -2.15,
+        0.45
+      ],
+      "WeakPoint": [
+        0.0,
+        1.98,
+        2.2
+      ],
+      "WheelBL": [
+        -1.55,
+        1.2,
+        1.0
+      ],
+      "WheelBR": [
+        1.55,
+        1.2,
+        1.0
+      ],
+      "WheelFL": [
+        -1.45,
+        -1.2,
+        0.65
+      ],
+      "WheelFR": [
+        1.45,
+        -1.2,
+        0.65
+      ]
+    },
+    "notes": "Wheels spin around X (axle pivots). Mower reel spins around X. Arms swing at shoulders, Shear* snap at wrists. Head (sprinkler) turns around Z. WeakPoint valve on the back."
+  },
+  {
+    "name": "boss_chef_bonbon",
+    "file": "assets/environments/bosses/boss_chef_bonbon.glb",
+    "category": "boss",
+    "triangles": 15506,
+    "dimensions_m": [
+      4.895,
+      3.605,
+      5.826
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Eyes",
+      "Hat",
+      "Mustache",
+      "WeakPoint"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Eyes",
+      "    Hat",
+      "      WeakPoint",
+      "    Mustache"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmL": [
+        -1.42,
+        -0.2,
+        2.15
+      ],
+      "ArmR": [
+        1.42,
+        -0.2,
+        2.15
+      ],
+      "Eyes": [
+        0.0,
+        -1.25,
+        2.55
+      ],
+      "Hat": [
+        0.0,
+        0.05,
+        3.35
+      ],
+      "WeakPoint": [
+        0.0,
+        0.05,
+        4.98
+      ],
+      "Mustache": [
+        0.0,
+        -1.5,
+        1.98
+      ]
+    },
+    "notes": "Body bounces (pivot at ground). Hat wobbles; cherry WeakPoint sits on the hat. ArmL = whisk, ArmR = rolling pin."
+  },
+  {
+    "name": "boss_gravity_inspector",
+    "file": "assets/environments/bosses/boss_gravity_inspector.glb",
+    "category": "boss",
+    "triangles": 12490,
+    "dimensions_m": [
+      4.959,
+      4.3,
+      6.045
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Head",
+      "Monocle",
+      "RingA",
+      "RingB",
+      "Stamp",
+      "WeakPoint"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "      Stamp",
+      "    Head",
+      "      Monocle",
+      "    RingA",
+      "    RingB",
+      "    WeakPoint"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        1.6
+      ],
+      "ArmL": [
+        -1.3,
+        0.0,
+        3.85
+      ],
+      "ArmR": [
+        1.3,
+        0.0,
+        3.85
+      ],
+      "Stamp": [
+        1.75,
+        -1.0,
+        5.05
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        4.27
+      ],
+      "Monocle": [
+        0.36,
+        -0.62,
+        5.1
+      ],
+      "RingA": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "RingB": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "WeakPoint": [
+        0.0,
+        0.85,
+        3.2
+      ]
+    },
+    "notes": "RingA/RingB spin around Body centre (Z / Y). Stamp is a child of ArmR (slam down). Monocle child of Head."
+  },
+  {
+    "name": "boss_captain_carousel",
+    "file": "assets/environments/bosses/boss_captain_carousel.glb",
+    "category": "boss",
+    "triangles": 16318,
+    "dimensions_m": [
+      6.176,
+      6.173,
+      6.275
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Base",
+      "Cane",
+      "Hat",
+      "Head",
+      "Torso",
+      "WeakPoint"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Base",
+      "    Torso",
+      "      ArmL",
+      "      ArmR",
+      "        Cane",
+      "      Head",
+      "        Hat",
+      "      WeakPoint"
+    ],
+    "pivots": {
+      "Base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Torso": [
+        0.0,
+        0.0,
+        2.35
+      ],
+      "ArmL": [
+        -0.82,
+        0.0,
+        3.85
+      ],
+      "ArmR": [
+        0.82,
+        0.0,
+        3.85
+      ],
+      "Cane": [
+        1.45,
+        -0.7,
+        3.2
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        4.15
+      ],
+      "Hat": [
+        0.0,
+        0.0,
+        5.15
+      ],
+      "WeakPoint": [
+        0.0,
+        0.62,
+        3.3
+      ]
+    },
+    "notes": "Base rotates around Z (pivot at centre/ground). Torso turns on the centre drum. Cane child of ArmR. WeakPoint = glowing wind-up key on his back."
+  },
+  {
+    "name": "boss_factory_supervisor",
+    "file": "assets/environments/bosses/boss_factory_supervisor.glb",
+    "category": "boss",
+    "triangles": 8926,
+    "dimensions_m": [
+      6.687,
+      3.371,
+      6.17
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "ClawL",
+      "ClawR",
+      "Monitor",
+      "WeakPoint"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "      ClawL",
+      "    ArmR",
+      "      ClawR",
+      "    Monitor",
+      "    WeakPoint"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "ArmL": [
+        -1.45,
+        0.4,
+        3.9
+      ],
+      "ClawL": [
+        -2.8,
+        -1.5,
+        3.2
+      ],
+      "ArmR": [
+        1.45,
+        0.4,
+        3.9
+      ],
+      "ClawR": [
+        2.8,
+        -1.5,
+        3.2
+      ],
+      "Monitor": [
+        0.0,
+        0.3,
+        4.75
+      ],
+      "WeakPoint": [
+        0.0,
+        1.18,
+        3.3
+      ]
+    },
+    "notes": "Crane arms swing at shoulder pivots; Claw* open at wrists. Monitor cluster tilts on its neck. Treads are part of Body."
+  },
+  {
+    "name": "boss_director_zero",
+    "file": "assets/environments/bosses/boss_director_zero.glb",
+    "category": "boss",
+    "triangles": 14786,
+    "dimensions_m": [
+      3.08,
+      1.985,
+      4.53
+    ],
+    "parts": [
+      "Baton",
+      "Body",
+      "Halo",
+      "HandL",
+      "HandR",
+      "Head",
+      "Visor",
+      "WeakPoint"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    HandL",
+      "    HandR",
+      "      Baton",
+      "    Head",
+      "      Halo",
+      "      Visor",
+      "    WeakPoint"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        2.2
+      ],
+      "HandL": [
+        -1.35,
+        -0.45,
+        2.6
+      ],
+      "HandR": [
+        1.35,
+        -0.45,
+        2.6
+      ],
+      "Baton": [
+        1.35,
+        -0.5,
+        2.6
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        3.47
+      ],
+      "Halo": [
+        0.0,
+        0.45,
+        4.15
+      ],
+      "Visor": [
+        0.0,
+        -0.36,
+        3.95
+      ],
+      "WeakPoint": [
+        0.0,
+        -0.54,
+        2.72
+      ]
+    },
+    "notes": "Floats: lowest point ~0.7 m above Root. Hands float free (no arms) and conduct; Baton child of HandR. Halo of metronome segments spins around Y behind the head. Visor line glows cyan."
+  },
+  {
+    "name": "npc_professor_skripac",
+    "file": "assets/environments/npcs/npc_professor_skripac.glb",
+    "category": "npc",
+    "triangles": 4932,
+    "dimensions_m": [
+      0.875,
+      0.632,
+      1.793
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Hair",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Head",
+      "      Hair",
+      "    LegL",
+      "    LegR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.72
+      ],
+      "ArmL": [
+        -0.23,
+        0.0,
+        1.13
+      ],
+      "ArmR": [
+        0.23,
+        0.0,
+        1.13
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "Hair": [
+        0.0,
+        0.05,
+        1.517
+      ],
+      "LegL": [
+        -0.085,
+        0.0,
+        0.72
+      ],
+      "LegR": [
+        0.085,
+        0.0,
+        0.72
+      ]
+    },
+    "notes": "Eccentric inventor. Hair is a child of Head (bounce it). Lab coat skirt is part of Body."
+  },
+  {
+    "name": "npc_citizen_a",
+    "file": "assets/environments/npcs/npc_citizen_a.glb",
+    "category": "npc",
+    "triangles": 3714,
+    "dimensions_m": [
+      1.017,
+      0.565,
+      1.735
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Head",
+      "    LegL",
+      "    LegR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.66
+      ],
+      "ArmL": [
+        -0.292,
+        0.0,
+        1.067
+      ],
+      "ArmR": [
+        0.292,
+        0.0,
+        1.067
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        1.14
+      ],
+      "LegL": [
+        -0.1,
+        0.0,
+        0.66
+      ],
+      "LegR": [
+        0.1,
+        0.0,
+        0.66
+      ]
+    },
+    "notes": "Baker with apron and baker cap, carrying a baguette (part of ArmR)."
+  },
+  {
+    "name": "npc_citizen_b",
+    "file": "assets/environments/npcs/npc_citizen_b.glb",
+    "category": "npc",
+    "triangles": 3832,
+    "dimensions_m": [
+      0.888,
+      0.473,
+      1.525
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Head",
+      "    LegL",
+      "    LegR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.66
+      ],
+      "ArmL": [
+        -0.238,
+        0.0,
+        1.051
+      ],
+      "ArmR": [
+        0.238,
+        0.0,
+        1.051
+      ],
+      "Head": [
+        0.0,
+        -0.03,
+        1.12
+      ],
+      "LegL": [
+        -0.085,
+        0.0,
+        0.66
+      ],
+      "LegR": [
+        0.085,
+        0.0,
+        0.66
+      ]
+    },
+    "notes": "Old man with cane (part of ArmR), glasses, cardigan, slight hunch (head forward)."
+  },
+  {
+    "name": "npc_citizen_c",
+    "file": "assets/environments/npcs/npc_citizen_c.glb",
+    "category": "npc",
+    "triangles": 3200,
+    "dimensions_m": [
+      0.948,
+      0.389,
+      1.669
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Balloon",
+      "Body",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "      Balloon",
+      "    ArmR",
+      "    Head",
+      "    LegL",
+      "    LegR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "ArmL": [
+        -0.171,
+        0.0,
+        0.697
+      ],
+      "Balloon": [
+        -0.311,
+        -0.04,
+        0.382
+      ],
+      "ArmR": [
+        0.171,
+        0.0,
+        0.697
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        0.76
+      ],
+      "LegL": [
+        -0.065,
+        0.0,
+        0.42
+      ],
+      "LegR": [
+        0.065,
+        0.0,
+        0.42
+      ]
+    },
+    "notes": "Kid with a balloon. Balloon is a child of ArmL (sway it); string included in Balloon."
+  },
+  {
+    "name": "npc_mayor",
+    "file": "assets/environments/npcs/npc_mayor.glb",
+    "category": "npc",
+    "triangles": 3944,
+    "dimensions_m": [
+      1.06,
+      0.655,
+      1.778
+    ],
+    "parts": [
+      "ArmL",
+      "ArmR",
+      "Body",
+      "Head",
+      "LegL",
+      "LegR"
+    ],
+    "hierarchy": [
+      "Root",
+      "  Body",
+      "    ArmL",
+      "    ArmR",
+      "    Head",
+      "    LegL",
+      "    LegR"
+    ],
+    "pivots": {
+      "Body": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "ArmL": [
+        -0.31,
+        0.0,
+        1.015
+      ],
+      "ArmR": [
+        0.31,
+        0.0,
+        1.015
+      ],
+      "Head": [
+        0.0,
+        0.0,
+        1.09
+      ],
+      "LegL": [
+        -0.11,
+        0.0,
+        0.6
+      ],
+      "LegR": [
+        0.11,
+        0.0,
+        0.6
+      ]
+    },
+    "notes": "Round mayor with sash, medal, top hat and mustache."
+  }
+]

@@ -1,0 +1,2398 @@
+[
+  {
+    "name": "tree_round",
+    "file": "tree_round.glb",
+    "triangles": 3642,
+    "dimensions_m": [
+      3.49,
+      4.644,
+      2.814
+    ],
+    "materials": [
+      "M_Bark",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_MushroomOrange"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "tree_pine",
+    "file": "tree_pine.glb",
+    "triangles": 1180,
+    "dimensions_m": [
+      3.269,
+      4.903,
+      3.1
+    ],
+    "materials": [
+      "M_Bark",
+      "M_FlowerYellow",
+      "M_LeafDark",
+      "M_LeafLight"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "tree_canopy_large",
+    "file": "tree_canopy_large.glb",
+    "triangles": 8968,
+    "dimensions_m": [
+      8.498,
+      8.609,
+      8.241
+    ],
+    "materials": [
+      "M_Bark",
+      "M_Brass_metal",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_Moss",
+      "M_PetalPink",
+      "M_WoodDark"
+    ],
+    "category": "nature",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Hero workshop tree ~8 m; trunk wide enough to build a door into."
+  },
+  {
+    "name": "bush_a",
+    "file": "bush_a.glb",
+    "triangles": 1040,
+    "dimensions_m": [
+      2.044,
+      1.015,
+      1.456
+    ],
+    "materials": [
+      "M_LeafDark",
+      "M_LeafLight"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "bush_b",
+    "file": "bush_b.glb",
+    "triangles": 912,
+    "dimensions_m": [
+      1.69,
+      1.239,
+      1.421
+    ],
+    "materials": [
+      "M_FlowerYellow",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_PetalPink"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "grass_clump",
+    "file": "grass_clump.glb",
+    "triangles": 616,
+    "dimensions_m": [
+      0.755,
+      0.702,
+      0.713
+    ],
+    "materials": [
+      "M_Grass",
+      "M_GrassDark"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "flower_daisy",
+    "file": "flower_daisy.glb",
+    "triangles": 1328,
+    "dimensions_m": [
+      0.82,
+      1.66,
+      0.373
+    ],
+    "materials": [
+      "M_FlowerYellow",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_PetalWhite"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Giant daisy ~1.5 m, head faces front (-Y), tilted up."
+  },
+  {
+    "name": "flower_tulip",
+    "file": "flower_tulip.glb",
+    "triangles": 1096,
+    "dimensions_m": [
+      0.723,
+      1.373,
+      0.381
+    ],
+    "materials": [
+      "M_FlowerYellow",
+      "M_HeartRed",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_PetalPink"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Giant tulip ~1.2 m."
+  },
+  {
+    "name": "mushroom_a",
+    "file": "mushroom_a.glb",
+    "triangles": 622,
+    "dimensions_m": [
+      1.2,
+      1.127,
+      1.182
+    ],
+    "materials": [
+      "M_MushroomRed",
+      "M_MushroomStem",
+      "M_SpotWhite"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "mushroom_cluster",
+    "file": "mushroom_cluster.glb",
+    "triangles": 2136,
+    "dimensions_m": [
+      2.023,
+      1.229,
+      1.349
+    ],
+    "materials": [
+      "M_Moss",
+      "M_MushroomOrange",
+      "M_MushroomRed",
+      "M_MushroomStem",
+      "M_SpotWhite",
+      "M_Teal"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "rock_a",
+    "file": "rock_a.glb",
+    "triangles": 720,
+    "dimensions_m": [
+      1.716,
+      0.761,
+      1.223
+    ],
+    "materials": [
+      "M_Moss",
+      "M_StoneDark",
+      "M_StoneGrey"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "rock_b",
+    "file": "rock_b.glb",
+    "triangles": 720,
+    "dimensions_m": [
+      1.613,
+      1.566,
+      1.166
+    ],
+    "materials": [
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_StoneLight"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "rock_flat",
+    "file": "rock_flat.glb",
+    "triangles": 400,
+    "dimensions_m": [
+      1.828,
+      0.279,
+      1.442
+    ],
+    "materials": [
+      "M_Moss",
+      "M_StoneGrey"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "cliff_chunk",
+    "file": "cliff_chunk.glb",
+    "triangles": 2960,
+    "dimensions_m": [
+      4.273,
+      2.994,
+      3.427
+    ],
+    "materials": [
+      "M_Grass",
+      "M_GrassDark",
+      "M_StoneDark",
+      "M_StoneGrey"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~4 m layered cliff block with grass top."
+  },
+  {
+    "name": "vine_hanging",
+    "file": "vine_hanging.glb",
+    "triangles": 740,
+    "dimensions_m": [
+      0.707,
+      2.891,
+      0.332
+    ],
+    "materials": [
+      "M_Bark",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_PetalPink"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "top",
+    "origin_ok": true,
+    "notes": "Origin at the top attachment point."
+  },
+  {
+    "name": "root_arch",
+    "file": "root_arch.glb",
+    "triangles": 2310,
+    "dimensions_m": [
+      5.133,
+      2.942,
+      1.488
+    ],
+    "materials": [
+      "M_Bark",
+      "M_BarkDark",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_Moss"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~3.4 m wide root arch to walk under."
+  },
+  {
+    "name": "waterfall_rock_lip",
+    "file": "waterfall_rock_lip.glb",
+    "triangles": 1536,
+    "dimensions_m": [
+      3.654,
+      2.12,
+      3.202
+    ],
+    "materials": [
+      "M_Moss",
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_WaterFoam",
+      "M_Water_glass"
+    ],
+    "category": "nature",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Rock ledge with water sheet flowing off the front (-Y)."
+  },
+  {
+    "name": "lily_pad",
+    "file": "lily_pad.glb",
+    "triangles": 972,
+    "dimensions_m": [
+      1.2,
+      0.228,
+      1.156
+    ],
+    "materials": [
+      "M_FlowerYellow",
+      "M_LeafDark",
+      "M_LeafLight",
+      "M_PetalPink"
+    ],
+    "category": "nature",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1.2 m pad, floats at water level (origin bottom)."
+  },
+  {
+    "name": "house_a",
+    "file": "house_a.glb",
+    "triangles": 7056,
+    "dimensions_m": [
+      4.954,
+      5.66,
+      4.514
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Brick",
+      "M_BulbWarm_emit",
+      "M_Cobble",
+      "M_DoorBlue",
+      "M_FlowerYellow",
+      "M_Iron_metal",
+      "M_LeafLight",
+      "M_PetalPink",
+      "M_RoofDark",
+      "M_RoofTerracotta",
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WallCream",
+      "M_WindowGlow_emit",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Cozy gable-front cottage ~5.9 m, slightly crooked."
+  },
+  {
+    "name": "house_b",
+    "file": "house_b.glb",
+    "triangles": 5984,
+    "dimensions_m": [
+      4.72,
+      7.226,
+      4.631
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Cobble",
+      "M_Copper_metal",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_RoofTerracotta",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_TealDark",
+      "M_WallCream",
+      "M_WindowGlow_emit",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Tall jettied cottage with side-gable teal roof, dormer, balcony; ~6.2 m."
+  },
+  {
+    "name": "workshop_building",
+    "file": "workshop_building.glb",
+    "triangles": 11742,
+    "dimensions_m": [
+      7.293,
+      7.8,
+      6.45
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Brick",
+      "M_Cobble",
+      "M_Copper_metal",
+      "M_Iron_metal",
+      "M_StoneGrey",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WallCream",
+      "M_WindowGlow_emit",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Big inventor workshop hall ~7 m with copper barrel roof and gear emblem."
+  },
+  {
+    "name": "wall_segment",
+    "file": "wall_segment.glb",
+    "triangles": 2616,
+    "dimensions_m": [
+      4.0,
+      2.414,
+      0.883
+    ],
+    "materials": [
+      "M_Cobble",
+      "M_Moss",
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_StoneLight"
+    ],
+    "category": "architecture",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "4 m long (X), 0.6 m thick, ~2.4 m tall."
+  },
+  {
+    "name": "floor_tile",
+    "file": "floor_tile.glb",
+    "triangles": 540,
+    "dimensions_m": [
+      2.0,
+      0.297,
+      2.0
+    ],
+    "materials": [
+      "M_Cobble",
+      "M_CobbleDark",
+      "M_StoneLight"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Exactly 2 x 2 m, 0.3 m thick, top at 0.3."
+  },
+  {
+    "name": "roof_piece",
+    "file": "roof_piece.glb",
+    "triangles": 1412,
+    "dimensions_m": [
+      2.05,
+      1.521,
+      1.992
+    ],
+    "materials": [
+      "M_RoofDark",
+      "M_RoofTerracotta"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 m wide roof panel sloping 35 deg up toward +Y, staggered shingles and ridge cap."
+  },
+  {
+    "name": "window_frame",
+    "file": "window_frame.glb",
+    "triangles": 1248,
+    "dimensions_m": [
+      1.84,
+      1.5,
+      0.425
+    ],
+    "materials": [
+      "M_FlowerYellow",
+      "M_LeafLight",
+      "M_PetalPink",
+      "M_Teal",
+      "M_WallCream",
+      "M_WindowGlow_emit",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Standalone 0.8x1.0 window with shutters and flower box."
+  },
+  {
+    "name": "door_round",
+    "file": "door_round.glb",
+    "triangles": 896,
+    "dimensions_m": [
+      1.7,
+      2.7,
+      0.54
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_DoorBlue",
+      "M_Iron_metal",
+      "M_StoneGrey",
+      "M_WallCream",
+      "M_WoodDark"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Arched door 1.2 x 2.3 m with frame and step."
+  },
+  {
+    "name": "stairs_short",
+    "file": "stairs_short.glb",
+    "triangles": 696,
+    "dimensions_m": [
+      1.96,
+      1.15,
+      1.8
+    ],
+    "materials": [
+      "M_Cobble",
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_StoneLight"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "4 steps, 0.25 m rise, 1.6 m wide, climbs toward +Y."
+  },
+  {
+    "name": "railing",
+    "file": "railing.glb",
+    "triangles": 1288,
+    "dimensions_m": [
+      2.052,
+      1.08,
+      0.16
+    ],
+    "materials": [
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 m railing along X."
+  },
+  {
+    "name": "bridge_planks",
+    "file": "bridge_planks.glb",
+    "triangles": 4060,
+    "dimensions_m": [
+      1.918,
+      1.23,
+      4.001
+    ],
+    "materials": [
+      "M_Rope",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "4 m long along Y, 1.8 m wide, rope rails."
+  },
+  {
+    "name": "tower_round",
+    "file": "tower_round.glb",
+    "triangles": 5406,
+    "dimensions_m": [
+      5.3,
+      10.8,
+      5.3
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_RoofDark",
+      "M_RoofTerracotta",
+      "M_StoneDark",
+      "M_StoneLight",
+      "M_WindowGlow_emit",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~10 m stone tower with conical roof."
+  },
+  {
+    "name": "column",
+    "file": "column.glb",
+    "triangles": 1026,
+    "dimensions_m": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "materials": [
+      "M_StoneLight",
+      "M_WallCream"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "3 m chunky fluted column."
+  },
+  {
+    "name": "archway",
+    "file": "archway.glb",
+    "triangles": 2198,
+    "dimensions_m": [
+      4.0,
+      4.43,
+      1.006
+    ],
+    "materials": [
+      "M_LeafDark",
+      "M_Moss",
+      "M_StoneDark",
+      "M_StoneGrey",
+      "M_StoneLight",
+      "M_Teal"
+    ],
+    "category": "architecture",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Stone arch, 2.4 m opening, ~4 m tall."
+  },
+  {
+    "name": "fence",
+    "file": "fence.glb",
+    "triangles": 1344,
+    "dimensions_m": [
+      2.09,
+      1.152,
+      0.19
+    ],
+    "materials": [
+      "M_WallCream",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "architecture",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 m picket fence along X."
+  },
+  {
+    "name": "barrel",
+    "file": "barrel.glb",
+    "triangles": 1460,
+    "dimensions_m": [
+      0.976,
+      1.0,
+      1.008
+    ],
+    "materials": [
+      "M_Iron_metal",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true
+  },
+  {
+    "name": "crate",
+    "file": "crate.glb",
+    "triangles": 748,
+    "dimensions_m": [
+      1.036,
+      1.0,
+      1.036
+    ],
+    "materials": [
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1 m crate."
+  },
+  {
+    "name": "bench",
+    "file": "bench.glb",
+    "triangles": 1364,
+    "dimensions_m": [
+      1.8,
+      0.963,
+      0.7
+    ],
+    "materials": [
+      "M_Iron_metal",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1.8 m park bench facing -Y."
+  },
+  {
+    "name": "table",
+    "file": "table.glb",
+    "triangles": 1008,
+    "dimensions_m": [
+      1.24,
+      0.81,
+      1.24
+    ],
+    "materials": [
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Round table, 1.2 m diameter."
+  },
+  {
+    "name": "chair",
+    "file": "chair.glb",
+    "triangles": 488,
+    "dimensions_m": [
+      0.52,
+      1.06,
+      0.532
+    ],
+    "materials": [
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Wooden chair facing -Y."
+  },
+  {
+    "name": "street_lamp",
+    "file": "street_lamp.glb",
+    "triangles": 1232,
+    "dimensions_m": [
+      0.6,
+      3.58,
+      0.6
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_BulbWarm_emit",
+      "M_Teal",
+      "M_TealDark"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "3.2 m town lamp; bulb uses M_BulbWarm_emit."
+  },
+  {
+    "name": "sign_post",
+    "file": "sign_post.glb",
+    "triangles": 780,
+    "dimensions_m": [
+      1.83,
+      2.425,
+      0.8
+    ],
+    "materials": [
+      "M_Grass",
+      "M_Iron_metal",
+      "M_RoofTerracotta",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WoodDark"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Wooden signpost with two arrow boards."
+  },
+  {
+    "name": "flag_pole",
+    "file": "flag_pole.glb",
+    "triangles": 514,
+    "dimensions_m": [
+      1.851,
+      4.35,
+      0.6
+    ],
+    "materials": [
+      "M_FabricRed",
+      "M_Gold_metal",
+      "M_Iron_metal",
+      "M_StoneGrey",
+      "M_SunnyYellow"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "4.2 m pole with waving pennant flag."
+  },
+  {
+    "name": "banner_string",
+    "file": "banner_string.glb",
+    "triangles": 780,
+    "dimensions_m": [
+      6.15,
+      1.01,
+      0.036
+    ],
+    "materials": [
+      "M_FabricCream",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_PetalPink",
+      "M_Rope",
+      "M_SunnyYellow",
+      "M_Teal"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "custom",
+    "origin_ok": true,
+    "notes": "6 m bunting along +X from the origin (left attachment point); hangs ~0.9 m below."
+  },
+  {
+    "name": "book_stack",
+    "file": "book_stack.glb",
+    "triangles": 1160,
+    "dimensions_m": [
+      0.5,
+      0.599,
+      0.396
+    ],
+    "materials": [
+      "M_BookBlue",
+      "M_BookGreen",
+      "M_BookPurple",
+      "M_BulbWarm_emit",
+      "M_FabricRed",
+      "M_Gold_metal",
+      "M_Paper",
+      "M_SunnyYellow"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Stack of 5 chunky books ~0.5 m."
+  },
+  {
+    "name": "wrench",
+    "file": "wrench.glb",
+    "triangles": 812,
+    "dimensions_m": [
+      1.207,
+      0.143,
+      0.397
+    ],
+    "materials": [
+      "M_FabricRed",
+      "M_Steel_metal"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Giant cartoon wrench (~1 m) lying flat."
+  },
+  {
+    "name": "hammer",
+    "file": "hammer.glb",
+    "triangles": 646,
+    "dimensions_m": [
+      0.92,
+      0.22,
+      0.46
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_Steel_metal",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Mallet-style hammer (~0.9 m) lying on its side."
+  },
+  {
+    "name": "market_stall",
+    "file": "market_stall.glb",
+    "triangles": 2720,
+    "dimensions_m": [
+      2.805,
+      2.94,
+      1.727
+    ],
+    "materials": [
+      "M_FabricCream",
+      "M_FabricRed",
+      "M_FlowerYellow",
+      "M_HeartRed",
+      "M_LeafLight",
+      "M_SunnyYellow",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "props",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.6 m market stall with striped awning."
+  },
+  {
+    "name": "gear_small",
+    "file": "gear_small.glb",
+    "triangles": 1896,
+    "dimensions_m": [
+      0.964,
+      0.994,
+      0.365
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_Iron_metal"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1 m gear, axis along Blender Y (faces front)."
+  },
+  {
+    "name": "gear_large",
+    "file": "gear_large.glb",
+    "triangles": 4432,
+    "dimensions_m": [
+      2.971,
+      2.994,
+      0.651
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_Iron_metal"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "3 m gear, axis along Blender Y (faces front). Origin at bottom (ground rule); hub centre at z=1.5."
+  },
+  {
+    "name": "pipe_straight",
+    "file": "pipe_straight.glb",
+    "triangles": 644,
+    "dimensions_m": [
+      2.06,
+      0.622,
+      0.638
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_Iron_metal"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 m copper pipe along X, flanged ends."
+  },
+  {
+    "name": "pipe_elbow",
+    "file": "pipe_elbow.glb",
+    "triangles": 772,
+    "dimensions_m": [
+      1.191,
+      1.191,
+      0.638
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_Iron_metal"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "90 degree elbow: one flanged end points down (-Z), the other points -X."
+  },
+  {
+    "name": "valve_wheel",
+    "file": "valve_wheel.glb",
+    "triangles": 1440,
+    "dimensions_m": [
+      0.87,
+      1.185,
+      0.54
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_CarnivalRed",
+      "M_Iron_metal",
+      "M_Steel_metal"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Valve wheel (~0.9 m) facing front on a stem; ground origin."
+  },
+  {
+    "name": "piston",
+    "file": "piston.glb",
+    "triangles": 1750,
+    "dimensions_m": [
+      1.157,
+      2.15,
+      0.9
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_Iron_metal",
+      "M_PetalWhite",
+      "M_Steel_metal"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2 m piston: housing + rod + head plate."
+  },
+  {
+    "name": "generator",
+    "file": "generator.glb",
+    "triangles": 3608,
+    "dimensions_m": [
+      1.8,
+      1.85,
+      1.0
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_EnergyOrange_emit",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_PetalWhite",
+      "M_PlateGreen_emit",
+      "M_RubberDark",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_TealDark"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Workshop generator ~1.8 m with coils, gauge and glow tube."
+  },
+  {
+    "name": "lever_base",
+    "file": "lever_base.glb",
+    "triangles": 692,
+    "dimensions_m": [
+      0.7,
+      0.507,
+      0.5
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_FabricRed",
+      "M_Iron_metal",
+      "M_PlateGreen_emit",
+      "M_Steel_metal"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Lever housing; attach lever_handle at pivot (0, 0, 0.42) in Blender coords = Godot (0, 0.42, 0)."
+  },
+  {
+    "name": "lever_handle",
+    "file": "lever_handle.glb",
+    "triangles": 452,
+    "dimensions_m": [
+      0.18,
+      0.915,
+      0.18
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_CarnivalRed",
+      "M_RubberDark",
+      "M_Steel_metal"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "custom",
+    "origin_ok": true,
+    "notes": "Pivot at origin (rotate around X). Handle points up (+Z)."
+  },
+  {
+    "name": "pressure_plate",
+    "file": "pressure_plate.glb",
+    "triangles": 1208,
+    "dimensions_m": [
+      1.6,
+      0.24,
+      1.6
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_PlateGreen_emit",
+      "M_StoneGrey"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1.6 m round floor plate, 0.2 m high."
+  },
+  {
+    "name": "conveyor_segment",
+    "file": "conveyor_segment.glb",
+    "triangles": 2760,
+    "dimensions_m": [
+      1.62,
+      0.75,
+      2.0
+    ],
+    "materials": [
+      "M_FactoryPurpleLight",
+      "M_Iron_metal",
+      "M_Soot",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 m long (Y) x 1.6 m wide (X) roller conveyor."
+  },
+  {
+    "name": "elevator_platform",
+    "file": "elevator_platform.glb",
+    "triangles": 3336,
+    "dimensions_m": [
+      2.5,
+      0.71,
+      2.5
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_BulbYellow_emit",
+      "M_Iron_metal",
+      "M_Soot",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.5 x 2.5 m lift platform, 0.35 m thick."
+  },
+  {
+    "name": "rotating_platform_disc",
+    "file": "rotating_platform_disc.glb",
+    "triangles": 1576,
+    "dimensions_m": [
+      3.0,
+      0.55,
+      3.0
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_FabricCream",
+      "M_SunnyYellow",
+      "M_Teal"
+    ],
+    "category": "mechanical",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "3 m disc platform, 0.45 m tall."
+  },
+  {
+    "name": "switch_box",
+    "file": "switch_box.glb",
+    "triangles": 1030,
+    "dimensions_m": [
+      0.5,
+      1.41,
+      0.57
+    ],
+    "materials": [
+      "M_CarnivalRed",
+      "M_EnergyOrange_emit",
+      "M_FactoryPurple",
+      "M_FactoryPurpleLight",
+      "M_Iron_metal",
+      "M_PlateGreen_emit",
+      "M_Soot",
+      "M_Warning"
+    ],
+    "category": "mechanical",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Post-mounted switch box with big button (~1.3 m)."
+  },
+  {
+    "name": "spark",
+    "file": "spark.glb",
+    "triangles": 136,
+    "dimensions_m": [
+      0.309,
+      0.294,
+      0.21
+    ],
+    "materials": [
+      "M_SparkGold_emit",
+      "M_SparkWhite_emit"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "center",
+    "origin_ok": true,
+    "notes": "Imagination spark collectible ~0.35 m, origin at centre, faces front (-Y)."
+  },
+  {
+    "name": "golden_ticket",
+    "file": "golden_ticket.glb",
+    "triangles": 1012,
+    "dimensions_m": [
+      0.5,
+      0.26,
+      0.045
+    ],
+    "materials": [
+      "M_Gold_metal",
+      "M_TicketRed"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "0.5 x 0.26 m golden ticket standing upright, facing front."
+  },
+  {
+    "name": "dimensional_core",
+    "file": "dimensional_core.glb",
+    "triangles": 1300,
+    "dimensions_m": [
+      0.618,
+      0.84,
+      0.6
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_CoreCyan_emit",
+      "M_CoreViolet_emit"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "0.8 m caged gem core, gem is _emit."
+  },
+  {
+    "name": "heart_pickup",
+    "file": "heart_pickup.glb",
+    "triangles": 800,
+    "dimensions_m": [
+      0.4,
+      0.361,
+      0.178
+    ],
+    "materials": [
+      "M_HeartPink",
+      "M_HeartRed"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "0.4 m puffy heart, faces front."
+  },
+  {
+    "name": "checkpoint_totem",
+    "file": "checkpoint_totem.glb",
+    "triangles": 1466,
+    "dimensions_m": [
+      1.187,
+      1.96,
+      0.9
+    ],
+    "materials": [
+      "M_Black",
+      "M_Brass_metal",
+      "M_GemTeal_emit",
+      "M_RoofTerracotta",
+      "M_StoneGrey",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WoodWarm"
+    ],
+    "category": "gameplay",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "child_nodes": [
+      "Gem"
+    ],
+    "notes": "1.8 m totem; child node 'Gem' (separate mesh) can be recoloured/animated when activated."
+  },
+  {
+    "name": "portal_ring",
+    "file": "portal_ring.glb",
+    "triangles": 2870,
+    "dimensions_m": [
+      3.12,
+      3.31,
+      1.0
+    ],
+    "materials": [
+      "M_CoreCyan_emit",
+      "M_CoreViolet_emit",
+      "M_Gold_metal",
+      "M_Pearl",
+      "M_StoneGrey",
+      "M_Violet"
+    ],
+    "category": "gameplay",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "3 m portal ring frame facing front, origin at base."
+  },
+  {
+    "name": "grapple_anchor",
+    "file": "grapple_anchor.glb",
+    "triangles": 950,
+    "dimensions_m": [
+      0.59,
+      1.16,
+      0.4
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Gold_metal",
+      "M_Iron_metal",
+      "M_SparkGold_emit"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "custom",
+    "origin_ok": true,
+    "notes": "Origin at the centre of the hook ring (ring faces front). Post extends ~0.55 m below."
+  },
+  {
+    "name": "launch_pad",
+    "file": "launch_pad.glb",
+    "triangles": 1394,
+    "dimensions_m": [
+      1.4,
+      0.485,
+      1.4
+    ],
+    "materials": [
+      "M_Arrow_emit",
+      "M_FabricCream",
+      "M_Iron_metal",
+      "M_Steel_metal",
+      "M_SunnyYellow"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1.4 m spring launch pad with arrow markings."
+  },
+  {
+    "name": "breakable_floor_tile",
+    "file": "breakable_floor_tile.glb",
+    "triangles": 368,
+    "dimensions_m": [
+      1.951,
+      0.335,
+      1.951
+    ],
+    "materials": [
+      "M_Cobble",
+      "M_Soot",
+      "M_StoneLight"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 x 2 m cracked slab made of separate chunks."
+  },
+  {
+    "name": "breakable_barrier",
+    "file": "breakable_barrier.glb",
+    "triangles": 4340,
+    "dimensions_m": [
+      2.66,
+      1.815,
+      0.895
+    ],
+    "materials": [
+      "M_Soot",
+      "M_Warning",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "gameplay",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.5 m wide wall of cracked crates."
+  },
+  {
+    "name": "push_block",
+    "file": "push_block.glb",
+    "triangles": 1380,
+    "dimensions_m": [
+      1.639,
+      1.5,
+      1.65
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Iron_metal",
+      "M_StoneGrey",
+      "M_Teal"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1.5 m heavy stone push block with iron bands."
+  },
+  {
+    "name": "liftable_crate",
+    "file": "liftable_crate.glb",
+    "triangles": 1000,
+    "dimensions_m": [
+      0.888,
+      0.8,
+      0.829
+    ],
+    "materials": [
+      "M_Rope",
+      "M_WoodDark",
+      "M_WoodWarm"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "0.8 m crate with rope handles."
+  },
+  {
+    "name": "color_socket",
+    "file": "color_socket.glb",
+    "triangles": 946,
+    "dimensions_m": [
+      0.9,
+      1.32,
+      0.886
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_GemTeal_emit",
+      "M_HeartRed",
+      "M_StoneLight",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_Violet"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Pedestal with an open cup on top (~1.3 m)."
+  },
+  {
+    "name": "wall_jump_panel",
+    "file": "wall_jump_panel.glb",
+    "triangles": 776,
+    "dimensions_m": [
+      2.0,
+      3.0,
+      0.265
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Soot",
+      "M_Teal",
+      "M_Warning"
+    ],
+    "category": "gameplay",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2 x 3 m thin striped wall-jump panel facing front."
+  },
+  {
+    "name": "lollipop_tree",
+    "file": "lollipop_tree.glb",
+    "triangles": 3356,
+    "dimensions_m": [
+      1.8,
+      4.018,
+      1.706
+    ],
+    "materials": [
+      "M_CandyMint",
+      "M_CandyPink",
+      "M_CandyRed",
+      "M_Cream"
+    ],
+    "category": "candy",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~3.6 m lollipop tree, swirl disc faces front."
+  },
+  {
+    "name": "cupcake_house",
+    "file": "cupcake_house.glb",
+    "triangles": 7752,
+    "dimensions_m": [
+      5.132,
+      6.034,
+      5.451
+    ],
+    "materials": [
+      "M_Biscuit",
+      "M_Brass_metal",
+      "M_CandyLavender",
+      "M_CandyMint",
+      "M_CandyPink",
+      "M_CandyRed",
+      "M_Chocolate",
+      "M_Cloud",
+      "M_Cream",
+      "M_Iron_metal",
+      "M_LeafDark",
+      "M_SunnyYellow",
+      "M_WindowGlow_emit"
+    ],
+    "category": "candy",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~5 m cupcake house with door, windows, cherry."
+  },
+  {
+    "name": "cookie_platform_deco",
+    "file": "cookie_platform_deco.glb",
+    "triangles": 1648,
+    "dimensions_m": [
+      2.455,
+      0.356,
+      2.463
+    ],
+    "materials": [
+      "M_Biscuit",
+      "M_CandyMint",
+      "M_CandyPink",
+      "M_Chocolate"
+    ],
+    "category": "candy",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.4 m giant cookie disc (decor / platform top)."
+  },
+  {
+    "name": "candy_cane",
+    "file": "candy_cane.glb",
+    "triangles": 2020,
+    "dimensions_m": [
+      0.897,
+      2.194,
+      0.2
+    ],
+    "materials": [
+      "M_CandyRed",
+      "M_Cloud"
+    ],
+    "category": "candy",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2.2 m striped candy cane, hook toward +X."
+  },
+  {
+    "name": "cloud_puff",
+    "file": "cloud_puff.glb",
+    "triangles": 2000,
+    "dimensions_m": [
+      2.688,
+      1.366,
+      1.648
+    ],
+    "materials": [
+      "M_CandyLavender",
+      "M_Cloud"
+    ],
+    "category": "candy",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2.6 m wide fluffy cloud (flat-ish bottom)."
+  },
+  {
+    "name": "balloon",
+    "file": "balloon.glb",
+    "triangles": 740,
+    "dimensions_m": [
+      0.94,
+      2.217,
+      0.94
+    ],
+    "materials": [
+      "M_CandyPink",
+      "M_Chocolate",
+      "M_Cloud"
+    ],
+    "category": "candy",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.2 m balloon on a string; origin at the string bottom."
+  },
+  {
+    "name": "chocolate_bar",
+    "file": "chocolate_bar.glb",
+    "triangles": 2172,
+    "dimensions_m": [
+      1.63,
+      0.423,
+      0.88
+    ],
+    "materials": [
+      "M_CandyRed",
+      "M_Chocolate",
+      "M_ChocolateLight",
+      "M_Gold_metal"
+    ],
+    "category": "candy",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "1.6 m giant chocolate bar lying flat, half unwrapped."
+  },
+  {
+    "name": "city_block_building",
+    "file": "city_block_building.glb",
+    "triangles": 1736,
+    "dimensions_m": [
+      4.032,
+      7.319,
+      4.017
+    ],
+    "materials": [
+      "M_CityGold_metal",
+      "M_CityIndigo",
+      "M_CityIndigoLight",
+      "M_CityRock",
+      "M_LilacConcrete",
+      "M_NeonCyan_emit",
+      "M_NeonMagenta_emit",
+      "M_WindowGlow_emit"
+    ],
+    "category": "city",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~6.5 m floating city chunk; origin at the bottom tip of the rock."
+  },
+  {
+    "name": "neon_sign_frame",
+    "file": "neon_sign_frame.glb",
+    "triangles": 1020,
+    "dimensions_m": [
+      2.6,
+      2.6,
+      0.31
+    ],
+    "materials": [
+      "M_CityIndigo",
+      "M_CityIndigoLight",
+      "M_LilacConcrete",
+      "M_NeonCyan_emit",
+      "M_NeonLime_emit",
+      "M_NeonMagenta_emit"
+    ],
+    "category": "city",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "2.6 m neon sign on legs (star + arrow tubes)."
+  },
+  {
+    "name": "gravity_crystal",
+    "file": "gravity_crystal.glb",
+    "triangles": 250,
+    "dimensions_m": [
+      1.467,
+      1.706,
+      1.323
+    ],
+    "materials": [
+      "M_CityRock",
+      "M_NeonCyan_emit",
+      "M_NeonMagenta_emit"
+    ],
+    "category": "city",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1.8 m glowing crystal cluster on a rock base."
+  },
+  {
+    "name": "train_car",
+    "file": "train_car.glb",
+    "triangles": 4532,
+    "dimensions_m": [
+      8.268,
+      3.7,
+      2.74
+    ],
+    "materials": [
+      "M_CityGold_metal",
+      "M_CityIndigo",
+      "M_CityIndigoLight",
+      "M_Iron_metal",
+      "M_LilacConcrete",
+      "M_NeonCyan_emit",
+      "M_NeonMagenta_emit",
+      "M_Steel_metal",
+      "M_WindowGlow_emit"
+    ],
+    "category": "city",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~8 m sky-train car along X."
+  },
+  {
+    "name": "street_light_modern",
+    "file": "street_light_modern.glb",
+    "triangles": 742,
+    "dimensions_m": [
+      1.8,
+      4.204,
+      0.6
+    ],
+    "materials": [
+      "M_CityIndigo",
+      "M_LilacConcrete",
+      "M_NeonCyan_emit",
+      "M_NeonMagenta_emit"
+    ],
+    "category": "city",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~4.2 m sleek street light with LED bar."
+  },
+  {
+    "name": "carousel_horse",
+    "file": "carousel_horse.glb",
+    "triangles": 2786,
+    "dimensions_m": [
+      1.996,
+      2.84,
+      0.9
+    ],
+    "materials": [
+      "M_Black",
+      "M_BulbYellow_emit",
+      "M_CarnivalRed",
+      "M_Coral",
+      "M_Gold_metal",
+      "M_Turquoise",
+      "M_White"
+    ],
+    "category": "carnival",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2.7 m carousel horse on a gold pole."
+  },
+  {
+    "name": "carnival_tent",
+    "file": "carnival_tent.glb",
+    "triangles": 3072,
+    "dimensions_m": [
+      5.755,
+      5.95,
+      5.755
+    ],
+    "materials": [
+      "M_BulbYellow_emit",
+      "M_CarnivalRed",
+      "M_DeepBlue",
+      "M_Gold_metal",
+      "M_Sand",
+      "M_Turquoise",
+      "M_White"
+    ],
+    "category": "carnival",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~5.5 m striped big-top tent with entrance."
+  },
+  {
+    "name": "coral_a",
+    "file": "coral_a.glb",
+    "triangles": 2444,
+    "dimensions_m": [
+      0.846,
+      1.39,
+      0.807
+    ],
+    "materials": [
+      "M_Coral",
+      "M_Sand"
+    ],
+    "category": "carnival",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1.6 m branching coral."
+  },
+  {
+    "name": "coral_b",
+    "file": "coral_b.glb",
+    "triangles": 670,
+    "dimensions_m": [
+      1.136,
+      1.231,
+      1.036
+    ],
+    "materials": [
+      "M_CoralPurple",
+      "M_Sand",
+      "M_Turquoise"
+    ],
+    "category": "carnival",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1.2 m tube coral cluster."
+  },
+  {
+    "name": "buoy",
+    "file": "buoy.glb",
+    "triangles": 1062,
+    "dimensions_m": [
+      1.44,
+      2.178,
+      1.44
+    ],
+    "materials": [
+      "M_BulbYellow_emit",
+      "M_CarnivalRed",
+      "M_DeepBlue",
+      "M_Iron_metal",
+      "M_White"
+    ],
+    "category": "carnival",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2 m striped buoy with lamp."
+  },
+  {
+    "name": "ticket_booth",
+    "file": "ticket_booth.glb",
+    "triangles": 1292,
+    "dimensions_m": [
+      2.5,
+      3.15,
+      2.5
+    ],
+    "materials": [
+      "M_BulbYellow_emit",
+      "M_CarnivalRed",
+      "M_DeepBlue",
+      "M_Gold_metal",
+      "M_Sand",
+      "M_Turquoise",
+      "M_White",
+      "M_WoodWarm"
+    ],
+    "category": "carnival",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~3 m carnival ticket booth facing -Y."
+  },
+  {
+    "name": "ferris_cabin",
+    "file": "ferris_cabin.glb",
+    "triangles": 1142,
+    "dimensions_m": [
+      1.869,
+      2.635,
+      1.8
+    ],
+    "materials": [
+      "M_BulbYellow_emit",
+      "M_CarnivalRed",
+      "M_Gold_metal",
+      "M_Iron_metal",
+      "M_Turquoise",
+      "M_WoodWarm"
+    ],
+    "category": "carnival",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Ferris-wheel gondola; hanger pivot ring at top (z ~2.35 above the ground origin)."
+  },
+  {
+    "name": "seashell",
+    "file": "seashell.glb",
+    "triangles": 1052,
+    "dimensions_m": [
+      1.164,
+      0.782,
+      0.522
+    ],
+    "materials": [
+      "M_Coral",
+      "M_Pearl",
+      "M_PetalPink",
+      "M_Sand"
+    ],
+    "category": "carnival",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1 m scallop shell standing upright, facing front."
+  },
+  {
+    "name": "smokestack",
+    "file": "smokestack.glb",
+    "triangles": 1818,
+    "dimensions_m": [
+      1.9,
+      8.25,
+      1.93
+    ],
+    "materials": [
+      "M_Brick",
+      "M_EnergyOrange_emit",
+      "M_FactoryPurple",
+      "M_Soot",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "factory",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~8.5 m brick smokestack with ladder."
+  },
+  {
+    "name": "assembly_arm",
+    "file": "assembly_arm.glb",
+    "triangles": 1484,
+    "dimensions_m": [
+      1.2,
+      1.98,
+      2.02
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_EnergyOrange_emit",
+      "M_FactoryPurple",
+      "M_Iron_metal",
+      "M_Soot",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "factory",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2.6 m robotic assembly arm with claw."
+  },
+  {
+    "name": "factory_crate_stack",
+    "file": "factory_crate_stack.glb",
+    "triangles": 2276,
+    "dimensions_m": [
+      2.139,
+      1.9,
+      1.134
+    ],
+    "materials": [
+      "M_FactoryPurple",
+      "M_FactoryPurpleLight",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "factory",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "Stack of three steel-banded crates."
+  },
+  {
+    "name": "warning_sign",
+    "file": "warning_sign.glb",
+    "triangles": 306,
+    "dimensions_m": [
+      0.977,
+      1.986,
+      0.418
+    ],
+    "materials": [
+      "M_Soot",
+      "M_Steel_metal",
+      "M_Warning"
+    ],
+    "category": "factory",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~1.9 m triangular warning sign on a post."
+  },
+  {
+    "name": "energy_tube",
+    "file": "energy_tube.glb",
+    "triangles": 1160,
+    "dimensions_m": [
+      1.062,
+      2.05,
+      0.9
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_Copper_metal",
+      "M_EnergyOrange_emit",
+      "M_FactoryPurple",
+      "M_FactoryPurpleLight",
+      "M_Glass_glass"
+    ],
+    "category": "factory",
+    "budget": "small",
+    "budget_max": 1500,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2.1 m glass energy tube with emissive core."
+  },
+  {
+    "name": "clock_face_broken",
+    "file": "clock_face_broken.glb",
+    "triangles": 1614,
+    "dimensions_m": [
+      2.418,
+      2.057,
+      0.859
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_ClockFace",
+      "M_FactoryPurple",
+      "M_Soot"
+    ],
+    "category": "factory",
+    "budget": "medium",
+    "budget_max": 5000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~2 m broken clock face standing on its rim, facing front."
+  },
+  {
+    "name": "fountain",
+    "file": "fountain.glb",
+    "triangles": 2884,
+    "dimensions_m": [
+      4.225,
+      3.152,
+      4.225
+    ],
+    "materials": [
+      "M_Cobble",
+      "M_StoneLight",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_Water_glass"
+    ],
+    "category": "hub",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~4.2 m wide festival fountain with water basin."
+  },
+  {
+    "name": "heart_machine",
+    "file": "heart_machine.glb",
+    "triangles": 13978,
+    "dimensions_m": [
+      8.0,
+      9.5,
+      8.0
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_BulbWarm_emit",
+      "M_Cobble",
+      "M_Copper_metal",
+      "M_FabricRed",
+      "M_Gold_metal",
+      "M_HeartCore_emit",
+      "M_Iron_metal",
+      "M_Pearl",
+      "M_PetalPink",
+      "M_RoofTerracotta",
+      "M_StoneLight",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_Violet"
+    ],
+    "category": "hub",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "child_nodes": [
+      "CoreSlot"
+    ],
+    "notes": "~9 m hub centrepiece. Child node 'CoreSlot' = the emissive heart core (swap/animate in Godot)."
+  },
+  {
+    "name": "festival_arch",
+    "file": "festival_arch.glb",
+    "triangles": 4304,
+    "dimensions_m": [
+      6.0,
+      6.54,
+      1.2
+    ],
+    "materials": [
+      "M_BulbWarm_emit",
+      "M_FabricRed",
+      "M_HeartRed",
+      "M_Iron_metal",
+      "M_PetalPink",
+      "M_RoofTerracotta",
+      "M_Rope",
+      "M_StoneLight",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WallCream",
+      "M_WoodWarm"
+    ],
+    "category": "hub",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~6.4 m festival gate, 4 m opening, faces front."
+  },
+  {
+    "name": "museum_building",
+    "file": "museum_building.glb",
+    "triangles": 6152,
+    "dimensions_m": [
+      8.023,
+      8.43,
+      6.8
+    ],
+    "materials": [
+      "M_Brass_metal",
+      "M_FabricRed",
+      "M_Gold_metal",
+      "M_Iron_metal",
+      "M_Pearl",
+      "M_RoofTerracotta",
+      "M_StoneLight",
+      "M_SunnyYellow",
+      "M_Teal",
+      "M_WallCream",
+      "M_WindowGlow_emit"
+    ],
+    "category": "hub",
+    "budget": "large",
+    "budget_max": 15000,
+    "origin": "ground",
+    "origin_ok": true,
+    "notes": "~8.5 m museum with columns, pediment and dome."
+  }
+]

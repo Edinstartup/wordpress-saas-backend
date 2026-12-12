@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="MovementConfig" format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/movement_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+walk_speed = 2.5
+run_speed = 6.2
+sprint_speed = 8.0
+ground_acceleration = 32.0
+ground_deceleration = 40.0
+turn_speed = 11.0
+carry_speed_multiplier = 0.75
+gravity = 28.0
+fall_gravity_multiplier = 1.3
+jump_cut_gravity_multiplier = 2.2
+jump_velocity = 9.5
+air_jump_velocity = 0.0
+air_control = 0.55
+terminal_velocity = 34.0
+coyote_time = 0.12
+jump_buffer = 0.15
+hard_landing_speed = 24.0
+height = 1.55
+radius = 0.46
+crawl_height = 1.55
+weight = 3.0
+step_height = 0.42
+max_floor_angle_deg = 46.0
+swim_speed = 3.6
+swim_accel = 10.0
+breath_time = 10.0

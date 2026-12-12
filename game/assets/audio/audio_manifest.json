@@ -1,0 +1,1232 @@
+[
+  {
+    "name": "menu_theme",
+    "file": "res://assets/audio/music/menu_theme.ogg",
+    "type": "music",
+    "duration_s": 58.182,
+    "peak_db": -1.51,
+    "loop": true,
+    "description": "Main theme — heroic-whimsical, F major 132 bpm; pulse lead, brass, strings, pluck arps (A A' B A'')",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "hub_festival",
+    "file": "res://assets/audio/music/hub_festival.ogg",
+    "type": "music",
+    "duration_s": 58.182,
+    "peak_db": -0.96,
+    "loop": true,
+    "description": "Festival town polka in 2/4 (G major) — accordion oom-pah, tuba, with a Balkan phrygian-dominant clarinet B section",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "world1_workshop",
+    "file": "res://assets/audio/music/world1_workshop.ogg",
+    "type": "music",
+    "duration_s": 71.111,
+    "peak_db": -1.25,
+    "loop": true,
+    "description": "Overgrown workshop — bouncy D mixolydian marimba & kalimba, upright bass, woodblock/shaker groove",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "world2_candy",
+    "file": "res://assets/audio/music/world2_candy.ogg",
+    "type": "music",
+    "duration_s": 57.6,
+    "peak_db": -1.17,
+    "loop": true,
+    "description": "Candy clouds — swung Bb major music box, glockenspiel & celesta with lush 7th chords",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "world3_gravity",
+    "file": "res://assets/audio/music/world3_gravity.ogg",
+    "type": "music",
+    "duration_s": 68.571,
+    "peak_db": -1.0,
+    "loop": true,
+    "description": "Upside-down neon city — E dorian synthwave/funk, slap synth bass, off-kilter 3+3+3+3+2+2 arps",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "world4_carnival",
+    "file": "res://assets/audio/music/world4_carnival.ogg",
+    "type": "music",
+    "duration_s": 55.385,
+    "peak_db": -1.33,
+    "loop": true,
+    "description": "Underwater carnival — D minor / F major calliope waltz with watery chorus and bubbles",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "world5_factory",
+    "file": "res://assets/audio/music/world5_factory.ogg",
+    "type": "music",
+    "duration_s": 60.0,
+    "peak_db": -0.98,
+    "loop": true,
+    "description": "Clockless factory — C minor ticking clockwork groove, sneaky bassoon and clarinet, anvil clanks",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "boss_theme",
+    "file": "res://assets/audio/music/boss_theme.ogg",
+    "type": "music",
+    "duration_s": 57.143,
+    "peak_db": -1.16,
+    "loop": true,
+    "description": "Boss battle — urgent D harmonic minor at 168 bpm, galloping strings, brass, quotes the main theme",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "final_theme",
+    "file": "res://assets/audio/music/final_theme.ogg",
+    "type": "music",
+    "duration_s": 58.182,
+    "peak_db": -1.34,
+    "loop": true,
+    "description": "Director Zero finale — C minor villain motif, main theme in minor then triumphant major, choir & organ",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "victory_jingle",
+    "file": "res://assets/audio/music/victory_jingle.ogg",
+    "type": "music",
+    "duration_s": 6.4,
+    "peak_db": -0.8,
+    "loop": false,
+    "description": "Level-complete fanfare (F major, not looped)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ending_theme",
+    "file": "res://assets/audio/music/ending_theme.ogg",
+    "type": "music",
+    "duration_s": 66.667,
+    "peak_db": -3.45,
+    "loop": true,
+    "description": "Warm slow reprise of the main theme — flute, piano and strings (72 bpm)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "credits_theme",
+    "file": "res://assets/audio/music/credits_theme.ogg",
+    "type": "music",
+    "duration_s": 60.952,
+    "peak_db": -1.53,
+    "loop": true,
+    "description": "Upbeat credits reprise (G major) — main theme, candy tune quote and a new farewell melody",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_town",
+    "file": "res://assets/audio/ambience/amb_town.ogg",
+    "type": "ambience",
+    "duration_s": 32.0,
+    "peak_db": -13.08,
+    "loop": true,
+    "description": "Festival town bed — gibberish crowd murmur, distant birds, far-off bell",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_workshop",
+    "file": "res://assets/audio/ambience/amb_workshop.ogg",
+    "type": "ambience",
+    "duration_s": 30.0,
+    "peak_db": -10.61,
+    "loop": true,
+    "description": "Overgrown workshop — birdsong, water trickle, wooden creaks",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_candy",
+    "file": "res://assets/audio/ambience/amb_candy.ogg",
+    "type": "ambience",
+    "duration_s": 28.0,
+    "peak_db": -10.44,
+    "loop": true,
+    "description": "Candy clouds — breathy shifting wind and soft pentatonic chimes",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_city",
+    "file": "res://assets/audio/ambience/amb_city.ogg",
+    "type": "ambience",
+    "duration_s": 30.0,
+    "peak_db": -15.75,
+    "loop": true,
+    "description": "Neon city — low electrical hum, transformer buzz, passing whooshes, neon crackle",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_underwater",
+    "file": "res://assets/audio/ambience/amb_underwater.ogg",
+    "type": "ambience",
+    "duration_s": 32.0,
+    "peak_db": -12.61,
+    "loop": true,
+    "description": "Underwater — muffled low drones, bubble clusters, distant whale-like swells",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_factory",
+    "file": "res://assets/audio/ambience/amb_factory.ogg",
+    "type": "ambience",
+    "duration_s": 24.0,
+    "peak_db": -13.8,
+    "loop": true,
+    "description": "Factory — machine hum, 1.5 s machine cycle thumps & ticks, steam hiss, clanks",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "amb_heart",
+    "file": "res://assets/audio/ambience/amb_heart.ogg",
+    "type": "ambience",
+    "duration_s": 36.0,
+    "peak_db": -11.58,
+    "loop": true,
+    "description": "Heart of Imagination — ethereal evolving lydian pad with shimmering sparkles",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "jump_caki",
+    "file": "res://assets/audio/sfx/jump_caki.wav",
+    "type": "sfx",
+    "duration_s": 0.16,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki's quick bright rising 'boing' jump",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "jump_defko",
+    "file": "res://assets/audio/sfx/jump_defko.wav",
+    "type": "sfx",
+    "duration_s": 0.2,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko's rounder, heavier jump with a soft thump",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "double_jump",
+    "file": "res://assets/audio/sfx/double_jump.wav",
+    "type": "sfx",
+    "duration_s": 0.612,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Two-stage rising pulse jump with sparkle",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "wall_jump",
+    "file": "res://assets/audio/sfx/wall_jump.wav",
+    "type": "sfx",
+    "duration_s": 0.2,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Wall kick-off thud and rising whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "air_dash",
+    "file": "res://assets/audio/sfx/air_dash.wav",
+    "type": "sfx",
+    "duration_s": 0.36,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Fast descending air whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "grapple_fire",
+    "file": "res://assets/audio/sfx/grapple_fire.wav",
+    "type": "sfx",
+    "duration_s": 0.431,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Grapple 'thwip' with rattling chain",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "grapple_attach",
+    "file": "res://assets/audio/sfx/grapple_attach.wav",
+    "type": "sfx",
+    "duration_s": 0.4,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Metallic clank as the grapple catches",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "grapple_release",
+    "file": "res://assets/audio/sfx/grapple_release.wav",
+    "type": "sfx",
+    "duration_s": 0.35,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Springy release boing with whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "land_soft",
+    "file": "res://assets/audio/sfx/land_soft.wav",
+    "type": "sfx",
+    "duration_s": 0.14,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Soft landing thump with dust",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "land_hard",
+    "file": "res://assets/audio/sfx/land_hard.wav",
+    "type": "sfx",
+    "duration_s": 0.35,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Heavy landing thump with crunch",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ground_slam",
+    "file": "res://assets/audio/sfx/ground_slam.wav",
+    "type": "sfx",
+    "duration_s": 1.234,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Big ground-slam boom with debris",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "charge_start",
+    "file": "res://assets/audio/sfx/charge_start.wav",
+    "type": "sfx",
+    "duration_s": 0.7,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Rising wind-up whine before a charge",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "charge_impact",
+    "file": "res://assets/audio/sfx/charge_impact.wav",
+    "type": "sfx",
+    "duration_s": 0.5,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Charge impact thud and crack",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "throw",
+    "file": "res://assets/audio/sfx/throw.wav",
+    "type": "sfx",
+    "duration_s": 0.24,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Throwing whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "pickup",
+    "file": "res://assets/audio/sfx/pickup.wav",
+    "type": "sfx",
+    "duration_s": 0.17,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Cute 'bwip' when picking an object up",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "push_loop",
+    "file": "res://assets/audio/sfx/push_loop.wav",
+    "type": "sfx",
+    "duration_s": 1.0,
+    "peak_db": -3.0,
+    "loop": true,
+    "description": "Loopable heavy block scrape (1 s, seamless)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "launch_companion",
+    "file": "res://assets/audio/sfx/launch_companion.wav",
+    "type": "sfx",
+    "duration_s": 0.5,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Springy launch of the companion with whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "switch_character",
+    "file": "res://assets/audio/sfx/switch_character.wav",
+    "type": "sfx",
+    "duration_s": 0.737,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Character swap chime + swish",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "companion_follow",
+    "file": "res://assets/audio/sfx/companion_follow.wav",
+    "type": "sfx",
+    "duration_s": 0.437,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Three-note 'come on' whistle",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "companion_stay",
+    "file": "res://assets/audio/sfx/companion_stay.wav",
+    "type": "sfx",
+    "duration_s": 0.463,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Two-note 'stay' whistle",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "splash_enter",
+    "file": "res://assets/audio/sfx/splash_enter.wav",
+    "type": "sfx",
+    "duration_s": 0.818,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Big splash entering water",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "swim_stroke",
+    "file": "res://assets/audio/sfx/swim_stroke.wav",
+    "type": "sfx",
+    "duration_s": 0.53,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Soft underwater swim stroke",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "bubble",
+    "file": "res://assets/audio/sfx/bubble.wav",
+    "type": "sfx",
+    "duration_s": 0.165,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Single bubble blip",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "spark_collect",
+    "file": "res://assets/audio/sfx/spark_collect.wav",
+    "type": "sfx",
+    "duration_s": 0.5,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Bright pitched spark pickup (tuned to E6, pitch-shiftable for combos)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ticket_collect",
+    "file": "res://assets/audio/sfx/ticket_collect.wav",
+    "type": "sfx",
+    "duration_s": 0.63,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Paper flutter + two-note ticket ding",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "core_collect",
+    "file": "res://assets/audio/sfx/core_collect.wav",
+    "type": "sfx",
+    "duration_s": 2.3,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Big dimension-core fanfare shimmer",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "heart_collect",
+    "file": "res://assets/audio/sfx/heart_collect.wav",
+    "type": "sfx",
+    "duration_s": 1.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Warm three-note heart pickup",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "checkpoint",
+    "file": "res://assets/audio/sfx/checkpoint.wav",
+    "type": "sfx",
+    "duration_s": 1.392,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Checkpoint bell chime with rising whoosh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "portal_enter",
+    "file": "res://assets/audio/sfx/portal_enter.wav",
+    "type": "sfx",
+    "duration_s": 2.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Swirling portal entry",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "level_complete_sting",
+    "file": "res://assets/audio/sfx/level_complete_sting.wav",
+    "type": "sfx",
+    "duration_s": 2.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Short level-complete brass sting",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "button_press",
+    "file": "res://assets/audio/sfx/button_press.wav",
+    "type": "sfx",
+    "duration_s": 0.062,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Button click + beep",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "lever_pull",
+    "file": "res://assets/audio/sfx/lever_pull.wav",
+    "type": "sfx",
+    "duration_s": 0.49,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ratcheting lever pull ending in a clunk",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "pressure_plate_down",
+    "file": "res://assets/audio/sfx/pressure_plate_down.wav",
+    "type": "sfx",
+    "duration_s": 0.25,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Stone pressure plate pressed",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "pressure_plate_up",
+    "file": "res://assets/audio/sfx/pressure_plate_up.wav",
+    "type": "sfx",
+    "duration_s": 0.13,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Pressure plate springs back up",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "door_open",
+    "file": "res://assets/audio/sfx/door_open.wav",
+    "type": "sfx",
+    "duration_s": 1.45,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Stone door grinding open",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "puzzle_solved",
+    "file": "res://assets/audio/sfx/puzzle_solved.wav",
+    "type": "sfx",
+    "duration_s": 2.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Rewarding puzzle-solved chime",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "puzzle_fail",
+    "file": "res://assets/audio/sfx/puzzle_fail.wav",
+    "type": "sfx",
+    "duration_s": 1.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Cartoon 'wah-wah-waah' fail",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "timer_tick",
+    "file": "res://assets/audio/sfx/timer_tick.wav",
+    "type": "sfx",
+    "duration_s": 0.07,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Wooden timer tick",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "mechanism_whir",
+    "file": "res://assets/audio/sfx/mechanism_whir.wav",
+    "type": "sfx",
+    "duration_s": 1.5,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Motorised mechanism whirring with gear ticks",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "break_wood",
+    "file": "res://assets/audio/sfx/break_wood.wav",
+    "type": "sfx",
+    "duration_s": 0.378,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Wooden crate breaking",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "break_stone",
+    "file": "res://assets/audio/sfx/break_stone.wav",
+    "type": "sfx",
+    "duration_s": 0.629,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Stone block breaking",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "bounce_pad",
+    "file": "res://assets/audio/sfx/bounce_pad.wav",
+    "type": "sfx",
+    "duration_s": 0.6,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Springy bounce-pad boing",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "crumble",
+    "file": "res://assets/audio/sfx/crumble.wav",
+    "type": "sfx",
+    "duration_s": 1.3,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Crumbling platform rubble",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "wind_gust",
+    "file": "res://assets/audio/sfx/wind_gust.wav",
+    "type": "sfx",
+    "duration_s": 1.584,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Wind gust swell",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "gravity_flip",
+    "file": "res://assets/audio/sfx/gravity_flip.wav",
+    "type": "sfx",
+    "duration_s": 0.8,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Gravity-flip whoomp",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "water_level_change",
+    "file": "res://assets/audio/sfx/water_level_change.wav",
+    "type": "sfx",
+    "duration_s": 2.0,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Gurgling water level change",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "enemy_alert",
+    "file": "res://assets/audio/sfx/enemy_alert.wav",
+    "type": "sfx",
+    "duration_s": 0.2,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Enemy noticed you '!' beeps",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "enemy_telegraph",
+    "file": "res://assets/audio/sfx/enemy_telegraph.wav",
+    "type": "sfx",
+    "duration_s": 0.65,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Enemy wind-up telegraph",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "enemy_attack",
+    "file": "res://assets/audio/sfx/enemy_attack.wav",
+    "type": "sfx",
+    "duration_s": 0.25,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Enemy swipe attack",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "enemy_hit",
+    "file": "res://assets/audio/sfx/enemy_hit.wav",
+    "type": "sfx",
+    "duration_s": 0.12,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Cartoon bonk when an enemy is hit",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "enemy_defeat",
+    "file": "res://assets/audio/sfx/enemy_defeat.wav",
+    "type": "sfx",
+    "duration_s": 0.91,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Enemy poof with descending blips",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "boss_roar",
+    "file": "res://assets/audio/sfx/boss_roar.wav",
+    "type": "sfx",
+    "duration_s": 2.4,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Cartoon mechanical boss roar",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "boss_hit",
+    "file": "res://assets/audio/sfx/boss_hit.wav",
+    "type": "sfx",
+    "duration_s": 0.9,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Heavy metallic boss hit",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "boss_defeat_explosion",
+    "file": "res://assets/audio/sfx/boss_defeat_explosion.wav",
+    "type": "sfx",
+    "duration_s": 3.2,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Multi-stage boss explosion with sparkles",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "damage_caki",
+    "file": "res://assets/audio/sfx/damage_caki.wav",
+    "type": "sfx",
+    "duration_s": 0.18,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki takes damage (thud + squeak)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "damage_defko",
+    "file": "res://assets/audio/sfx/damage_defko.wav",
+    "type": "sfx",
+    "duration_s": 0.24,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko takes damage (thud + low squeak)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "knockout",
+    "file": "res://assets/audio/sfx/knockout.wav",
+    "type": "sfx",
+    "duration_s": 1.459,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Dizzy slide-whistle knockout with tweeting birds",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "respawn",
+    "file": "res://assets/audio/sfx/respawn.wav",
+    "type": "sfx",
+    "duration_s": 1.499,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Magical rising respawn shimmer",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_move",
+    "file": "res://assets/audio/sfx/ui_move.wav",
+    "type": "sfx",
+    "duration_s": 0.03,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu cursor move tick",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_select",
+    "file": "res://assets/audio/sfx/ui_select.wav",
+    "type": "sfx",
+    "duration_s": 0.18,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu confirm (two notes up)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_back",
+    "file": "res://assets/audio/sfx/ui_back.wav",
+    "type": "sfx",
+    "duration_s": 0.18,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu back (two notes down)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_open",
+    "file": "res://assets/audio/sfx/ui_open.wav",
+    "type": "sfx",
+    "duration_s": 0.52,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu open swish + chime",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_close",
+    "file": "res://assets/audio/sfx/ui_close.wav",
+    "type": "sfx",
+    "duration_s": 0.45,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu close swish + chime",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "ui_error",
+    "file": "res://assets/audio/sfx/ui_error.wav",
+    "type": "sfx",
+    "duration_s": 0.23,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Menu error double buzz",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "dialogue_blip_caki",
+    "file": "res://assets/audio/sfx/dialogue_blip_caki.wav",
+    "type": "sfx",
+    "duration_s": 0.082,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki dialogue blip (high, short)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "dialogue_blip_defko",
+    "file": "res://assets/audio/sfx/dialogue_blip_defko.wav",
+    "type": "sfx",
+    "duration_s": 0.097,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko dialogue blip (low, short)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "dialogue_blip_professor",
+    "file": "res://assets/audio/sfx/dialogue_blip_professor.wav",
+    "type": "sfx",
+    "duration_s": 0.08,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Professor dialogue blip",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "dialogue_blip_zero",
+    "file": "res://assets/audio/sfx/dialogue_blip_zero.wav",
+    "type": "sfx",
+    "duration_s": 0.08,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Director Zero robotic dialogue blip",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "dialogue_blip_npc",
+    "file": "res://assets/audio/sfx/dialogue_blip_npc.wav",
+    "type": "sfx",
+    "duration_s": 0.082,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Generic NPC dialogue blip",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "cinematic_whoosh",
+    "file": "res://assets/audio/sfx/cinematic_whoosh.wav",
+    "type": "sfx",
+    "duration_s": 2.242,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Long cinematic whoosh with sub drop",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "explosion_magic",
+    "file": "res://assets/audio/sfx/explosion_magic.wav",
+    "type": "sfx",
+    "duration_s": 1.8,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Sparkly magical explosion",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "reality_crack",
+    "file": "res://assets/audio/sfx/reality_crack.wav",
+    "type": "sfx",
+    "duration_s": 1.9,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Reality cracking like glass with a deep drop",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_grass_1",
+    "file": "res://assets/audio/sfx/footstep_grass_1.wav",
+    "type": "sfx",
+    "duration_s": 0.16,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on grass (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_grass_2",
+    "file": "res://assets/audio/sfx/footstep_grass_2.wav",
+    "type": "sfx",
+    "duration_s": 0.16,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on grass (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_grass_3",
+    "file": "res://assets/audio/sfx/footstep_grass_3.wav",
+    "type": "sfx",
+    "duration_s": 0.16,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on grass (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_stone_1",
+    "file": "res://assets/audio/sfx/footstep_stone_1.wav",
+    "type": "sfx",
+    "duration_s": 0.1,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on stone (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_stone_2",
+    "file": "res://assets/audio/sfx/footstep_stone_2.wav",
+    "type": "sfx",
+    "duration_s": 0.098,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on stone (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_stone_3",
+    "file": "res://assets/audio/sfx/footstep_stone_3.wav",
+    "type": "sfx",
+    "duration_s": 0.1,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on stone (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_wood_1",
+    "file": "res://assets/audio/sfx/footstep_wood_1.wav",
+    "type": "sfx",
+    "duration_s": 0.14,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on wood (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_wood_2",
+    "file": "res://assets/audio/sfx/footstep_wood_2.wav",
+    "type": "sfx",
+    "duration_s": 0.14,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on wood (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_wood_3",
+    "file": "res://assets/audio/sfx/footstep_wood_3.wav",
+    "type": "sfx",
+    "duration_s": 0.14,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on wood (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_metal_1",
+    "file": "res://assets/audio/sfx/footstep_metal_1.wav",
+    "type": "sfx",
+    "duration_s": 0.32,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on metal (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_metal_2",
+    "file": "res://assets/audio/sfx/footstep_metal_2.wav",
+    "type": "sfx",
+    "duration_s": 0.32,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on metal (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_metal_3",
+    "file": "res://assets/audio/sfx/footstep_metal_3.wav",
+    "type": "sfx",
+    "duration_s": 0.32,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on metal (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_candy_1",
+    "file": "res://assets/audio/sfx/footstep_candy_1.wav",
+    "type": "sfx",
+    "duration_s": 0.12,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on candy (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_candy_2",
+    "file": "res://assets/audio/sfx/footstep_candy_2.wav",
+    "type": "sfx",
+    "duration_s": 0.12,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on candy (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_candy_3",
+    "file": "res://assets/audio/sfx/footstep_candy_3.wav",
+    "type": "sfx",
+    "duration_s": 0.12,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on candy (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_water_1",
+    "file": "res://assets/audio/sfx/footstep_water_1.wav",
+    "type": "sfx",
+    "duration_s": 0.22,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on water (variant 1)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_water_2",
+    "file": "res://assets/audio/sfx/footstep_water_2.wav",
+    "type": "sfx",
+    "duration_s": 0.22,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on water (variant 2)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "footstep_water_3",
+    "file": "res://assets/audio/sfx/footstep_water_3.wav",
+    "type": "sfx",
+    "duration_s": 0.22,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Footstep on water (variant 3)",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_happy",
+    "file": "res://assets/audio/voice/caki_happy.wav",
+    "type": "voice",
+    "duration_s": 0.458,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: happy",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_laugh",
+    "file": "res://assets/audio/voice/caki_laugh.wav",
+    "type": "voice",
+    "duration_s": 1.022,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: laugh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_surprise",
+    "file": "res://assets/audio/voice/caki_surprise.wav",
+    "type": "voice",
+    "duration_s": 0.436,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: surprise",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_hurt",
+    "file": "res://assets/audio/voice/caki_hurt.wav",
+    "type": "voice",
+    "duration_s": 0.294,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: hurt",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_effort",
+    "file": "res://assets/audio/voice/caki_effort.wav",
+    "type": "voice",
+    "duration_s": 0.276,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: effort",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_confused",
+    "file": "res://assets/audio/voice/caki_confused.wav",
+    "type": "voice",
+    "duration_s": 0.424,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: confused",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "caki_cheer",
+    "file": "res://assets/audio/voice/caki_cheer.wav",
+    "type": "voice",
+    "duration_s": 0.584,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Ćaki (high, quick) gibberish voice reaction: cheer",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_happy",
+    "file": "res://assets/audio/voice/defko_happy.wav",
+    "type": "voice",
+    "duration_s": 0.666,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: happy",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_laugh",
+    "file": "res://assets/audio/voice/defko_laugh.wav",
+    "type": "voice",
+    "duration_s": 1.122,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: laugh",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_surprise",
+    "file": "res://assets/audio/voice/defko_surprise.wav",
+    "type": "voice",
+    "duration_s": 0.554,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: surprise",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_hurt",
+    "file": "res://assets/audio/voice/defko_hurt.wav",
+    "type": "voice",
+    "duration_s": 0.424,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: hurt",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_effort",
+    "file": "res://assets/audio/voice/defko_effort.wav",
+    "type": "voice",
+    "duration_s": 0.354,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: effort",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_confused",
+    "file": "res://assets/audio/voice/defko_confused.wav",
+    "type": "voice",
+    "duration_s": 0.666,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: confused",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  },
+  {
+    "name": "defko_cheer",
+    "file": "res://assets/audio/voice/defko_cheer.wav",
+    "type": "voice",
+    "duration_s": 0.684,
+    "peak_db": -3.0,
+    "loop": false,
+    "description": "Defko (low, warm, chuckly) gibberish voice reaction: cheer",
+    "license": "Original, procedurally generated for this project (CC0-equivalent, owned by project)"
+  }
+]
