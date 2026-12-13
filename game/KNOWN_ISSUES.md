@@ -26,6 +26,8 @@ This list is intentionally candid. Items marked **PLACEHOLDER / TEMPORARY** are 
 - Dialogue in Bosnian/Serbian (primary) and English was written for this project; a native-speaker editorial pass is recommended.
 
 ## Minor
+- The low-poly look comes from automatic simplification at load time, not hand-made low-poly models. Very small details can lose shape, and per-vertex PS1 "jitter" / affine texture warping are not emulated.
+- Level layouts themselves are still built from rectangular platforms. The terrain, colours and outlines blend them in, but the levels were not re-sculpted into organic shapes.
 - Natural terrain is generated procedurally around the hand-built levels; it isn't hand-sculpted.
   - Hills and mountains are scenery; they can't be explored.
   - The playable route is unchanged: the generator keeps every gameplay object, spark arc and route segment clear.

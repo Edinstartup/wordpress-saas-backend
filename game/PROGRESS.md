@@ -44,6 +44,11 @@ Legend: ✅ implemented and verified by automated tests or validator · 🟢 imp
   - Hills and snow-capped (themed) mountain ranges rise further out.
   - The hub sits in a valley ringed by cliffs and hills, with a winding river; the cliffs act as natural barriers.
   - Decoration is scattered across the slopes.
+- 🟢 "PS1 cartoon" look (on by default, toggle in Settings → Graphics):
+  - At level load, every model gets a low-poly, flat-shaded version: about 40% of its triangles, simplified with meshoptimizer via `SurfaceTool.generate_lod`.
+  - A compositor post-process draws resolution-scaled ink outlines on everything: depth silhouettes, creases and colour edges.
+  - Rendering stays at full resolution.
+- 🟢 Terrain blends into the levels: it takes each world's ground and wall colours, and the hub's edge continues as a walkable meadow with grass, hills and wandering mountain ranges instead of a square cliff.
 - 🟢 Toon shading family, wind foliage, stylized water with foam, sky with clouds, energy and collectible shaders, outlines on enemies, particles, MultiMesh grass, fog, glow, SSAO
 - 🟢 Juicy UI: animated buttons, focus navigation, controller support, high-contrast prompts, subtitle sizes
 - 🟢 Accessibility: subtitle size, high-contrast prompts, camera shake scale, reduced flashing, sprint toggle, extended timers, jump assist, navigation-hint arrow

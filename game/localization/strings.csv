@@ -443,6 +443,7 @@ SET_REDUCED_FLASH,Manje treptanja,Reduced flashing
 SET_RENDER_SCALE,Skala renderovanja,Render scale
 SET_RESOLUTION,Rezolucija,Resolution
 SET_RESTORE_DEFAULTS,Vrati zadane kontrole,Restore default controls
+SET_RETRO,Retro stil (pikseli i obrisi),Retro style (pixels and outlines)
 SET_SHADOWS,Kvalitet sjena,Shadow quality
 SET_SHAKE,Trešnja kamere,Camera shake
 SET_SMALL,Mala,Small

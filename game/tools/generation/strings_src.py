@@ -199,7 +199,7 @@ for k, bs, en in [
     ("SET_PRESET", "Grafički profil", "Graphics preset"), ("SET_LOW", "Nisko", "Low"), ("SET_MEDIUM", "Srednje", "Medium"), ("SET_HIGH", "Visoko", "High"), ("SET_ULTRA", "Ultra", "Ultra"),
     ("SET_WINDOW_MODE", "Prikaz", "Display mode"), ("SET_FULLSCREEN", "Cijeli ekran", "Fullscreen"), ("SET_BORDERLESS", "Prozor bez okvira", "Borderless window"), ("SET_WINDOWED", "Prozor", "Windowed"),
     ("SET_RESOLUTION", "Rezolucija", "Resolution"), ("SET_VSYNC", "Vertikalna sinhronizacija", "VSync"), ("SET_FPS_LIMIT", "Ograničenje FPS", "FPS limit"), ("SET_UNLIMITED", "Bez ograničenja", "Unlimited"),
-    ("SET_SHADOWS", "Kvalitet sjena", "Shadow quality"), ("SET_OFF", "Isključeno", "Off"), ("SET_MSAA", "Anti-aliasing (MSAA)", "Anti-aliasing (MSAA)"), ("SET_FXAA", "FXAA", "FXAA"),
+    ("SET_SHADOWS", "Kvalitet sjena", "Shadow quality"), ("SET_OFF", "Isključeno", "Off"), ("SET_MSAA", "Anti-aliasing (MSAA)", "Anti-aliasing (MSAA)"), ("SET_FXAA", "FXAA", "FXAA"), ("SET_RETRO", "Retro stil (pikseli i obrisi)", "Retro style (pixels and outlines)"),
     ("SET_RENDER_SCALE", "Skala renderovanja", "Render scale"), ("SET_SSAO", "Ambijentalna okluzija", "Ambient occlusion"), ("SET_PARTICLES", "Kvalitet čestica", "Particle quality"),
     ("SET_VOL_MASTER", "Glavna jačina", "Master volume"), ("SET_VOL_MUSIC", "Muzika", "Music"), ("SET_VOL_SFX", "Efekti", "Effects"), ("SET_VOL_DIALOGUE", "Dijalog", "Dialogue"),
     ("SET_VOL_AMBIENCE", "Ambijent", "Ambience"), ("SET_VOL_UI", "Meni", "Interface"),

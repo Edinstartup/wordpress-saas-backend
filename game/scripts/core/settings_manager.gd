@@ -17,6 +17,7 @@ const DEFAULTS: Dictionary = {
 		"render_scale": 1.0,
 		"ssao": true,
 		"particle_quality": 2,  # 0 low, 1 medium, 2 high
+		"retro_style": true,  # PS1-style low-poly faceted models + cartoon ink outlines
 	},
 	"audio": {
 		"master": 0.9,
@@ -180,11 +181,24 @@ func _apply_graphics() -> void:
 	var msaa_map: Array[Viewport.MSAA] = [Viewport.MSAA_DISABLED, Viewport.MSAA_2X, Viewport.MSAA_4X]
 	vp.msaa_3d = msaa_map[clampi(get_int("graphics", "msaa"), 0, 2)]
 	vp.screen_space_aa = Viewport.SCREEN_SPACE_AA_FXAA if get_bool("graphics", "fxaa") else Viewport.SCREEN_SPACE_AA_DISABLED
-	vp.scaling_3d_scale = clampf(get_float("graphics", "render_scale"), 0.5, 1.0)
+	_apply_render_scale()
+	if not vp.size_changed.is_connected(_apply_render_scale):
+		vp.size_changed.connect(_apply_render_scale)
 	var sq: int = get_int("graphics", "shadow_quality")
 	var shadow_sizes: Array[int] = [512, 2048, 4096, 8192]
 	RenderingServer.directional_shadow_atlas_set_size(shadow_sizes[clampi(sq, 0, 3)], true)
 	vp.positional_shadow_atlas_size = shadow_sizes[clampi(sq, 0, 3)]
+
+
+## Full-resolution rendering; retro style only adds outlines and low-poly models.
+func _apply_render_scale() -> void:
+	var vp: Viewport = get_tree().root
+	vp.scaling_3d_mode = Viewport.SCALING_3D_MODE_BILINEAR
+	vp.scaling_3d_scale = clampf(get_float("graphics", "render_scale"), 0.5, 1.0)
+
+
+func retro_enabled() -> bool:
+	return get_bool("graphics", "retro_style")
 
 
 ## Particle amount multiplier used by effect spawners.

@@ -52,6 +52,7 @@ void fragment() {
 	vec3 col = mix(side, top_color.rgb, t);
 	col = mix(col, accent_color.rgb, smoothstep(0.58, 0.8, n2) * 0.5 * t);
 	col *= 1.0 + paint * paint_strength * 2.0;
+	NORMAL = normalize(cross(dFdy(VERTEX), dFdx(VERTEX)));  // low-poly faceted look
 	ALBEDO = col;
 	ROUGHNESS = 0.85;
 	SPECULAR = 0.2;

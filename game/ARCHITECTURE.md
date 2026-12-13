@@ -86,6 +86,19 @@ Recovery runs path recalculation, then breadcrumbs, then a "bond warp" to a safe
 ## Levels
 `LevelBase` builds the environment (`EnvironmentBuilder`), then calls `build(kit)`. After that it spawns the party, camera and HUD, bakes navigation, registers with `GameManager` and plays the intro conversation. `LevelKit` provides placement helpers (slabs, pillars, ramps, stairs, crawl tunnels, props, scatter, MultiMesh grass, collectibles with deterministic IDs, every mechanism, puzzles, enemies, NPCs, triggers, camera zones). It also records the mandatory route for the validator. `BossLevel` adds the boss lifecycle and core restoration.
 
+### Retro (PS1 cartoon) style
+Low-poly models: `MaterialLibrary.low_poly()` runs from `toonify()` when `graphics/retro_style` is on.
+- For each triangle surface it indexes the mesh, simplifies it to ~40% with `SurfaceTool.generate_lod` (meshes under 120 triangles are kept), then de-indexes it and regenerates flat normals.
+- Skin weights are kept; meshes with blend shapes are skipped.
+- The result is cached per source mesh.
+- Shader-based level geometry and terrain get faceting from derivative normals.
+
+Outlines: `scripts/world/retro_post_effect.gd` is a `CompositorEffect` (compute shader, POST_TRANSPARENT) that `EnvironmentBuilder` attaches to every WorldEnvironment.
+1. Pass 0 copies colour into a scratch texture.
+2. Pass 1 draws ink lines from depth silhouettes (inner and outer side, skipping features thinner than the line), depth-curvature creases, and colour edges that sit on a depth step.
+
+Line width scales with screen height. Colour quantisation and dither are available but off by default (`color_levels` 255, `dither_amount` 0).
+
 ### Natural terrain
 `scripts/world/terrain_builder.gd` runs after a level's `build()`.
 

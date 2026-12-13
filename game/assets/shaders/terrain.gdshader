@@ -11,6 +11,7 @@ uniform vec4 shore_color : source_color = vec4(0.85, 0.78, 0.58, 1.0); // near w
 uniform float water_level = -20.0;
 uniform float peak_height = 30.0;
 uniform float hill_height = 8.0;
+uniform float base_height = 0.0;
 uniform float paint_scale = 0.08;
 
 varying vec3 wp;
@@ -36,9 +37,9 @@ void vertex() {
 void fragment() {
 	float n = noise(wp * paint_scale) * 0.6 + noise(wp * paint_scale * 4.0) * 0.4;
 	float h = wp.y;
-	vec3 col = mix(low_color.rgb, mid_color.rgb, smoothstep(0.0, hill_height, h + n * 3.0));
+	vec3 col = mix(low_color.rgb, mid_color.rgb, smoothstep(base_height + 1.0, hill_height, h + n * 3.0));
 	// Shore band.
-	col = mix(shore_color.rgb, col, smoothstep(water_level + 0.5, water_level + 2.5 + n, h));
+	col = mix(shore_color.rgb, col, smoothstep(water_level + 0.15, water_level + 0.8 + n * 0.5, h));
 	// Cliffs on steep slopes.
 	float slope = 1.0 - wn.y;
 	float cliff = smoothstep(0.32, 0.5, slope + (n - 0.5) * 0.15);
@@ -48,6 +49,7 @@ void fragment() {
 	float peak = smoothstep(peak_height - 4.0, peak_height + 2.0, h + n * 6.0) * (1.0 - cliff * 0.6);
 	col = mix(col, peak_color.rgb, peak);
 	col *= 0.92 + n * 0.16;
+	NORMAL = normalize(cross(dFdy(VERTEX), dFdx(VERTEX)));  // low-poly faceted look
 	ALBEDO = col;
 	ROUGHNESS = 0.95;
 	RIM = 0.15;

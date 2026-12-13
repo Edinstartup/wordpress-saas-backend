@@ -167,6 +167,9 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 	ridge.seed = noise.seed + 7
 	ridge.frequency = 0.006
 	ridge.fractal_type = FastNoiseLite.FRACTAL_RIDGED
+	var warp := FastNoiseLite.new()
+	warp.seed = noise.seed + 21
+	warp.frequency = 0.009
 	var river := FastNoiseLite.new()
 	river.seed = noise.seed + 13
 	river.frequency = 0.008
@@ -181,18 +184,23 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 			var hn: float = noise.get_noise_2d(x, z)
 			var mountain: float = (ridge.get_noise_2d(x, z) * 0.5 + 0.5)
 			var dd: float = dist[i]
+			# Warped distance: ranges wander instead of tracing the level's rectangular outline.
+			var dw: float = dd + warp.get_noise_2d(x, z) * 22.0
+			# Rim of tall peaks at the edge of the terrain (no walking off the world).
+			var edge_cells: int = mini(mini(ix, nx - 1 - ix), mini(iz, nz - 1 - iz))
+			var rim: float = (1.0 - smoothstep(0.0, 4.0, float(edge_cells))) * 45.0
 			if state[i] == 2:
-				h[i] = bottom[i] - 1.0
+				h[i] = bottom[i] - 0.1  # rock column right up to the underside of the ground
 				continue
 			if mode == &"valley":
 				if outside[i] == 0:
 					h[i] = deep_y  # canal / hatch / pits inside the play area stay open
 					continue
-				var base: float = near_top[i] - 0.35
-				var cliff: float = smoothstep(1.5, 6.0, dd) * (8.0 + hn * 3.0)
-				var hills: float = smoothstep(8.0, 40.0, dd) * (6.0 + hn * 6.0)
-				var mount: float = smoothstep(28.0, 75.0, dd) * (10.0 + mountain * 38.0)
-				var hv: float = base + cliff + hills + mount
+				# Meadow flush with the ground edge, rolling hills, then a steep mountain wall.
+				var base: float = near_top[i] - 0.03
+				var hills: float = smoothstep(4.0, 30.0, maxf(dd, dw * 0.9)) * (3.0 + hn * 5.0)
+				var mount: float = smoothstep(28.0, 70.0, dw) * (6.0 + pow(mountain, 1.6) * 60.0)
+				var hv: float = base + maxf(hills, 0.0) + mount + rim
 				# Winding river through the valley beyond the play area.
 				var rv: float = absf(river.get_noise_2d(x, z))
 				if dd > 10.0 and dd < 45.0 and rv < 0.07:
@@ -201,8 +209,8 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 			else:
 				var canyon: float = deep_y + hn * 1.5
 				var hills: float = smoothstep(9.0, 26.0, dd) * ((ref_y - deep_y) + 2.0 + hn * 6.0)
-				var mount: float = smoothstep(26.0, 75.0, dd) * (10.0 + mountain * 42.0)
-				h[i] = canyon + hills + mount
+				var mount: float = smoothstep(26.0, 75.0, maxf(dd, dw)) * (4.0 + pow(mountain, 1.6) * 58.0)
+				h[i] = canyon + hills + mount + rim
 	# 6. Mesh.
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -230,7 +238,14 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 	level.add_child(holder)
 	var mi := MeshInstance3D.new()
 	mi.mesh = mesh
-	var pal: Dictionary = PALETTES.get(theme_id, PALETTES[&"hub"])
+	var pal: Dictionary = (PALETTES.get(theme_id, PALETTES[&"hub"]) as Dictionary).duplicate()
+	# Terrain wears the level's own ground / wall colours so slabs and land read as one.
+	var th_d: Dictionary = WorldThemes.get_theme(theme_id)
+	if th_d.has("top"):
+		pal["low"] = th_d["top"]
+		pal["mid"] = (th_d["top"] as Color).darkened(0.12)
+	if th_d.has("side"):
+		pal["cliff"] = (th_d["side"] as Color).darkened(0.08)
 	var mat := ShaderMaterial.new()
 	mat.shader = MaterialLibrary.shader("res://assets/shaders/terrain.gdshader")
 	mat.set_shader_parameter("low_color", pal["low"])
@@ -239,8 +254,9 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 	mat.set_shader_parameter("peak_color", pal["peak"])
 	mat.set_shader_parameter("shore_color", pal["shore"])
 	mat.set_shader_parameter("water_level", water_y)
-	mat.set_shader_parameter("hill_height", ref_y + 6.0)
-	mat.set_shader_parameter("peak_height", ref_y + 30.0)
+	mat.set_shader_parameter("hill_height", ref_y + 8.0)
+	mat.set_shader_parameter("base_height", ref_y)
+	mat.set_shader_parameter("peak_height", ref_y + 38.0)
 	mi.material_override = mat
 	holder.add_child(mi)
 	# Collision (terrain is solid; it is outside the navmesh source on purpose).
@@ -285,7 +301,9 @@ static func build(level: Node3D, theme_id: StringName, kill_y: float, mode: Stri
 					(sb as Node3D).global_position.y += dy
 	holder.set_meta(&"grid", grid)
 	# Decoration on gentle hill slopes (trees, rocks, themed props).
-	_decorate(holder, theme_id, h, dist, state, nx, nz, x0, z0, step, water_y, noise.seed)
+	_decorate(holder, theme_id, h, dist, state, nx, nz, x0, z0, step, water_y, noise.seed, 7.0 if mode == &"valley" else 16.0, 130 if mode == &"valley" else 70)
+	if mode == &"valley":
+		_meadow_grass(holder, pal["low"], h, dist, state, outside, nx, nz, x0, z0, step, water_y, noise.seed)
 	holder.set_meta(&"water_y", water_y)
 	holder.set_meta(&"ref_y", ref_y)
 	return holder
@@ -353,7 +371,42 @@ static func _ray(space: PhysicsDirectSpaceState3D, from: Vector3, to: Vector3) -
 	return {}
 
 
-static func _decorate(holder: Node3D, theme_id: StringName, h: PackedFloat32Array, dist: PackedFloat32Array, state: PackedByteArray, nx: int, nz: int, x0: float, z0: float, step: float, water_y: float, seed_v: int) -> void:
+## Grass carpet on the meadow around the hub (one MultiMesh draw).
+static func _meadow_grass(holder: Node3D, base: Color, h: PackedFloat32Array, dist: PackedFloat32Array, state: PackedByteArray, outside: PackedByteArray, nx: int, nz: int, x0: float, z0: float, step: float, water_y: float, seed_v: int) -> void:
+	var rng := RandomNumberGenerator.new()
+	rng.seed = seed_v + 3
+	var grid := {"h": h, "nx": nx, "nz": nz, "x0": x0, "z0": z0, "step": step}
+	var xf: Array[Transform3D] = []
+	for t: int in 9000:
+		var x: float = x0 + rng.randf() * (nx - 1) * step
+		var z: float = z0 + rng.randf() * (nz - 1) * step
+		var ix: int = int(round((x - x0) / step))
+		var iz: int = int(round((z - z0) / step))
+		var i: int = iz * nx + ix
+		if state[i] != 0 or outside[i] == 0 or dist[i] > 34.0:
+			continue
+		var y: float = sample(grid, x, z)
+		if y < water_y + 0.2:
+			continue
+		var sc: float = rng.randf_range(0.7, 1.4)
+		xf.append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(sc, sc * rng.randf_range(0.8, 1.5), sc)), Vector3(x, y, z)))
+		if xf.size() >= 4000:
+			break
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_3D
+	mm.mesh = LevelKit._grass_mesh()
+	mm.instance_count = xf.size()
+	for k: int in xf.size():
+		mm.set_instance_transform(k, xf[k])
+	var mmi := MultiMeshInstance3D.new()
+	mmi.multimesh = mm
+	mmi.material_override = MaterialLibrary.foliage(base.darkened(0.1), base.lightened(0.3), 0.12, 0.5)
+	mmi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	mmi.visibility_range_end = 60.0
+	holder.add_child(mmi)
+
+
+static func _decorate(holder: Node3D, theme_id: StringName, h: PackedFloat32Array, dist: PackedFloat32Array, state: PackedByteArray, nx: int, nz: int, x0: float, z0: float, step: float, water_y: float, seed_v: int, min_dist: float = 16.0, max_count: int = 70) -> void:
 	var rng := RandomNumberGenerator.new()
 	rng.seed = seed_v
 	var deco: Dictionary = {
@@ -364,12 +417,12 @@ static func _decorate(holder: Node3D, theme_id: StringName, h: PackedFloat32Arra
 	var names: Array = deco.get(theme_id, deco[&"hub"])
 	var placed: int = 0
 	var tries: int = 0
-	while placed < 70 and tries < 2500:
+	while placed < max_count and tries < 4000:
 		tries += 1
 		var ix: int = rng.randi_range(1, nx - 2)
 		var iz: int = rng.randi_range(1, nz - 2)
 		var i: int = iz * nx + ix
-		if state[i] != 0 or dist[i] < 16.0 or h[i] < water_y + 0.8:
+		if state[i] != 0 or dist[i] < min_dist or h[i] < water_y + 0.8:
 			continue
 		var slope: float = maxf(absf(h[i + 1] - h[i - 1]), absf(h[i + nx] - h[i - nx])) / (2.0 * step)
 		if slope > 0.7:

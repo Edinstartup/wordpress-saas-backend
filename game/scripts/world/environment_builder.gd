@@ -35,6 +35,11 @@ static func build(parent: Node, theme: Dictionary) -> Dictionary:
 	env.adjustment_saturation = 1.08
 	env.adjustment_contrast = 1.04
 	environment.environment = env
+	var retro := RetroPostEffect.new()
+	retro.enabled = SettingsManager.retro_enabled()
+	var comp := Compositor.new()
+	comp.compositor_effects = [retro]
+	environment.compositor = comp
 	parent.add_child(environment)
 	var sun := DirectionalLight3D.new()
 	sun.name = "Sun"
@@ -51,6 +56,7 @@ static func build(parent: Node, theme: Dictionary) -> Dictionary:
 		if is_instance_valid(sun):
 			sun.shadow_enabled = SettingsManager.shadows_enabled()
 			env.ssao_enabled = SettingsManager.get_bool("graphics", "ssao")
+			retro.enabled = SettingsManager.retro_enabled()
 	EventBus.settings_applied.connect(cb)
 	sun.tree_exiting.connect(func() -> void:
 		if EventBus.settings_applied.is_connected(cb):

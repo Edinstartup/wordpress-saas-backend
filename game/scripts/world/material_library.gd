@@ -130,10 +130,13 @@ static func outline() -> ShaderMaterial:
 ## Converts every material of an imported model to the game's toon look,
 ## honouring the naming convention (_emit, _glass, _metal) from ART_STYLE.md.
 static func toonify(root: Node, outline_thickness: float = 0.0) -> void:
+	var lowpoly: bool = SettingsManager.retro_enabled()
 	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
 		var mi := n as MeshInstance3D
 		if mi.mesh == null:
 			continue
+		if lowpoly and mi.mesh is ArrayMesh:
+			mi.mesh = low_poly(mi.mesh as ArrayMesh)
 		for s: int in mi.mesh.get_surface_count():
 			var src: Material = mi.get_surface_override_material(s)
 			if src == null:
@@ -141,6 +144,47 @@ static func toonify(root: Node, outline_thickness: float = 0.0) -> void:
 			if not src is StandardMaterial3D:
 				continue
 			mi.set_surface_override_material(s, _convert(src as StandardMaterial3D, outline_thickness))
+
+
+static var _low: Dictionary = {}
+
+## PS1-style low-poly version of a mesh: simplified to ~40% of its triangles
+## (small meshes are kept) and flat-shaded so every facet reads. Cached per mesh.
+## Skin weights survive; meshes with blend shapes are left untouched.
+static func low_poly(src: ArrayMesh) -> ArrayMesh:
+	var key: int = src.get_instance_id()
+	if _low.has(key):
+		return _low[key]
+	if src.get_blend_shape_count() > 0:
+		_low[key] = src
+		return src
+	var out := ArrayMesh.new()
+	for s: int in src.get_surface_count():
+		if src.surface_get_primitive_type(s) != Mesh.PRIMITIVE_TRIANGLES:
+			out.add_surface_from_arrays(src.surface_get_primitive_type(s), src.surface_get_arrays(s))
+			out.surface_set_material(out.get_surface_count() - 1, src.surface_get_material(s))
+			continue
+		var st := SurfaceTool.new()
+		st.create_from(src, s)
+		st.index()
+		var arrays: Array = st.commit_to_arrays()
+		var idx: PackedInt32Array = arrays[Mesh.ARRAY_INDEX]
+		if idx.size() > 360:
+			var target: int = maxi(120, int(idx.size() * 0.4) / 3 * 3)
+			var simplified: PackedInt32Array = st.generate_lod(25.0, target)
+			if simplified.size() >= 36:
+				arrays[Mesh.ARRAY_INDEX] = simplified
+		var st2 := SurfaceTool.new()
+		st2.create_from_arrays(arrays)
+		st2.deindex()
+		st2.generate_normals()
+		var final_arrays: Array = st2.commit_to_arrays()
+		final_arrays[Mesh.ARRAY_TANGENT] = null
+		out.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, final_arrays)
+		out.surface_set_material(out.get_surface_count() - 1, src.surface_get_material(s))
+		out.surface_set_name(out.get_surface_count() - 1, src.surface_get_name(s))
+	_low[key] = out
+	return out
 
 
 static func _convert(src: StandardMaterial3D, outline_thickness: float) -> StandardMaterial3D:

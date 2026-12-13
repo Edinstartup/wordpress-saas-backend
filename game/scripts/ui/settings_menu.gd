@@ -140,6 +140,7 @@ func _build_graphics() -> void:
 	_option(v, "SET_FPS_LIMIT", ["SET_UNLIMITED", "30", "60", "120", "144"], "graphics", "fps_limit", [0, 30, 60, 120, 144])
 	_option(v, "SET_SHADOWS", ["SET_OFF", "SET_LOW", "SET_MEDIUM", "SET_HIGH"], "graphics", "shadow_quality", [0, 1, 2, 3])
 	_option(v, "SET_MSAA", ["SET_OFF", "2×", "4×"], "graphics", "msaa", [0, 1, 2])
+	_toggle(v, "SET_RETRO", "graphics", "retro_style")
 	_toggle(v, "SET_FXAA", "graphics", "fxaa")
 	_slider(v, "SET_RENDER_SCALE", "graphics", "render_scale", 0.5, 1.0, 0.05)
 	_toggle(v, "SET_SSAO", "graphics", "ssao")
