@@ -149,6 +149,10 @@ func _validate(id: StringName) -> void:
 		var who: StringName = p["who"]
 		if who != &"any" and who != &"both":
 			continue  # special traversal (lever lift, launch, grapple) validated by its mechanism
+		if prev["who"] in [&"any", &"both"]:
+			var gap: float = _longest_gap(lvl, prev["pos"], p["pos"])
+			if gap > caps[&"defko"]["gap"]:
+				_err(r, "route segment %d->%d (%s -> %s) has an unsupported gap of %.1f m (> %.1f m jumpable by both)" % [i - 1, i, prev["pos"], p["pos"], gap, caps[&"defko"]["gap"]])
 		var rise: float = (p["pos"] as Vector3).y - (prev["pos"] as Vector3).y
 		var limit: float = minf(caps[&"caki"]["rise"], caps[&"defko"]["rise"]) if who == &"both" or who == &"any" else caps[who]["rise"]
 		if rise > limit:
@@ -161,7 +165,7 @@ func _validate(id: StringName) -> void:
 	# Puzzles wired.
 	for pz: Node in get_tree().get_nodes_in_group(&"puzzles"):
 		var pc := pz as PuzzleController
-		if pc.inputs.is_empty() or pc.outputs.is_empty():
+		if pc.inputs.is_empty() or (pc.outputs.is_empty() and not pc.signal_only):
 			_err(r, "puzzle %s has no inputs or outputs" % pc.puzzle_id)
 	# Missing props.
 	if not Props.missing.is_empty():
@@ -172,6 +176,23 @@ func _validate(id: StringName) -> void:
 	await get_tree().physics_frame
 	var status: String = "OK" if (r["errors"] as Array).is_empty() else "FAIL"
 	print("[%s] %s sparks=%d tickets=%d errors=%d warnings=%d %s" % [status, id, sparks, tickets, (r["errors"] as Array).size(), (r["warnings"] as Array).size(), str(r["errors"]) + " " + str(r["warnings"])])
+
+
+## Longest horizontal stretch along a->b with no floor within 3 m below the line.
+func _longest_gap(lvl: Node, a: Vector3, b: Vector3) -> float:
+	var flat: float = Vector2(b.x - a.x, b.z - a.z).length()
+	var steps: int = maxi(2, int(flat / 0.5))
+	var longest: float = 0.0
+	var run: float = 0.0
+	for k: int in steps + 1:
+		var t: float = float(k) / float(steps)
+		var p: Vector3 = a.lerp(b, t) + Vector3.UP * 0.3
+		if _ground_below(lvl, p, 3.5):
+			run = 0.0
+		else:
+			run += flat / float(steps)
+			longest = maxf(longest, run)
+	return longest
 
 
 func _count_nodes(n: Node) -> int:

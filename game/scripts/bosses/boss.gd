@@ -404,6 +404,19 @@ func accepts_throw(_obj: Node) -> bool:
 	return vulnerable
 
 
+## External vulnerability window (finale imagination nodes).
+func open_window(seconds: float) -> void:
+	vulnerable = true
+	_vuln_consumed = false
+	_set_glow(true)
+	_dizzy_stars.visible = true
+	AudioManager.play_sfx_3d("enemy_alert", global_position, 4.0, 0.0, 0.7)
+	await _sleep(seconds * SettingsManager.timer_multiplier())
+	vulnerable = false
+	_set_glow(false)
+	_dizzy_stars.visible = false
+
+
 ## External hit (finale points, scripted).
 func take_hit() -> void:
 	if is_defeated or _hit_cd > 0.0:

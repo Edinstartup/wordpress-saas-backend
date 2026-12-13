@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w4/w4_boss.gd" id="1"]
+
+[node name="W4_BOSS" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w4_boss"
+theme_id = &"carnival"
+kill_y = -10.0
+intro_conversation = &"w4_boss_intro"
+boss_id = &"captain_carousel"
+outro_conversation = &"w4_boss_outro"
+arena_radius = 14.0

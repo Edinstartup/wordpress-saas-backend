@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w5/w5_boss.gd" id="1"]
+
+[node name="W5_BOSS" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w5_boss"
+theme_id = &"factory"
+kill_y = -10.0
+intro_conversation = &"w5_boss_intro"
+boss_id = &"factory_supervisor"
+outro_conversation = &"w5_boss_outro"
+arena_radius = 14.0

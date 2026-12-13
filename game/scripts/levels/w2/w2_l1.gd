@@ -52,7 +52,7 @@ func build(k: LevelKit) -> void:
 	var vault_plate: PressurePlate = k.plate(Vector3(-6, 0, -38.5), 3.0)
 	k.slab(Vector3(0, -8, -46), Vector2(16, 8), 1.0, {"top": Color("ffd6e8"), "side": Color("ffb3c8")})
 	k.hazard(Vector3(0, -8, -46), Vector3(16, 1, 8), &"respawn")
-	var wafer: PoweredMover = k.bridge(Vector3(0, -0.25, -46), Vector3(3, 0.5, 8.4))
+	var wafer: PoweredMover = k.bridge(Vector3(0, -0.25, -42.5), Vector3(3, 0.5, 15.2))
 	k.puzzle("wafer_bridge", &"all", [vault_plate, sprinkle], [wafer], {"persistent": true})
 	k.route_point(Vector3(0, 0, -46), &"any")
 	# --- D. Boulevard & hidden sugar ledge ----------------------------------------------------------

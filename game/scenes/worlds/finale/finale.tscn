@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/finale/finale.gd" id="1"]
+
+[node name="FINALE" type="Node3D"]
+script = ExtResource("1")
+level_id = &"finale"
+theme_id = &"finale"
+kill_y = -16.0

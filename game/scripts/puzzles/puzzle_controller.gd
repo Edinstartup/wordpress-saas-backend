@@ -19,6 +19,8 @@ signal solved_changed(on: bool)
 @export var hint_key: String = ""
 @export var reset_radius: float = 14.0
 @export var celebrate: bool = true
+## Drives scripted logic through solved_changed instead of outputs.
+@export var signal_only: bool = false
 
 var inputs: Array[PuzzleInput] = []
 var outputs: Array[Node] = []

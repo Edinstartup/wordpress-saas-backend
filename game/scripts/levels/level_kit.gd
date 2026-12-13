@@ -289,19 +289,26 @@ func sparks_trail_to_total(points: Array, target: int = 100) -> void:
 	var need: int = target - spark_count
 	if need <= 0 or points.size() < 2:
 		return
-	var lengths: Array[float] = []
-	var total: float = 0.0
+	# Sample the polyline and keep only samples with real floor below, so
+	# bonus trails never float over voids or sit inside geometry.
+	var space: PhysicsDirectSpaceState3D = root.get_world_3d().direct_space_state
+	var valid: Array[Vector3] = []
+	var raw: Array[Vector3] = []
 	for i: int in points.size() - 1:
-		var l: float = (points[i] as Vector3).distance_to(points[i + 1])
-		lengths.append(l)
-		total += l
+		var a: Vector3 = points[i]
+		var b: Vector3 = points[i + 1]
+		var n: int = maxi(1, int(a.distance_to(b) / 0.4))
+		for j: int in n:
+			var p: Vector3 = a.lerp(b, float(j) / float(n))
+			raw.append(p)
+			var q := PhysicsRayQueryParameters3D.create(p + Vector3.UP * 2.5, p + Vector3.DOWN * 4.0, GameCharacter.LAYER_WORLD)
+			var hit: Dictionary = space.intersect_ray(q)
+			if not hit.is_empty() and (hit["normal"] as Vector3).y > 0.7:
+				valid.append(hit["position"])
+	var pool: Array[Vector3] = valid if valid.size() >= need else raw
 	for n: int in need:
-		var d: float = total * (float(n) + 0.5) / float(need)
-		var seg: int = 0
-		while seg < lengths.size() - 1 and d > lengths[seg]:
-			d -= lengths[seg]
-			seg += 1
-		spark((points[seg] as Vector3).lerp(points[seg + 1], clampf(d / maxf(lengths[seg], 0.001), 0.0, 1.0)))
+		var idx: int = int((float(n) + 0.5) / float(need) * float(pool.size()))
+		spark(pool[clampi(idx, 0, pool.size() - 1)])
 
 
 func ticket(pos: Vector3) -> void:
@@ -592,6 +599,7 @@ func puzzle(id: String, mode: StringName, inputs: Array, outputs: Array, opts: D
 	p.persistent = bool(opts.get("persistent", false))
 	p.count_needed = int(opts.get("count", 1))
 	p.hint_key = str(opts.get("hint", ""))
+	p.signal_only = bool(opts.get("signal_only", false))
 	var center := Vector3.ZERO
 	for i: Node in inputs:
 		center += (i as Node3D).position

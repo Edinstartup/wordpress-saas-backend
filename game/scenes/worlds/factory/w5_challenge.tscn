@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/w5/w5_challenge.gd" id="1"]
+
+[node name="W5_CHALLENGE" type="Node3D"]
+script = ExtResource("1")
+level_id = &"w5_challenge"
+theme_id = &"factory"
+kill_y = -14.0

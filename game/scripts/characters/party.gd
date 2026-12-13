@@ -213,6 +213,9 @@ func _record_crumbs(delta: float) -> void:
 	if _crumb_t > 0.0:
 		return
 	_crumb_t = CRUMB_INTERVAL
+	if active.state == GameCharacter.State.SWIM:
+		_add_crumb(active, false, false)
+		return
 	if not active.is_on_floor() or active.state != GameCharacter.State.NORMAL:
 		return
 	_add_crumb(active, false, false)

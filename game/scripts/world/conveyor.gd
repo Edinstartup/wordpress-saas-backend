@@ -7,6 +7,9 @@ extends StaticBody3D
 @export var direction: Vector3 = Vector3.FORWARD  ## local
 @export var speed: float = 3.0
 @export var powered: bool = true
+## Conveyor routing: when true, set_powered(on) flips the direction instead of stopping.
+@export var reverse_on_power: bool = false
+var _base_dir: Vector3
 
 var _area: Area3D
 var _mat: StandardMaterial3D
@@ -19,6 +22,7 @@ static var _belt_tex: ImageTexture = null
 func _ready() -> void:
 	collision_layer = GameCharacter.LAYER_WORLD
 	add_to_group(&"surface_metal")
+	_base_dir = direction
 	var mi := MeshInstance3D.new()
 	mi.mesh = MeshFactory.rounded_box(size, 0.12)
 	_mat = StandardMaterial3D.new()
@@ -65,6 +69,10 @@ func conveyor_velocity() -> Vector3:
 
 
 func set_powered(on: bool) -> void:
+	if reverse_on_power:
+		direction = -_base_dir if on else _base_dir
+		AudioManager.play_sfx_3d("mechanism_whir", global_position)
+		return
 	powered = on
 
 

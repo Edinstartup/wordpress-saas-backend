@@ -335,6 +335,13 @@ func _steer(target: Vector3, sprint: bool) -> void:
 	var strength: float = clampf(len / 1.5, 0.35, 1.0)
 	c.intent.move = d / len * strength
 	c.intent.sprint = sprint
+	# Swimming: dive or rise toward the target height.
+	if c.state == GameCharacter.State.SWIM:
+		var dy: float = target.y - c.global_position.y
+		c.intent.secondary_held = dy < -0.8
+		c.intent.jump_held = dy > 0.5
+		if dy > 0.3 and c.water_surface() - c.global_position.y < c.config.height:
+			c.intent.jump_pressed = true
 	# Hop small obstacles / steps the controller can't climb.
 	if c.is_on_floor() and c.is_on_wall() and _stuck_t > 0.35:
 		c.intent.jump_pressed = true
