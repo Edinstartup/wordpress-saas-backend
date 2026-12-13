@@ -165,6 +165,13 @@ func prop(prop_name: String, pos: Vector3, rot_y: float = 0.0, scale: float = 1.
 	n.position = pos
 	n.rotation.y = deg_to_rad(rot_y)
 	n.scale = Vector3.ONE * scale
+	# Distance culling for decoration (fewer draw calls); big landmarks stay visible.
+	var vis_end: float = 90.0 if scale < 1.5 else 0.0
+	if vis_end > 0.0:
+		for gi: Node in n.find_children("*", "GeometryInstance3D", true, false):
+			(gi as GeometryInstance3D).visibility_range_end = vis_end
+			(gi as GeometryInstance3D).visibility_range_end_margin = 8.0
+			(gi as GeometryInstance3D).visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF
 	if solid != Vector3.ZERO:
 		var body := StaticBody3D.new()
 		body.collision_layer = GameCharacter.LAYER_WORLD

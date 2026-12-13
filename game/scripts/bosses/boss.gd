@@ -181,7 +181,7 @@ func _attack_charge(tgt: GameCharacter) -> void:
 	end = global_position + dir * (arena_radius * 1.6)
 	var from_c: Vector3 = end - arena_center
 	from_c.y = 0.0
-	end = arena_center + from_c.limit_length(arena_radius - 2.0)
+	end = arena_center + from_c.limit_length(arena_radius - 4.5)
 	end.y = global_position.y
 	_face(end, 0.4)
 	var line := _telegraph_line(global_position, end, float(cfg["radius"]) * 1.4)

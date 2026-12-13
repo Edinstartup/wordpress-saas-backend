@@ -73,6 +73,10 @@ func _ready() -> void:
 		_boss_bar.max_value = m
 		create_tween().tween_property(_boss_bar, "value", float(c), 0.3))
 	EventBus.boss_defeated.connect(func(_b: StringName) -> void: _boss_panel.visible = false)
+	EventBus.dialogue_started.connect(func() -> void:
+		_switch_panel.visible = false
+		_prompt.visible = false)
+	EventBus.dialogue_finished.connect(func() -> void: _switch_panel.visible = true)
 	EventBus.cinematic_started.connect(func() -> void: _root.visible = false)
 	EventBus.cinematic_finished.connect(func() -> void: _root.visible = true)
 	EventBus.team_knocked_out.connect(func() -> void: show_hint(tr("HINT_KNOCKED_OUT"), 2.0))

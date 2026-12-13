@@ -11,24 +11,434 @@
   },
   "engine": "4.8-stable (official)",
   "errors": 0,
-  "generated": "2026-12-13T00:29:35",
+  "generated": "2026-12-13T01:29:30",
   "levels": [
     {
       "errors": [],
       "kind": "hub",
       "level": "hub",
       "stats": {
-        "build_ms": 113.0,
+        "build_ms": 191.0,
         "checkpoints": 0,
-        "load_ms": 418,
-        "nodes": 614,
+        "load_ms": 629,
+        "nodes": 658,
         "route_points": 4,
         "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w1_l1",
+      "stats": {
+        "build_ms": 109.0,
+        "checkpoints": 1,
+        "load_ms": 233,
+        "nodes": 855,
+        "route_points": 17,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "5 collectibles have no ground within 14 m below (e.g. (0.7, 3.6, -25.0), (15.2, 6.2, -69.4), (16.4, 6.5, -70.8))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w1_l2",
+      "stats": {
+        "build_ms": 54.0,
+        "checkpoints": 2,
+        "load_ms": 138,
+        "nodes": 820,
+        "route_points": 9,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w1_l3",
+      "stats": {
+        "build_ms": 78.0,
+        "checkpoints": 3,
+        "load_ms": 168,
+        "nodes": 815,
+        "route_points": 18,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "boss",
+      "level": "w1_boss",
+      "stats": {
+        "build_ms": 18.0,
+        "checkpoints": 1,
+        "load_ms": 132,
+        "nodes": 275,
+        "route_points": 1,
+        "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "challenge",
+      "level": "w1_challenge",
+      "stats": {
+        "build_ms": 13.0,
+        "checkpoints": 1,
+        "load_ms": 135,
+        "nodes": 263,
+        "route_points": 2,
+        "sparks": 20,
+        "tickets": 0
+      },
+      "warnings": [
+        "20 collectibles have no ground within 14 m below (e.g. (0.0, 1.6, -8.0), (0.0, 3.1, -8.0), (0.0, 4.6, -8.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w2_l1",
+      "stats": {
+        "build_ms": 43.0,
+        "checkpoints": 2,
+        "load_ms": 136,
+        "nodes": 764,
+        "route_points": 12,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w2_l2",
+      "stats": {
+        "build_ms": 59.0,
+        "checkpoints": 1,
+        "load_ms": 158,
+        "nodes": 719,
+        "route_points": 9,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w2_l3",
+      "stats": {
+        "build_ms": 25.0,
+        "checkpoints": 2,
+        "load_ms": 137,
+        "nodes": 679,
+        "route_points": 11,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "3 collectibles have no ground within 14 m below (e.g. (4.0, 9.2, -14.0), (4.0, 9.2, -15.7), (4.0, 9.2, -17.3))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "boss",
+      "level": "w2_boss",
+      "stats": {
+        "build_ms": 11.0,
+        "checkpoints": 1,
+        "load_ms": 134,
+        "nodes": 237,
+        "route_points": 1,
+        "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "challenge",
+      "level": "w2_challenge",
+      "stats": {
+        "build_ms": 17.0,
+        "checkpoints": 1,
+        "load_ms": 126,
+        "nodes": 209,
+        "route_points": 2,
+        "sparks": 10,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w3_l1",
+      "stats": {
+        "build_ms": 23.0,
+        "checkpoints": 2,
+        "load_ms": 133,
+        "nodes": 678,
+        "route_points": 9,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "11 collectibles have no ground within 14 m below (e.g. (0.0, 0.6, -9.0), (0.0, 2.7, -11.0), (0.0, 3.9, -13.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w3_l2",
+      "stats": {
+        "build_ms": 17.0,
+        "checkpoints": 2,
+        "load_ms": 133,
+        "nodes": 636,
+        "route_points": 7,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "9 collectibles have no ground within 14 m below (e.g. (0.0, 0.8, -15.0), (0.0, 0.8, -18.0), (0.0, 0.8, -21.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w3_l3",
+      "stats": {
+        "build_ms": 26.0,
+        "checkpoints": 2,
+        "load_ms": 132,
+        "nodes": 692,
+        "route_points": 15,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "2 collectibles have no ground within 14 m below (e.g. (2.0, 9.0, -13.5), (4.0, 11.0, -15.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "boss",
+      "level": "w3_boss",
+      "stats": {
+        "build_ms": 6.0,
+        "checkpoints": 1,
+        "load_ms": 130,
+        "nodes": 177,
+        "route_points": 1,
+        "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "challenge",
+      "level": "w3_challenge",
+      "stats": {
+        "build_ms": 5.0,
+        "checkpoints": 1,
+        "load_ms": 134,
+        "nodes": 225,
+        "route_points": 2,
+        "sparks": 14,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w4_l1",
+      "stats": {
+        "build_ms": 30.0,
+        "checkpoints": 2,
+        "load_ms": 128,
+        "nodes": 733,
+        "route_points": 8,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w4_l2",
+      "stats": {
+        "build_ms": 20.0,
+        "checkpoints": 2,
+        "load_ms": 135,
+        "nodes": 731,
+        "route_points": 10,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "1 collectibles have no ground within 14 m below (e.g. (-3.6, 15.9, -50.8))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w4_l3",
+      "stats": {
+        "build_ms": 18.0,
+        "checkpoints": 2,
+        "load_ms": 138,
+        "nodes": 710,
+        "route_points": 6,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "boss",
+      "level": "w4_boss",
+      "stats": {
+        "build_ms": 9.0,
+        "checkpoints": 1,
+        "load_ms": 132,
+        "nodes": 192,
+        "route_points": 1,
+        "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "challenge",
+      "level": "w4_challenge",
+      "stats": {
+        "build_ms": 9.0,
+        "checkpoints": 0,
+        "load_ms": 124,
+        "nodes": 196,
+        "route_points": 2,
+        "sparks": 9,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w5_l1",
+      "stats": {
+        "build_ms": 30.0,
+        "checkpoints": 2,
+        "load_ms": 136,
+        "nodes": 721,
+        "route_points": 8,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "2 collectibles have no ground within 14 m below (e.g. (-1.8, 2.1, -55.4), (1.8, 4.1, -59.6))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w5_l2",
+      "stats": {
+        "build_ms": 21.0,
+        "checkpoints": 2,
+        "load_ms": 129,
+        "nodes": 722,
+        "route_points": 8,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "4 collectibles have no ground within 14 m below (e.g. (-3.0, 0.6, -6.0), (3.0, 0.6, -10.0), (-3.0, 0.6, -14.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "main",
+      "level": "w5_l3",
+      "stats": {
+        "build_ms": 21.0,
+        "checkpoints": 3,
+        "load_ms": 140,
+        "nodes": 721,
+        "route_points": 11,
+        "sparks": 100,
+        "tickets": 3
+      },
+      "warnings": [
+        "3 collectibles have no ground within 14 m below (e.g. (0.0, 8.900001, -29.0), (0.0, 10.5, -31.0), (0.0, 11.0, -33.0))"
+      ]
+    },
+    {
+      "errors": [],
+      "kind": "boss",
+      "level": "w5_boss",
+      "stats": {
+        "build_ms": 6.0,
+        "checkpoints": 1,
+        "load_ms": 120,
+        "nodes": 181,
+        "route_points": 1,
+        "sparks": 0,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "challenge",
+      "level": "w5_challenge",
+      "stats": {
+        "build_ms": 5.0,
+        "checkpoints": 1,
+        "load_ms": 138,
+        "nodes": 186,
+        "route_points": 2,
+        "sparks": 6,
+        "tickets": 0
+      },
+      "warnings": []
+    },
+    {
+      "errors": [],
+      "kind": "finale",
+      "level": "finale",
+      "stats": {
+        "build_ms": 15.0,
+        "checkpoints": 2,
+        "load_ms": 133,
+        "nodes": 409,
+        "route_points": 6,
+        "sparks": 16,
         "tickets": 0
       },
       "warnings": []
     }
   ],
   "missing_audio": [],
-  "warnings": 0
+  "warnings": 10
 }
