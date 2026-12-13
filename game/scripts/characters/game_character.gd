@@ -20,6 +20,7 @@ const LAYER_PICKUPS: int = 8
 const LAYER_MOVABLES: int = 16
 const LAYER_TRIGGERS: int = 32
 const LAYER_HAZARDS: int = 64
+const LAYER_SOLID_NO_CAMERA: int = 128  ## solid for heroes, ignored by the camera (bosses)
 
 @export var character_id: StringName = &"caki"
 @export var config: MovementConfig
@@ -76,7 +77,7 @@ func _ready() -> void:
 		config = MovementConfig.new()
 	add_to_group(&"characters")
 	collision_layer = LAYER_CHARACTERS
-	collision_mask = LAYER_WORLD | LAYER_MOVABLES
+	collision_mask = LAYER_WORLD | LAYER_MOVABLES | LAYER_SOLID_NO_CAMERA
 	floor_max_angle = deg_to_rad(config.max_floor_angle_deg)
 	floor_snap_length = 0.35
 	floor_constant_speed = true

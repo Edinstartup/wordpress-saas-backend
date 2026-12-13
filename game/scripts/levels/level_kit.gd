@@ -54,7 +54,7 @@ func platform(pos: Vector3, size: Vector3, opts: Dictionary = {}) -> StaticBody3
 	var alt: bool = bool(opts.get("alt", false))
 	var top: Color = opts.get("top", theme["alt_top"] if alt else theme["top"])
 	var side: Color = opts.get("side", theme["alt_side"] if alt else theme["side"])
-	var accent: Color = opts.get("accent", theme["accent"])
+	var accent: Color = opts.get("accent", top.lerp(theme["accent"], 0.18).darkened(0.08))
 	var mi := MeshInstance3D.new()
 	var shape := CollisionShape3D.new()
 	if bool(opts.get("cylinder", false)):
@@ -181,7 +181,14 @@ func prop(prop_name: String, pos: Vector3, rot_y: float = 0.0, scale: float = 1.
 	return n
 
 
+## Props that look solid get a collider when scattered (no walking through crates).
+const SOLID_DECOR: Array[String] = ["crate", "barrel", "rock_a", "rock_b", "rock_flat", "factory_crate_stack", "generator", "piston",
+	"ticket_booth", "cupcake_house", "carnival_tent", "smokestack", "city_block_building", "tree_round", "tree_pine", "lollipop_tree",
+	"gear_large", "assembly_arm", "train_car", "buoy", "chocolate_bar", "cookie_platform_deco", "market_stall", "bench", "table"]
+
+
 ## Scatters decoration on top of existing geometry (ray-placed), seeded.
+## Keeps clear of the spawn and the mandatory route; solid props get colliders.
 func scatter(names: Array, center: Vector3, extents: Vector2, count: int, min_scale: float = 0.8, max_scale: float = 1.3) -> void:
 	if names.is_empty():
 		return
@@ -192,8 +199,44 @@ func scatter(names: Array, center: Vector3, extents: Vector2, count: int, min_sc
 		var hit: Dictionary = space.intersect_ray(q)
 		if hit.is_empty() or (hit["normal"] as Vector3).y < 0.8:
 			continue
+		var hp: Vector3 = hit["position"]
 		var nm: String = names[_rng.randi() % names.size()]
-		prop(nm, hit["position"], _rng.randf_range(0, 360), _rng.randf_range(min_scale, max_scale))
+		var solid: bool = SOLID_DECOR.has(nm)
+		var too_close: bool = false
+		for r: Dictionary in route:
+			if Vector2(hp.x - (r["pos"] as Vector3).x, hp.z - (r["pos"] as Vector3).z).length() < (3.0 if solid else 1.5):
+				too_close = true
+				break
+		if too_close:
+			continue
+		var sc: float = _rng.randf_range(min_scale, max_scale)
+		var n: Node3D = prop(nm, hp, _rng.randf_range(0, 360), sc)
+		if solid:
+			_add_bounds_collider(n, hp)
+
+
+func _add_bounds_collider(n: Node3D, at: Vector3) -> void:
+	var aabb := AABB()
+	var first: bool = true
+	for c: Node in n.find_children("*", "MeshInstance3D", true, false):
+		var mi := c as MeshInstance3D
+		var local: AABB = (n.global_transform.affine_inverse() * mi.global_transform) * mi.get_aabb() if n.is_inside_tree() else mi.get_aabb()
+		aabb = local if first else aabb.merge(local)
+		first = false
+	if first:
+		return
+	var body := StaticBody3D.new()
+	body.collision_layer = GameCharacter.LAYER_WORLD
+	var cs := CollisionShape3D.new()
+	var bs := BoxShape3D.new()
+	bs.size = (aabb.size * n.scale).clamp(Vector3(0.3, 0.3, 0.3), Vector3(20, 20, 20)) * Vector3(0.85, 1.0, 0.85)
+	cs.shape = bs
+	cs.position = (aabb.get_center()) * n.scale
+	body.add_child(cs)
+	body.position = at
+	body.rotation = n.rotation
+	body.add_to_group(&"no_ledge")
+	_geo_parent().add_child(body)
 
 
 ## Grass/flower carpet using MultiMeshInstance3D (one draw call per type).

@@ -83,7 +83,7 @@ func _ready() -> void:
 	add_child(_dizzy_stars)
 	# Solid body so heroes can't walk through the boss.
 	var body := AnimatableBody3D.new()
-	body.collision_layer = GameCharacter.LAYER_WORLD
+	body.collision_layer = GameCharacter.LAYER_SOLID_NO_CAMERA
 	var bcs := CollisionShape3D.new()
 	var cyl := CylinderShape3D.new()
 	cyl.radius = float(cfg["radius"]) * 0.75

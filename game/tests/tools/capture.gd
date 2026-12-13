@@ -13,6 +13,7 @@ func _ready() -> void:
 	var frames: int = int(args[2]) if args.size() > 2 else 90
 	var yaws: PackedStringArray = args[3].split(",") if args.size() > 3 else PackedStringArray([""])
 	GameManager.test_mode = true
+	SettingsManager.set_value("accessibility", "navigation_hints", false, false)
 	ProgressionManager.state = ProgressionManager.new_state()
 	ProgressionManager.set_flag(&"intro_done")
 	var inst: Node = (load(scene_path) as PackedScene).instantiate()

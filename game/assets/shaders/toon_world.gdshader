@@ -50,7 +50,7 @@ void fragment() {
 	float stripes = step(0.5, fract(world_pos.y * 1.6 + n1 * 0.4));
 	side = mix(side, side * 0.85, stripes * stripe_strength);
 	vec3 col = mix(side, top_color.rgb, t);
-	col = mix(col, accent_color.rgb, smoothstep(0.62, 0.78, n2) * 0.35 * t);
+	col = mix(col, accent_color.rgb, smoothstep(0.58, 0.8, n2) * 0.5 * t);
 	col *= 1.0 + paint * paint_strength * 2.0;
 	ALBEDO = col;
 	ROUGHNESS = 0.85;

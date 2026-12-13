@@ -11,19 +11,19 @@
   },
   "engine": "4.8-stable (official)",
   "errors": 0,
-  "generated": "2026-12-13T00:00:19",
+  "generated": "2026-12-13T00:29:35",
   "levels": [
     {
       "errors": [],
-      "kind": "finale",
-      "level": "finale",
+      "kind": "hub",
+      "level": "hub",
       "stats": {
-        "build_ms": 45.0,
-        "checkpoints": 2,
-        "load_ms": 369,
-        "nodes": 416,
-        "route_points": 6,
-        "sparks": 16,
+        "build_ms": 113.0,
+        "checkpoints": 0,
+        "load_ms": 418,
+        "nodes": 614,
+        "route_points": 4,
+        "sparks": 0,
         "tickets": 0
       },
       "warnings": []

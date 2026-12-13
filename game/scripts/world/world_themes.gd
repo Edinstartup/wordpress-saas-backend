@@ -25,9 +25,9 @@ const THEMES: Dictionary = {
 		"decor": ["tree_canopy_large", "flower_daisy", "mushroom_cluster", "bush_a", "grass_clump", "gear_small", "pipe_straight", "rock_a"],
 	},
 	&"candy": {
-		"sky_top": Color("f7a8d8"), "sky_horizon": Color("fff0f6"), "sky_bottom": Color("ffd6e8"), "clouds": 0.62,
-		"sun_color": Color("fff4f0"), "sun_energy": 1.2, "sun_angle": Vector3(-50, 60, 0),
-		"ambient": Color("f2d6ee"), "ambient_energy": 0.65, "fog_color": Color("ffe4f1"), "fog_density": 0.007,
+		"sky_top": Color("e98cc8"), "sky_horizon": Color("ffd2e6"), "sky_bottom": Color("f7b6d4"), "clouds": 0.55,
+		"sun_color": Color("fff0e6"), "sun_energy": 1.15, "sun_angle": Vector3(-45, 60, 0), "exposure": 0.86,
+		"ambient": Color("d9b8e0"), "ambient_energy": 0.42, "fog_color": Color("f4c6dc"), "fog_density": 0.0035,
 		"top": Color("fff4e0"), "side": Color("e8b96a"), "accent": Color("ffb3c8"), "stripes": 0.3,
 		"alt_top": Color("a8e6cf"), "alt_side": Color("6b3e26"),
 		"music": "world2_candy", "ambience": "amb_candy", "surface": "candy",

@@ -17,12 +17,11 @@ func build(k: LevelKit) -> void:
 	# --- Ground (with a hole for the underground hatch at (12, 0, 18)) ---------
 	k.slab(Vector3(0, 0, -12), Vector2(96, 52), 3.0)            # z -38..14
 	k.slab(Vector3(-27, 0, 25), Vector2(42, 22), 3.0)           # x -48..-6, z 14..36
-	k.slab(Vector3(30, 0, 25), Vector2(36, 22), 3.0)            # x 12..48
 	k.slab(Vector3(3, 0, 16), Vector2(18, 4), 3.0)              # x -6..12, z 14..18
-	k.slab(Vector3(3, 0, 29), Vector2(18, 14), 3.0)             # x -6..12, z 22..36
-	k.slab(Vector3(15, 0, 16), Vector2(6, 4), 3.0)              # x 12..18 (rest around hole)
-	k.slab(Vector3(15, 0, 24.5), Vector2(6, 3), 3.0)
-	k.slab(Vector3(12, 0, 20), Vector2(0.01, 0.01), 0.1)        # (degenerate guard, invisible)
+	k.slab(Vector3(3, 0, 29), Vector2(18, 14), 3.0)             # x -6..12, z 22..36 (canal z 18..22)
+	k.slab(Vector3(33, 0, 25), Vector2(30, 22), 3.0)            # x 18..48
+	k.slab(Vector3(15, 0, 16), Vector2(6, 4), 3.0)              # x 12..18, z 14..18
+	k.slab(Vector3(15, 0, 30), Vector2(6, 12), 3.0)             # x 12..18, z 24..36 (hatch hole z 18..24)
 	# Plaza
 	k.platform(Vector3(0, 0.05, 0), Vector3(30, 0.3, 30), {"cylinder": true, "top": Color("d8c7a8"), "side": Color("9c8a74"), "stripes": 0.0, "surface": "stone"})
 	k.spawn(Vector3(0, 0.2, 10), Vector3(0, 0, -1))
@@ -174,30 +173,33 @@ func build(k: LevelKit) -> void:
 			k.decor_root.add_child(trophy)
 		ti += 1
 	# --- Canal + bridges ---------------------------------------------------------------------
-	k.slab(Vector3(0, -2.0, 20), Vector2(12, 4), 1.0, {"top": Color("8a7a5a"), "side": Color("6b5a3a")})
-	k.water(Vector3(-6, -2.0, 18), Vector3(12, 1.5, 4))
+	k.slab(Vector3(3, -2.0, 20), Vector2(18, 4), 1.0, {"top": Color("8a7a5a"), "side": Color("6b5a3a")})
+	k.water(Vector3(3, -2.0, 20), Vector3(18, 1.6, 4))
 	k.prop("bridge_planks", Vector3(-2, 0, 20), 0, 1.0)
+	k.slab(Vector3(-2, -0.15, 20), Vector2(2.6, 4.2), 0.3, {"top": Color("b7793f"), "side": Color("8a5a2b"), "surface": "wood"})
 	# --- Underground passage (opens at stage 3) -------------------------------------------------
-	var hatch: PoweredMover = k.mover(Vector3(15, -0.1, 20), Vector3(5.8, 0.4, 3.8), Vector3(0, -0.3, 3.5), {"powered": _stage >= 3, "top": Color("6e6a7c"), "side": Color("4a4458"), "duration": 1.5})
+	var hatch: PoweredMover = k.mover(Vector3(15, -0.2, 21), Vector3(6, 0.4, 6), Vector3(6, -0.6, 0), {"powered": _stage >= 3, "top": Color("6e6a7c"), "side": Color("4a4458"), "duration": 1.5})
 	hatch.name = "UndergroundHatch"
-	k.stairs(Vector3(15, -6.0, 23.5), Vector3(0, 0, -1), 0, 0.5)
-	k.ramp(Vector3(15, 0.0, 21.8), Vector3(15, -6.0, 31), 2.8, 0.6, {"top": Color("9c8a74"), "side": Color("6b5a3a")})
-	k.slab(Vector3(15, -6.0, 36), Vector2(10, 10), 1.0, {"top": Color("6e6a7c"), "side": Color("4a4458")})
-	for wall: Array in [[Vector3(15, -4.0, 41.2), Vector3(10.4, 4, 0.4)], [Vector3(10, -4.0, 36), Vector3(0.4, 4, 10)], [Vector3(20, -4.0, 36), Vector3(0.4, 4, 10)]]:
+	k.stairs(Vector3(15, -6.0, 24.0), Vector3(0, 0, -1), 12, 0.5, 0.5, 2.8, {"top": Color("9c8a74"), "side": Color("6b5a3a")})
+	k.slab(Vector3(15, -6.0, 29), Vector2(10, 10), 1.0, {"top": Color("6e6a7c"), "side": Color("4a4458")})
+	for wall: Array in [[Vector3(15, -4.0, 34.2), Vector3(10.4, 4, 0.4)], [Vector3(10, -4.0, 29), Vector3(0.4, 4, 10)], [Vector3(20, -4.0, 29), Vector3(0.4, 4, 10)]]:
 		k.platform(wall[0], wall[1], {"top": Color("6e6a7c"), "side": Color("4a4458")})
-	k.prop("generator", Vector3(18, -6, 39), -30)
-	k.prop("book_stack", Vector3(12, -6, 39), 0)
-	k.prop("table", Vector3(13, -6, 37), 0)
-	k.prop("wrench", Vector3(13, -5.2, 37), 45)
-	k.heart(Vector3(16, -6, 38))
+	k.prop("generator", Vector3(18, -6, 32), -30)
+	k.prop("book_stack", Vector3(12, -6, 32), 0)
+	k.prop("table", Vector3(13, -6, 30), 0)
+	k.prop("wrench", Vector3(13, -5.2, 30), 45)
+	k.heart(Vector3(16, -6, 31))
 	var lab_light := OmniLight3D.new()
-	lab_light.position = Vector3(15, -3.5, 36)
+	lab_light.position = Vector3(15, -3.5, 29)
 	lab_light.light_color = Color("ffcf8a")
 	lab_light.omni_range = 9.0
 	k.decor_root.add_child(lab_light)
 	if _stage >= 3:
-		k.npc("npc_professor_skripac", Vector3(14, -6, 38.5), 180, &"professor", &"hub_core_3", [], [])
-	k.bark_zone(Vector3(15, 0, 18), Vector3(4, 3, 3), &"narrator", "BARK_SIGN_UNDERGROUND")
+		k.npc("npc_professor_skripac", Vector3(14, -6, 32.5), 180, &"professor", &"hub_core_3", [], [])
+	k.bark_zone(Vector3(15, 0, 16.5), Vector3(4, 3, 2), &"narrator", "BARK_SIGN_UNDERGROUND")
+	k.route_point(Vector3(15, 0, 16.5))
+	k.route_point(Vector3(15, -3.0, 21.0), &"any", "lab stairs (hatch open)")
+	k.route_point(Vector3(15, -6.0, 27))
 	# --- NPCs (progress-dependent) ---------------------------------------------------------------
 	k.npc("npc_mayor", Vector3(3, 0.2, 6), 200, &"mayor", &"hub_core_1" if _stage >= 1 else &"hub_welcome", [], ["BARK_NPC_TOWN_1", "BARK_NPC_TOWN_3"])
 	if _stage >= 1:

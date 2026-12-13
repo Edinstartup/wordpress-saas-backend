@@ -17,7 +17,7 @@ static func build(parent: Node, theme: Dictionary) -> Dictionary:
 	env.ambient_light_energy = float(theme["ambient_energy"])
 	env.reflected_light_source = Environment.REFLECTION_SOURCE_SKY
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
-	env.tonemap_exposure = 1.05
+	env.tonemap_exposure = float(theme.get("exposure", 1.05))
 	env.tonemap_white = 6.0
 	env.fog_enabled = true
 	env.fog_light_color = theme["fog_color"]

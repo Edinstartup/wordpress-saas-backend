@@ -46,7 +46,7 @@ const DEFAULTS: Dictionary = {
 		"sprint_toggle": false,
 		"extended_timers": false,
 		"jump_assist": false,
-		"navigation_hints": true,
+		"navigation_hints": false,
 	},
 }
 
