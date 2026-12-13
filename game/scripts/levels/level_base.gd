@@ -8,6 +8,9 @@ extends Node3D
 @export var theme_id: StringName = &"workshop"
 @export var kill_y: float = -25.0
 @export var intro_conversation: StringName = &""
+## Natural terrain around the level: &"mesa" (canyons + mountains), &"valley"
+## (ground continues into hills; hub / arenas), &"none", or &"auto".
+@export var terrain_mode: StringName = &"auto"
 
 var kit: LevelKit
 var party: Party
@@ -24,6 +27,7 @@ var sun: DirectionalLight3D
 var completed: bool = false
 var build_ms: float = 0.0
 var _completing: bool = false
+var terrain: Node3D = null
 
 const CAKI_SCENE: String = "res://scenes/characters/caki.tscn"
 const DEFKO_SCENE: String = "res://scenes/characters/defko.tscn"
@@ -42,6 +46,7 @@ func _ready() -> void:
 	kit.geometry_root = nav_region
 	build(kit)
 	kit.finish()
+	_build_terrain()
 	build_ms = float(Time.get_ticks_msec() - t0)
 	_spawn_party()
 	_bake_navigation()
@@ -55,6 +60,15 @@ func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	EventBus.checkpoint_activated.connect(_on_checkpoint)
 	call_deferred("_start")
+
+
+func _build_terrain() -> void:
+	var mode: StringName = terrain_mode
+	if mode == &"auto":
+		mode = &"valley" if level_id == &"hub" else &"mesa"
+	if mode == &"none":
+		return
+	terrain = TerrainBuilder.build(self, theme_id, kill_y, mode, kit)
 
 
 func _exit_tree() -> void:

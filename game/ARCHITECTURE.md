@@ -86,6 +86,22 @@ Recovery runs path recalculation, then breadcrumbs, then a "bond warp" to a safe
 ## Levels
 `LevelBase` builds the environment (`EnvironmentBuilder`), then calls `build(kit)`. After that it spawns the party, camera and HUD, bakes navigation, registers with `GameManager` and plays the intro conversation. `LevelKit` provides placement helpers (slabs, pillars, ramps, stairs, crawl tunnels, props, scatter, MultiMesh grass, collectibles with deterministic IDs, every mechanism, puzzles, enemies, NPCs, triggers, camera zones). It also records the mandatory route for the validator. `BossLevel` adds the boss lifecycle and core restoration.
 
+### Natural terrain
+`scripts/world/terrain_builder.gd` runs after a level's `build()`.
+
+How it works:
+1. It raycasts the finished geometry on a grid of about 2 m cells.
+2. It computes a distance field to all gameplay: solid ground, plus mid-air marks from gameplay objects, spark arcs and route segments.
+3. It turns that field into a heightfield.
+
+The heightfield has two modes:
+- **mesa** (levels): rock rises under thick ground, and canyons sit below the kill plane, then hills, then ridged mountains.
+- **valley** (hub): the ground continues outward, then cliffs and mountains. Enclosed holes such as the canal and the lab hatch stay open.
+
+The result is one mesh with `terrain.gdshader` (colour by height and slope) and a trimesh collider (group `unsafe`), plus a themed water/lava surface.
+
+It is added outside the `Navigation` region, so the baked navmesh and the companion ignore it. Unsupported decoration within 3 m of the terrain is snapped onto it, together with its collider. `terrain_mode` on `LevelBase` can override the mode or set `none`.
+
 ## Puzzles (data-driven)
 `PuzzleInput` subclasses (pressure plates with weights, slam plates, levers with timed/pulse/complex variants, colour and tag sockets, activation points) feed a `PuzzleController`. The controller supports four modes (`all`, `any`, `sequence`, `count`) plus latch, persistence, reset (R) and hints. Its outputs are any nodes implementing `set_powered(bool)`: gates, bridges and lifts (`PoweredMover`), moving platforms, conveyors (stop or reverse), water levels, Ferris wheel, crushers, exits, and `Inverter` adapters for route switching. Liftables and push blocks return home when lost.
 

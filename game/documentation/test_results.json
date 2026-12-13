@@ -2,25 +2,25 @@
   "asserts": 613,
   "engine": "4.8-stable (official)",
   "failed": 0,
-  "generated": "2026-12-13T01:27:54",
+  "generated": "2026-12-13T01:56:22",
   "results": [
     {
       "failures": [],
-      "ms": 1,
+      "ms": 3,
       "passed": true,
       "suite": "test_save",
       "test": "test_roundtrip"
     },
     {
       "failures": [],
-      "ms": 0,
+      "ms": 1,
       "passed": true,
       "suite": "test_save",
       "test": "test_backup_and_corruption_recovery"
     },
     {
       "failures": [],
-      "ms": 1,
+      "ms": 0,
       "passed": true,
       "suite": "test_save",
       "test": "test_checksum_tamper_detected"
@@ -41,14 +41,14 @@
     },
     {
       "failures": [],
-      "ms": 0,
+      "ms": 1,
       "passed": true,
       "suite": "test_save",
       "test": "test_progression_save_load"
     },
     {
       "failures": [],
-      "ms": 2,
+      "ms": 1,
       "passed": true,
       "suite": "test_settings_input",
       "test": "test_settings_persist"
@@ -125,14 +125,14 @@
     },
     {
       "failures": [],
-      "ms": 3,
+      "ms": 4,
       "passed": true,
       "suite": "test_localization",
       "test": "test_all_keys_have_both_languages"
     },
     {
       "failures": [],
-      "ms": 2,
+      "ms": 1,
       "passed": true,
       "suite": "test_localization",
       "test": "test_dialogue_keys_exist"
@@ -153,7 +153,7 @@
     },
     {
       "failures": [],
-      "ms": 4222,
+      "ms": 4258,
       "passed": true,
       "suite": "test_movement",
       "test": "test_jump_heights"
@@ -167,154 +167,154 @@
     },
     {
       "failures": [],
-      "ms": 1179,
+      "ms": 1185,
       "passed": true,
       "suite": "test_movement",
       "test": "test_coyote_time"
     },
     {
       "failures": [],
-      "ms": 1132,
+      "ms": 1133,
       "passed": true,
       "suite": "test_movement",
       "test": "test_jump_buffer"
     },
     {
       "failures": [],
-      "ms": 2382,
+      "ms": 2380,
       "passed": true,
       "suite": "test_movement",
       "test": "test_double_jump"
     },
     {
       "failures": [],
-      "ms": 2346,
+      "ms": 2350,
       "passed": true,
       "suite": "test_movement",
       "test": "test_defko_has_no_double_jump"
     },
     {
       "failures": [],
-      "ms": 2891,
+      "ms": 2876,
       "passed": true,
       "suite": "test_movement",
       "test": "test_run_speeds_and_sprint"
     },
     {
       "failures": [],
-      "ms": 3820,
+      "ms": 3826,
       "passed": true,
       "suite": "test_movement",
       "test": "test_frame_rate_independence"
     },
     {
       "failures": [],
-      "ms": 3883,
+      "ms": 3890,
       "passed": true,
       "suite": "test_movement",
       "test": "test_step_climb_and_moving_platform"
     },
     {
       "failures": [],
-      "ms": 1951,
+      "ms": 1946,
       "passed": true,
       "suite": "test_movement",
       "test": "test_ledge_grab_and_climb"
     },
     {
       "failures": [],
-      "ms": 1061,
+      "ms": 1057,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_wall_jump"
     },
     {
       "failures": [],
-      "ms": 979,
+      "ms": 980,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_air_dash"
     },
     {
       "failures": [],
-      "ms": 2291,
+      "ms": 2284,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_ground_slam_breaks_floor"
     },
     {
       "failures": [],
-      "ms": 1966,
+      "ms": 1969,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_charge_breaks_barrier"
     },
     {
       "failures": [],
-      "ms": 3548,
+      "ms": 3551,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_lift_and_throw_into_socket"
     },
     {
       "failures": [],
-      "ms": 1042,
+      "ms": 1045,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_caki_cannot_lift_heavy"
     },
     {
       "failures": [],
-      "ms": 3104,
+      "ms": 3101,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_push_block_onto_plate"
     },
     {
       "failures": [],
-      "ms": 6883,
+      "ms": 6888,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_crawl_tunnel_caki_only"
     },
     {
       "failures": [],
-      "ms": 2717,
+      "ms": 2709,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_grapple"
     },
     {
       "failures": [],
-      "ms": 3556,
+      "ms": 3545,
       "passed": true,
       "suite": "test_abilities",
       "test": "test_companion_launch_switches_to_caki"
     },
     {
       "failures": [],
-      "ms": 1109,
+      "ms": 1126,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_switching_preserves_state"
     },
     {
       "failures": [],
-      "ms": 884,
+      "ms": 885,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_switch_denied_in_cinematic"
     },
     {
       "failures": [],
-      "ms": 6219,
+      "ms": 6211,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_companion_follows"
     },
     {
       "failures": [],
-      "ms": 7716,
+      "ms": 7720,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_companion_stay_and_follow_commands"
@@ -328,14 +328,14 @@
     },
     {
       "failures": [],
-      "ms": 3638,
+      "ms": 3636,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_companion_holds_plate_when_switched_away"
     },
     {
       "failures": [],
-      "ms": 4715,
+      "ms": 4716,
       "passed": true,
       "suite": "test_party_companion",
       "test": "test_companion_assist_command"
@@ -356,49 +356,49 @@
     },
     {
       "failures": [],
-      "ms": 1925,
+      "ms": 1935,
       "passed": true,
       "suite": "test_world_systems",
       "test": "test_collectible_persistence"
     },
     {
       "failures": [],
-      "ms": 4854,
+      "ms": 4852,
       "passed": true,
       "suite": "test_world_systems",
       "test": "test_health_damage_and_knockout"
     },
     {
       "failures": [],
-      "ms": 3216,
+      "ms": 3207,
       "passed": true,
       "suite": "test_world_systems",
       "test": "test_hazard_fall_respawn"
     },
     {
       "failures": [],
-      "ms": 5082,
+      "ms": 5108,
       "passed": true,
       "suite": "test_world_systems",
       "test": "test_boss_defeat_restores_core"
     },
     {
       "failures": [],
-      "ms": 912,
+      "ms": 902,
       "passed": true,
       "suite": "test_flow",
       "test": "test_main_menu_loads"
     },
     {
       "failures": [],
-      "ms": 2674,
+      "ms": 2772,
       "passed": true,
       "suite": "test_flow",
       "test": "test_new_game_intro_skip_reaches_hub"
     },
     {
       "failures": [],
-      "ms": 712,
+      "ms": 798,
       "passed": true,
       "suite": "test_flow",
       "test": "test_level_transition_and_pause"
@@ -419,14 +419,14 @@
     },
     {
       "failures": [],
-      "ms": 1,
+      "ms": 0,
       "passed": true,
       "suite": "test_flow",
       "test": "test_corrupt_save_menu_path"
     },
     {
       "failures": [],
-      "ms": 609,
+      "ms": 703,
       "passed": true,
       "suite": "test_flow",
       "test": "test_postgame_load_into_hub"

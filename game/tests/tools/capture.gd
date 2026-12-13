@@ -25,7 +25,21 @@ func _ready() -> void:
 		await get_tree().process_frame
 	var idx: int = 0
 	for y: String in yaws:
-		if y != "" and inst.get("camera_rig") != null:
+		if y.begins_with("aerial"):
+			# Bird's-eye view: high behind the spawn, looking across the level.
+			var sp: Vector3 = inst.get("spawn_point") if inst.get("spawn_point") != null else Vector3.ZERO
+			var yaw_a: float = deg_to_rad(float(y.substr(6))) if y.length() > 6 else 0.0
+			var cam := Camera3D.new()
+			cam.far = 900.0
+			cam.fov = 70.0
+			inst.add_child(cam)
+			var back := Vector3(sin(yaw_a), 0, cos(yaw_a))
+			cam.global_position = sp + back * 55.0 + Vector3.UP * 42.0
+			cam.look_at(sp - back * 40.0, Vector3.UP)
+			cam.make_current()
+			for i: int in 6:
+				await get_tree().process_frame
+		elif y != "" and inst.get("camera_rig") != null:
 			(inst.get("camera_rig") as Node3D).set("yaw", deg_to_rad(float(y)))
 			for i: int in 20:
 				await get_tree().process_frame

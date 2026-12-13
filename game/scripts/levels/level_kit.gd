@@ -183,7 +183,9 @@ func prop(prop_name: String, pos: Vector3, rot_y: float = 0.0, scale: float = 1.
 		body.add_child(cs)
 		body.position = pos
 		body.rotation.y = deg_to_rad(rot_y)
+		body.add_to_group(&"decor_solid")
 		_geo_parent().add_child(body)
+		n.set_meta(&"solid_body", body)
 	_add(n, decor_root)
 	return n
 
@@ -243,7 +245,9 @@ func _add_bounds_collider(n: Node3D, at: Vector3) -> void:
 	body.position = at
 	body.rotation = n.rotation
 	body.add_to_group(&"no_ledge")
+	body.add_to_group(&"decor_solid")
 	_geo_parent().add_child(body)
+	n.set_meta(&"solid_body", body)
 
 
 ## Grass/flower carpet using MultiMeshInstance3D (one draw call per type).

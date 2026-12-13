@@ -39,6 +39,11 @@ Legend: ✅ implemented and verified by automated tests or validator · 🟢 imp
 - ✅ Ending cinematic → credits → post-game hub; game-completed save state
 
 ## Milestone 7 — Polish
+- 🟢 Natural terrain (`TerrainBuilder`) for the hub and all 27 levels, generated from each level's geometry:
+  - Platforms become mesa tops with rock cliffs, and gaps become canyons with a river, sea, chocolate or lava below the kill plane.
+  - Hills and snow-capped (themed) mountain ranges rise further out.
+  - The hub sits in a valley ringed by cliffs and hills, with a winding river; the cliffs act as natural barriers.
+  - Decoration is scattered across the slopes.
 - 🟢 Toon shading family, wind foliage, stylized water with foam, sky with clouds, energy and collectible shaders, outlines on enemies, particles, MultiMesh grass, fog, glow, SSAO
 - 🟢 Juicy UI: animated buttons, focus navigation, controller support, high-contrast prompts, subtitle sizes
 - 🟢 Accessibility: subtitle size, high-contrast prompts, camera shake scale, reduced flashing, sprint toggle, extended timers, jump assist, navigation-hint arrow

@@ -44,7 +44,7 @@ func build(k: LevelKit) -> void:
 	var pylon_b: PoweredMover = k.mover(Vector3(10, -1.5, -4), Vector3(3, 3, 3), Vector3(0, 3.0, 0), {"top": gold, "side": deep})
 	k.puzzle("pylon_b", &"all", [slam_b], [pylon_b], {})
 	var pb := _point(k, Vector3(10, 0, -4), gold)
-	pylon_b.add_child.call_deferred(pb)
+	pb.reparent(pylon_b, false)
 	pb.position = Vector3(0, 1.5, 0)
 	_p1_points.append(pb)
 	# Point C: companion launch to the high shard.

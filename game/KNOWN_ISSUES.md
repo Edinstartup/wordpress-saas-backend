@@ -26,5 +26,9 @@ This list is intentionally candid. Items marked **PLACEHOLDER / TEMPORARY** are 
 - Dialogue in Bosnian/Serbian (primary) and English was written for this project; a native-speaker editorial pass is recommended.
 
 ## Minor
+- Natural terrain is generated procedurally around the hand-built levels; it isn't hand-sculpted.
+  - Hills and mountains are scenery; they can't be explored.
+  - The playable route is unchanged: the generator keeps every gameplay object, spark arc and route segment clear.
+  - The terrain stays out of the navigation mesh, so the companion never paths onto it.
 - Physics-interpolation warnings may print for cameras in headless test runs; they are harmless.
 - Some decorative props are placed by scatter raycasts and can occasionally overlap other decoration.

@@ -11,17 +11,17 @@
   },
   "engine": "4.8-stable (official)",
   "errors": 0,
-  "generated": "2026-12-13T01:29:30",
+  "generated": "2026-12-13T01:48:49",
   "levels": [
     {
       "errors": [],
       "kind": "hub",
       "level": "hub",
       "stats": {
-        "build_ms": 191.0,
+        "build_ms": 220.0,
         "checkpoints": 0,
-        "load_ms": 629,
-        "nodes": 658,
+        "load_ms": 537,
+        "nodes": 803,
         "route_points": 4,
         "sparks": 0,
         "tickets": 0
@@ -33,16 +33,16 @@
       "kind": "main",
       "level": "w1_l1",
       "stats": {
-        "build_ms": 109.0,
+        "build_ms": 151.0,
         "checkpoints": 1,
-        "load_ms": 233,
-        "nodes": 855,
+        "load_ms": 209,
+        "nodes": 1000,
         "route_points": 17,
         "sparks": 100,
         "tickets": 3
       },
       "warnings": [
-        "5 collectibles have no ground within 14 m below (e.g. (0.7, 3.6, -25.0), (15.2, 6.2, -69.4), (16.4, 6.5, -70.8))"
+        "4 collectibles have no ground within 14 m below (e.g. (15.2, 6.2, -69.4), (16.4, 6.5, -70.8), (17.6, 6.9, -72.2))"
       ]
     },
     {
@@ -50,10 +50,10 @@
       "kind": "main",
       "level": "w1_l2",
       "stats": {
-        "build_ms": 54.0,
+        "build_ms": 121.0,
         "checkpoints": 2,
-        "load_ms": 138,
-        "nodes": 820,
+        "load_ms": 162,
+        "nodes": 965,
         "route_points": 9,
         "sparks": 100,
         "tickets": 3
@@ -65,10 +65,10 @@
       "kind": "main",
       "level": "w1_l3",
       "stats": {
-        "build_ms": 78.0,
+        "build_ms": 110.0,
         "checkpoints": 3,
-        "load_ms": 168,
-        "nodes": 815,
+        "load_ms": 152,
+        "nodes": 960,
         "route_points": 18,
         "sparks": 100,
         "tickets": 3
@@ -80,10 +80,10 @@
       "kind": "boss",
       "level": "w1_boss",
       "stats": {
-        "build_ms": 18.0,
+        "build_ms": 90.0,
         "checkpoints": 1,
-        "load_ms": 132,
-        "nodes": 275,
+        "load_ms": 137,
+        "nodes": 420,
         "route_points": 1,
         "sparks": 0,
         "tickets": 0
@@ -95,10 +95,10 @@
       "kind": "challenge",
       "level": "w1_challenge",
       "stats": {
-        "build_ms": 13.0,
+        "build_ms": 64.0,
         "checkpoints": 1,
-        "load_ms": 135,
-        "nodes": 263,
+        "load_ms": 138,
+        "nodes": 408,
         "route_points": 2,
         "sparks": 20,
         "tickets": 0
@@ -112,10 +112,10 @@
       "kind": "main",
       "level": "w2_l1",
       "stats": {
-        "build_ms": 43.0,
+        "build_ms": 114.0,
         "checkpoints": 2,
-        "load_ms": 136,
-        "nodes": 764,
+        "load_ms": 159,
+        "nodes": 909,
         "route_points": 12,
         "sparks": 100,
         "tickets": 3
@@ -127,10 +127,10 @@
       "kind": "main",
       "level": "w2_l2",
       "stats": {
-        "build_ms": 59.0,
+        "build_ms": 108.0,
         "checkpoints": 1,
-        "load_ms": 158,
-        "nodes": 719,
+        "load_ms": 152,
+        "nodes": 864,
         "route_points": 9,
         "sparks": 100,
         "tickets": 3
@@ -142,10 +142,10 @@
       "kind": "main",
       "level": "w2_l3",
       "stats": {
-        "build_ms": 25.0,
+        "build_ms": 90.0,
         "checkpoints": 2,
-        "load_ms": 137,
-        "nodes": 679,
+        "load_ms": 134,
+        "nodes": 824,
         "route_points": 11,
         "sparks": 100,
         "tickets": 3
@@ -159,10 +159,10 @@
       "kind": "boss",
       "level": "w2_boss",
       "stats": {
-        "build_ms": 11.0,
+        "build_ms": 71.0,
         "checkpoints": 1,
-        "load_ms": 134,
-        "nodes": 237,
+        "load_ms": 122,
+        "nodes": 382,
         "route_points": 1,
         "sparks": 0,
         "tickets": 0
@@ -174,10 +174,10 @@
       "kind": "challenge",
       "level": "w2_challenge",
       "stats": {
-        "build_ms": 17.0,
+        "build_ms": 88.0,
         "checkpoints": 1,
-        "load_ms": 126,
-        "nodes": 209,
+        "load_ms": 139,
+        "nodes": 354,
         "route_points": 2,
         "sparks": 10,
         "tickets": 0
@@ -189,10 +189,10 @@
       "kind": "main",
       "level": "w3_l1",
       "stats": {
-        "build_ms": 23.0,
+        "build_ms": 99.0,
         "checkpoints": 2,
-        "load_ms": 133,
-        "nodes": 678,
+        "load_ms": 147,
+        "nodes": 823,
         "route_points": 9,
         "sparks": 100,
         "tickets": 3
@@ -206,10 +206,10 @@
       "kind": "main",
       "level": "w3_l2",
       "stats": {
-        "build_ms": 17.0,
+        "build_ms": 104.0,
         "checkpoints": 2,
-        "load_ms": 133,
-        "nodes": 636,
+        "load_ms": 148,
+        "nodes": 781,
         "route_points": 7,
         "sparks": 100,
         "tickets": 3
@@ -223,10 +223,10 @@
       "kind": "main",
       "level": "w3_l3",
       "stats": {
-        "build_ms": 26.0,
+        "build_ms": 94.0,
         "checkpoints": 2,
-        "load_ms": 132,
-        "nodes": 692,
+        "load_ms": 136,
+        "nodes": 837,
         "route_points": 15,
         "sparks": 100,
         "tickets": 3
@@ -240,10 +240,10 @@
       "kind": "boss",
       "level": "w3_boss",
       "stats": {
-        "build_ms": 6.0,
+        "build_ms": 63.0,
         "checkpoints": 1,
-        "load_ms": 130,
-        "nodes": 177,
+        "load_ms": 132,
+        "nodes": 322,
         "route_points": 1,
         "sparks": 0,
         "tickets": 0
@@ -255,10 +255,10 @@
       "kind": "challenge",
       "level": "w3_challenge",
       "stats": {
-        "build_ms": 5.0,
+        "build_ms": 67.0,
         "checkpoints": 1,
-        "load_ms": 134,
-        "nodes": 225,
+        "load_ms": 129,
+        "nodes": 370,
         "route_points": 2,
         "sparks": 14,
         "tickets": 0
@@ -270,10 +270,10 @@
       "kind": "main",
       "level": "w4_l1",
       "stats": {
-        "build_ms": 30.0,
+        "build_ms": 106.0,
         "checkpoints": 2,
-        "load_ms": 128,
-        "nodes": 733,
+        "load_ms": 157,
+        "nodes": 878,
         "route_points": 8,
         "sparks": 100,
         "tickets": 3
@@ -285,10 +285,10 @@
       "kind": "main",
       "level": "w4_l2",
       "stats": {
-        "build_ms": 20.0,
+        "build_ms": 94.0,
         "checkpoints": 2,
-        "load_ms": 135,
-        "nodes": 731,
+        "load_ms": 138,
+        "nodes": 876,
         "route_points": 10,
         "sparks": 100,
         "tickets": 3
@@ -302,10 +302,10 @@
       "kind": "main",
       "level": "w4_l3",
       "stats": {
-        "build_ms": 18.0,
+        "build_ms": 95.0,
         "checkpoints": 2,
-        "load_ms": 138,
-        "nodes": 710,
+        "load_ms": 142,
+        "nodes": 855,
         "route_points": 6,
         "sparks": 100,
         "tickets": 3
@@ -317,10 +317,10 @@
       "kind": "boss",
       "level": "w4_boss",
       "stats": {
-        "build_ms": 9.0,
+        "build_ms": 81.0,
         "checkpoints": 1,
-        "load_ms": 132,
-        "nodes": 192,
+        "load_ms": 125,
+        "nodes": 337,
         "route_points": 1,
         "sparks": 0,
         "tickets": 0
@@ -332,10 +332,10 @@
       "kind": "challenge",
       "level": "w4_challenge",
       "stats": {
-        "build_ms": 9.0,
+        "build_ms": 73.0,
         "checkpoints": 0,
-        "load_ms": 124,
-        "nodes": 196,
+        "load_ms": 136,
+        "nodes": 341,
         "route_points": 2,
         "sparks": 9,
         "tickets": 0
@@ -347,10 +347,10 @@
       "kind": "main",
       "level": "w5_l1",
       "stats": {
-        "build_ms": 30.0,
+        "build_ms": 101.0,
         "checkpoints": 2,
-        "load_ms": 136,
-        "nodes": 721,
+        "load_ms": 151,
+        "nodes": 866,
         "route_points": 8,
         "sparks": 100,
         "tickets": 3
@@ -364,10 +364,10 @@
       "kind": "main",
       "level": "w5_l2",
       "stats": {
-        "build_ms": 21.0,
+        "build_ms": 92.0,
         "checkpoints": 2,
-        "load_ms": 129,
-        "nodes": 722,
+        "load_ms": 139,
+        "nodes": 867,
         "route_points": 8,
         "sparks": 100,
         "tickets": 3
@@ -381,10 +381,10 @@
       "kind": "main",
       "level": "w5_l3",
       "stats": {
-        "build_ms": 21.0,
+        "build_ms": 87.0,
         "checkpoints": 3,
-        "load_ms": 140,
-        "nodes": 721,
+        "load_ms": 136,
+        "nodes": 866,
         "route_points": 11,
         "sparks": 100,
         "tickets": 3
@@ -398,10 +398,10 @@
       "kind": "boss",
       "level": "w5_boss",
       "stats": {
-        "build_ms": 6.0,
+        "build_ms": 68.0,
         "checkpoints": 1,
-        "load_ms": 120,
-        "nodes": 181,
+        "load_ms": 124,
+        "nodes": 326,
         "route_points": 1,
         "sparks": 0,
         "tickets": 0
@@ -413,10 +413,10 @@
       "kind": "challenge",
       "level": "w5_challenge",
       "stats": {
-        "build_ms": 5.0,
+        "build_ms": 62.0,
         "checkpoints": 1,
-        "load_ms": 138,
-        "nodes": 186,
+        "load_ms": 132,
+        "nodes": 331,
         "route_points": 2,
         "sparks": 6,
         "tickets": 0
@@ -428,10 +428,10 @@
       "kind": "finale",
       "level": "finale",
       "stats": {
-        "build_ms": 15.0,
+        "build_ms": 94.0,
         "checkpoints": 2,
-        "load_ms": 133,
-        "nodes": 409,
+        "load_ms": 153,
+        "nodes": 554,
         "route_points": 6,
         "sparks": 16,
         "tickets": 0
