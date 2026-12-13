@@ -30,6 +30,7 @@ var _level: Node
 var _heart_tex_full: Texture2D
 var _heart_tex_empty: Texture2D
 var _portraits: Dictionary = {}
+var _nav_arrow: Label
 
 
 func _ready() -> void:
@@ -46,6 +47,20 @@ func _ready() -> void:
 	_build_top_right()
 	_build_bottom()
 	_build_boss()
+	_nav_arrow = Label.new()
+	_nav_arrow.text = "➤"
+	_nav_arrow.add_theme_font_size_override("font_size", 46)
+	_nav_arrow.add_theme_color_override("font_color", Color("ffd35c"))
+	_nav_arrow.add_theme_color_override("font_outline_color", UITheme.C_INK)
+	_nav_arrow.add_theme_constant_override("outline_size", 10)
+	_nav_arrow.anchor_left = 0.5
+	_nav_arrow.anchor_right = 0.5
+	_nav_arrow.offset_left = -24
+	_nav_arrow.offset_top = 150
+	_nav_arrow.size = Vector2(48, 56)
+	_nav_arrow.pivot_offset = Vector2(24, 28)
+	_nav_arrow.visible = false
+	_root.add_child(_nav_arrow)
 	EventBus.health_changed.connect(_on_health)
 	EventBus.collectible_collected.connect(_on_collect)
 	EventBus.active_character_changed.connect(_on_switch)
@@ -338,6 +353,31 @@ func _on_prompt(text: String, vis: bool) -> void:
 		_prompt.add_theme_stylebox_override("panel", UITheme.panel_box(Color(1, 0.96, 0.88, 0.95), UITheme.C_INK, 22, 4))
 
 
+## Accessibility navigation hint: arrow toward the nearest exit portal.
+func _update_nav_arrow(a: GameCharacter) -> void:
+	var on: bool = SettingsManager.get_bool("accessibility", "navigation_hints") and not GameManager.in_cinematic
+	var exits: Array[Node] = get_tree().get_nodes_in_group(&"exits")
+	if not on or exits.is_empty():
+		_nav_arrow.visible = false
+		return
+	var best: Node3D = null
+	var bd: float = INF
+	for e: Node in exits:
+		var d: float = (e as Node3D).global_position.distance_to(a.global_position)
+		if d < bd:
+			bd = d
+			best = e as Node3D
+	var cam: Camera3D = get_viewport().get_camera_3d()
+	if best == null or cam == null or bd < 6.0:
+		_nav_arrow.visible = false
+		return
+	var to: Vector3 = best.global_position - a.global_position
+	var fwd: Vector3 = -cam.global_basis.z
+	var ang: float = atan2(to.x, to.z) - atan2(fwd.x, fwd.z)
+	_nav_arrow.visible = true
+	_nav_arrow.rotation = -ang - PI * 0.5
+
+
 func show_hint(text: String, duration: float) -> void:
 	_hint_label.text = "[center]%s[/center]" % TriggerZone._format_hint(text)
 	_hint.visible = true
@@ -376,6 +416,7 @@ func _process(delta: float) -> void:
 				hint = h
 				break
 	_ability_label.text = hint
+	_update_nav_arrow(a)
 	_breath.visible = a.underwater
 	_breath.max_value = a.config.breath_time
 	_breath.value = a.breath

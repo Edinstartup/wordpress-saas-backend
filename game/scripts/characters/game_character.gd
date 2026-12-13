@@ -253,6 +253,9 @@ func _normal_process(delta: float) -> void:
 	var accel: float = config.ground_acceleration if desired.length() > hv.length() * 0.9 else config.ground_deceleration
 	if not on_floor:
 		accel *= config.air_control
+		# No input in the air: keep momentum (light drag) instead of braking.
+		if mag < 0.05:
+			accel *= 0.08
 		# Precision air brake while holding focus (Ćaki precision jump).
 		if intent.focus_held and abilities.has(&"precision"):
 			accel *= 1.6
@@ -358,10 +361,11 @@ func _on_slippery() -> bool:
 func _try_step_up(delta: float) -> void:
 	if not is_on_floor() or state != State.NORMAL:
 		return
-	var hv: Vector3 = horizontal_velocity()
-	if hv.length() < 0.5:
+	# Probe along the input direction: after being blocked by a step the slid
+	# velocity is ~0, so velocity alone can't detect the step.
+	if intent.move.length() < 0.2:
 		return
-	var motion: Vector3 = hv * delta
+	var motion: Vector3 = intent.move.normalized() * maxf(horizontal_velocity().length(), 3.0) * delta
 	var from: Transform3D = global_transform
 	if not test_move(from, motion):
 		return
@@ -369,13 +373,17 @@ func _try_step_up(delta: float) -> void:
 	if test_move(from, up):
 		return
 	var raised: Transform3D = from.translated(up)
-	if test_move(raised, motion * 2.0):
+	# Advance far enough that the capsule's bottom is over the step.
+	var fwd: Vector3 = intent.move.normalized() * (config.radius + 0.12)
+	if test_move(raised, fwd):
 		return
-	# Make sure there is floor to stand on after stepping.
-	var stepped: Transform3D = raised.translated(motion * 2.0)
+	var stepped: Transform3D = raised.translated(fwd)
 	var col := KinematicCollision3D.new()
 	if test_move(stepped, -up * 1.05, col) and col.get_normal().y > 0.7:
-		global_position.y += config.step_height - col.get_travel().length() + 0.02
+		var drop: float = col.get_travel().length()
+		if drop < config.step_height - 0.03:
+			# Land on the step (it is higher than where we stand).
+			global_position = stepped.origin + Vector3.DOWN * (drop - 0.02)
 
 
 func _post_move(delta: float) -> void:

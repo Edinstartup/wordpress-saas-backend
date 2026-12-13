@@ -47,6 +47,8 @@ BARK_FALL_CAKI,To se ne računa!,That doesn't count!
 BARK_FALL_DEFKO,Ups! Gravitacija me voli.,Oops! Gravity loves me.
 BARK_FOLLOW_CAKI,Iza tebe sam!,Right behind you!
 BARK_FOLLOW_DEFKO,"Čekaj me, imam kratke noge!","Wait for me, my legs are short!"
+BARK_HAT_GRANDPA,"Moj šešir! Lebdi gore na krovu kod tornja. Ko mi ga donese, dobiće bombone!",My hat! It's floating on the roof by the tower. Whoever brings it back gets sweets!
+BARK_HAT_THANKS,"Šešir! Hvala, djeco. Evo vam srce za put.","My hat! Thank you, kids. Here's a heart for the road."
 BARK_HURT_CAKI,Au! Hej!,Ow! Hey!
 BARK_HURT_DEFKO,Uh! Nije boljelo. Malo.,Oof! Didn't hurt. Much.
 BARK_IDLE_CAKI_1,Hoćemo li danas ili sutra?,Are we going today or tomorrow?
@@ -416,6 +418,7 @@ SET_EXT_TIMERS,Produženi tajmeri zagonetki,Extended puzzle timers
 SET_FPS_LIMIT,Ograničenje FPS,FPS limit
 SET_FULLSCREEN,Cijeli ekran,Fullscreen
 SET_FXAA,FXAA,FXAA
+SET_GOLDEN_OUTFIT,Zlatna odjeća (nagrada za 30 karata),Golden outfits (30-ticket reward)
 SET_HC_PROMPTS,Visokokontrastni indikatori,High-contrast prompts
 SET_HIGH,Visoko,High
 SET_INVERT_X,Obrni horizontalnu osu,Invert horizontal axis

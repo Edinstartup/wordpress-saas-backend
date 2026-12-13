@@ -85,6 +85,8 @@ func _load_model() -> void:
 		model.scale = Vector3.ONE * model_scale
 		_pivot.add_child(model)
 		MaterialLibrary.toonify(model)
+		_apply_outfit()
+		EventBus.settings_applied.connect(_apply_outfit)
 		anim_player = _find_anim_player(model)
 		if anim_player != null:
 			_anims = anim_player.get_animation_list()
@@ -97,6 +99,30 @@ func _load_model() -> void:
 	else:
 		is_proxy = true
 		_build_proxy()
+
+
+## Golden Ticket reward: golden outfit variants (hoodie / cap+overalls).
+func _apply_outfit() -> void:
+	if model == null:
+		return
+	var golden: bool = SettingsManager.get_bool("gameplay", "golden_outfit") and ProgressionManager.total_tickets() >= 30
+	for n: Node in model.find_children("*", "MeshInstance3D", true, false):
+		var mi := n as MeshInstance3D
+		for s: int in mi.mesh.get_surface_count():
+			var base: Material = mi.mesh.surface_get_material(s)
+			if base == null:
+				continue
+			var nm: String = base.resource_name
+			if nm in ["M_HoodieOrange", "M_CapRed", "M_OverallsGreen"]:
+				if golden:
+					var gm: StandardMaterial3D = (mi.get_surface_override_material(s) as StandardMaterial3D).duplicate() if mi.get_surface_override_material(s) is StandardMaterial3D else MaterialLibrary.toon(Color.WHITE).duplicate()
+					gm.albedo_color = Color("ffcf40") if nm != "M_OverallsGreen" else Color("8e6cff")
+					gm.metallic = 0.3
+					gm.emission_enabled = true
+					gm.emission = gm.albedo_color * 0.15
+					mi.set_surface_override_material(s, gm)
+				else:
+					mi.set_surface_override_material(s, MaterialLibrary._convert(base as StandardMaterial3D, 0.0))
 
 
 func _find_anim_player(n: Node) -> AnimationPlayer:

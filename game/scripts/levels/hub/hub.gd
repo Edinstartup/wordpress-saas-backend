@@ -153,6 +153,26 @@ func build(k: LevelKit) -> void:
 			var tk: Node3D = Props.instance("golden_ticket")
 			tk.position = ped.position + Vector3.UP * 1.3
 			k.decor_root.add_child(tk)
+	# Challenge trophies (cosmetic reward for completing bonus challenges).
+	var ti: int = 0
+	for id: StringName in LevelCatalog.LEVELS:
+		if LevelCatalog.info(id)["kind"] != "challenge":
+			continue
+		var tp := Vector3(30.5, 0, 4.0 + ti * 2.2)
+		var ped := MeshInstance3D.new()
+		ped.mesh = MeshFactory.rounded_cylinder(0.6, 0.8, 0.12)
+		ped.material_override = MaterialLibrary.toon(Color("5a3a78"))
+		ped.position = tp
+		k.decor_root.add_child(ped)
+		if ProgressionManager.is_level_complete(id):
+			var trophy: Node3D = Props.instance("dimensional_core")
+			trophy.position = tp + Vector3.UP * 0.8
+			trophy.scale = Vector3(0.7, 0.7, 0.7)
+			MaterialLibrary.toonify(trophy)
+			for mi: Node in trophy.find_children("*", "MeshInstance3D", true, false):
+				(mi as MeshInstance3D).material_override = MaterialLibrary.collectible(Color("ffd35c"), Color("ffb020"), 1.0)
+			k.decor_root.add_child(trophy)
+		ti += 1
 	# --- Canal + bridges ---------------------------------------------------------------------
 	k.slab(Vector3(0, -2.0, 20), Vector2(12, 4), 1.0, {"top": Color("8a7a5a"), "side": Color("6b5a3a")})
 	k.water(Vector3(-6, -2.0, 18), Vector3(12, 1.5, 4))
@@ -181,7 +201,20 @@ func build(k: LevelKit) -> void:
 	# --- NPCs (progress-dependent) ---------------------------------------------------------------
 	k.npc("npc_mayor", Vector3(3, 0.2, 6), 200, &"mayor", &"hub_core_1" if _stage >= 1 else &"hub_welcome", [], ["BARK_NPC_TOWN_1", "BARK_NPC_TOWN_3"])
 	if _stage >= 1:
-		k.npc("npc_citizen_b", Vector3(-12, 0.2, 2), 90, &"grandpa", &"hub_core_4" if _stage >= 4 else &"", [Vector3(0, 0, 0), Vector3(0, 0, 6)], ["BARK_NPC_TOWN_2", "BARK_NPC_TOWN_6"])
+		var hat_done: bool = ProgressionManager.has_flag(&"side_hat_done")
+		k.npc("npc_citizen_b", Vector3(-12, 0.2, 2), 90, &"grandpa", &"hub_core_4" if _stage >= 4 else &"", [Vector3(0, 0, 0), Vector3(0, 0, 6)], ["BARK_NPC_TOWN_6"] if hat_done else ["BARK_HAT_GRANDPA"])
+		# Side objective: return Grandpa Đuro's floating hat from the rooftop room.
+		if not hat_done:
+			var hat: Liftable = k.liftable(Vector3(-35, 5.4, 25.5), 0, Color(0, 0, 0, 0), &"hat", "@top_hat")
+			hat.box_size = Vector3(0.8, 0.5, 0.8)
+			var hat_socket: ObjectSocket = k.socket(Vector3(-13, 0.2, -1.5), Color(0, 0, 0, 0), &"hat")
+			hat_socket.changed.connect(func(on: bool) -> void:
+				if on and not ProgressionManager.has_flag(&"side_hat_done"):
+					ProgressionManager.set_flag(&"side_hat_done")
+					DialogueManager.bark(&"grandpa", "BARK_HAT_THANKS", 3.0)
+					Effects.confetti(hat_socket.global_position + Vector3.UP * 2.0, 30)
+					k.heart(hat_socket.global_position + Vector3(1.5, 0, 0))
+					GameManager.autosave())
 	if _stage >= 2:
 		k.npc("npc_citizen_c", Vector3(6, 0.2, -12), 0, &"kid", &"", [Vector3(0, 0, 0), Vector3(6, 0, 0), Vector3(6, 0, 4)], ["BARK_NPC_TOWN_5"])
 	if _stage >= 3:

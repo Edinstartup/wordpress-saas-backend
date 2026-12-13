@@ -1,0 +1,436 @@
+{
+  "asserts": 613,
+  "engine": "4.8-stable (official)",
+  "failed": 0,
+  "generated": "2026-12-13T00:25:28",
+  "results": [
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_roundtrip"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_backup_and_corruption_recovery"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_checksum_tamper_detected"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_migration_v1"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_delete_and_summary"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_save",
+      "test": "test_progression_save_load"
+    },
+    {
+      "failures": [],
+      "ms": 2,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_settings_persist"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_audio_bus_volume_applied"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_preset"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_rebind_and_conflict"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_event_serialization"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_settings_input",
+      "test": "test_prompts_exist"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_progression",
+      "test": "test_catalog_totals"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_progression",
+      "test": "test_duplicate_prevention"
+    },
+    {
+      "failures": [],
+      "ms": 0,
+      "passed": true,
+      "suite": "test_progression",
+      "test": "test_unlock_chain"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_progression",
+      "test": "test_abilities_order"
+    },
+    {
+      "failures": [],
+      "ms": 2,
+      "passed": true,
+      "suite": "test_progression",
+      "test": "test_completion_bounds"
+    },
+    {
+      "failures": [],
+      "ms": 3,
+      "passed": true,
+      "suite": "test_localization",
+      "test": "test_all_keys_have_both_languages"
+    },
+    {
+      "failures": [],
+      "ms": 2,
+      "passed": true,
+      "suite": "test_localization",
+      "test": "test_dialogue_keys_exist"
+    },
+    {
+      "failures": [],
+      "ms": 2,
+      "passed": true,
+      "suite": "test_localization",
+      "test": "test_bosnian_glyphs_in_fonts"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_localization",
+      "test": "test_locale_switch"
+    },
+    {
+      "failures": [],
+      "ms": 4211,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_jump_heights"
+    },
+    {
+      "failures": [],
+      "ms": 1766,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_variable_jump_height"
+    },
+    {
+      "failures": [],
+      "ms": 1181,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_coyote_time"
+    },
+    {
+      "failures": [],
+      "ms": 1131,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_jump_buffer"
+    },
+    {
+      "failures": [],
+      "ms": 2383,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_double_jump"
+    },
+    {
+      "failures": [],
+      "ms": 2345,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_defko_has_no_double_jump"
+    },
+    {
+      "failures": [],
+      "ms": 2888,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_run_speeds_and_sprint"
+    },
+    {
+      "failures": [],
+      "ms": 3823,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_frame_rate_independence"
+    },
+    {
+      "failures": [],
+      "ms": 3888,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_step_climb_and_moving_platform"
+    },
+    {
+      "failures": [],
+      "ms": 1941,
+      "passed": true,
+      "suite": "test_movement",
+      "test": "test_ledge_grab_and_climb"
+    },
+    {
+      "failures": [],
+      "ms": 1072,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_wall_jump"
+    },
+    {
+      "failures": [],
+      "ms": 978,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_air_dash"
+    },
+    {
+      "failures": [],
+      "ms": 2286,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_ground_slam_breaks_floor"
+    },
+    {
+      "failures": [],
+      "ms": 1958,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_charge_breaks_barrier"
+    },
+    {
+      "failures": [],
+      "ms": 3551,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_lift_and_throw_into_socket"
+    },
+    {
+      "failures": [],
+      "ms": 1056,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_caki_cannot_lift_heavy"
+    },
+    {
+      "failures": [],
+      "ms": 3098,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_push_block_onto_plate"
+    },
+    {
+      "failures": [],
+      "ms": 6878,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_crawl_tunnel_caki_only"
+    },
+    {
+      "failures": [],
+      "ms": 2713,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_grapple"
+    },
+    {
+      "failures": [],
+      "ms": 3559,
+      "passed": true,
+      "suite": "test_abilities",
+      "test": "test_companion_launch_switches_to_caki"
+    },
+    {
+      "failures": [],
+      "ms": 1110,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_switching_preserves_state"
+    },
+    {
+      "failures": [],
+      "ms": 883,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_switch_denied_in_cinematic"
+    },
+    {
+      "failures": [],
+      "ms": 6221,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_companion_follows"
+    },
+    {
+      "failures": [],
+      "ms": 7714,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_companion_stay_and_follow_commands"
+    },
+    {
+      "failures": [],
+      "ms": 3634,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_companion_recovers_when_far"
+    },
+    {
+      "failures": [],
+      "ms": 3629,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_companion_holds_plate_when_switched_away"
+    },
+    {
+      "failures": [],
+      "ms": 4710,
+      "passed": true,
+      "suite": "test_party_companion",
+      "test": "test_companion_assist_command"
+    },
+    {
+      "failures": [],
+      "ms": 1329,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_plate_weights"
+    },
+    {
+      "failures": [],
+      "ms": 3885,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_puzzle_gate_and_reset"
+    },
+    {
+      "failures": [],
+      "ms": 1931,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_collectible_persistence"
+    },
+    {
+      "failures": [],
+      "ms": 4844,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_health_damage_and_knockout"
+    },
+    {
+      "failures": [],
+      "ms": 3224,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_hazard_fall_respawn"
+    },
+    {
+      "failures": [],
+      "ms": 5078,
+      "passed": true,
+      "suite": "test_world_systems",
+      "test": "test_boss_defeat_restores_core"
+    },
+    {
+      "failures": [],
+      "ms": 902,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_main_menu_loads"
+    },
+    {
+      "failures": [],
+      "ms": 2623,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_new_game_intro_skip_reaches_hub"
+    },
+    {
+      "failures": [],
+      "ms": 695,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_level_transition_and_pause"
+    },
+    {
+      "failures": [],
+      "ms": 2000,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_dialogue_progression"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_full_campaign_progression"
+    },
+    {
+      "failures": [],
+      "ms": 1,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_corrupt_save_menu_path"
+    },
+    {
+      "failures": [],
+      "ms": 587,
+      "passed": true,
+      "suite": "test_flow",
+      "test": "test_postgame_load_into_hub"
+    }
+  ],
+  "tests": 61
+}

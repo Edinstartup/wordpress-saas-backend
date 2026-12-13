@@ -34,7 +34,8 @@ func _throw() -> void:
 		var tpos: Vector3 = target.global_position
 		if target.has_method("throw_aim_point"):
 			tpos = target.call("throw_aim_point") as Vector3
-		v = Effects.ballistic_velocity(origin, tpos, 22.0, 1.2)
+		var g: float = float(ProjectSettings.get_setting("physics/3d/default_gravity", 9.8))
+		v = Effects.ballistic_velocity(origin, tpos, g, 1.2)
 		var flat: Vector3 = Vector3(v.x, 0, v.z)
 		if flat.length() > 0.1:
 			character.facing = flat.normalized()

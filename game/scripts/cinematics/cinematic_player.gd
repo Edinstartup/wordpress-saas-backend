@@ -32,6 +32,7 @@ var _prev_camera: Camera3D = null
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	camera = Camera3D.new()
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	camera.fov = 55.0
 	camera.far = 800.0
 	add_child(camera)

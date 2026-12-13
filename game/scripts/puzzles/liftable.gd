@@ -40,13 +40,35 @@ func _ready() -> void:
 	bs.size = box_size
 	shape.shape = bs
 	add_child(shape)
-	_visual = Props.instance(prop_name)
+	if prop_name == "@top_hat":
+		_visual = _top_hat()
+	else:
+		_visual = Props.instance(prop_name)
 	_visual.position.y = -box_size.y * 0.5
 	add_child(_visual)
 	if color.a > 0.0:
 		for mi: Node in _visual.find_children("*", "MeshInstance3D", true, false):
 			(mi as MeshInstance3D).material_override = MaterialLibrary.toon(color, 0.25)
 	body_entered.connect(_on_hit)
+
+
+func _top_hat() -> Node3D:
+	var n := Node3D.new()
+	var brim := MeshInstance3D.new()
+	brim.mesh = MeshFactory.rounded_cylinder(0.42, 0.06, 0.03, 24)
+	brim.material_override = MaterialLibrary.toon(Color("3a2a52"))
+	n.add_child(brim)
+	var crown := MeshInstance3D.new()
+	crown.mesh = MeshFactory.rounded_cylinder(0.26, 0.45, 0.06, 24)
+	crown.position.y = 0.05
+	crown.material_override = MaterialLibrary.toon(Color("3a2a52"))
+	n.add_child(crown)
+	var band := MeshInstance3D.new()
+	band.mesh = MeshFactory.rounded_cylinder(0.27, 0.08, 0.02, 24)
+	band.position.y = 0.1
+	band.material_override = MaterialLibrary.toon(Color("e2725b"))
+	n.add_child(band)
+	return n
 
 
 func can_interact(c: GameCharacter) -> bool:

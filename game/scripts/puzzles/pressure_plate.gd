@@ -29,16 +29,6 @@ func _ready() -> void:
 	_top.position.y = 0.06
 	_top.material_override = _plate_mat(false)
 	add_child(_top)
-	var body := StaticBody3D.new()
-	body.collision_layer = GameCharacter.LAYER_WORLD
-	var bs := CollisionShape3D.new()
-	var cyl := CylinderShape3D.new()
-	cyl.radius = radius + 0.15
-	cyl.height = 0.14
-	bs.shape = cyl
-	bs.position.y = 0.07
-	body.add_child(bs)
-	add_child(body)
 	_area = Area3D.new()
 	_area.collision_layer = 0
 	_area.collision_mask = GameCharacter.LAYER_CHARACTERS | GameCharacter.LAYER_MOVABLES

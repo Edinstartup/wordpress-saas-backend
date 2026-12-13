@@ -39,6 +39,7 @@ var _parts: Dictionary = {}
 var _exclaim: Label3D
 var _touch: Area3D
 var _hover_base: float = 0.0
+static var _last_enemy_bark: int = -100000
 
 
 func _ready() -> void:
@@ -173,6 +174,14 @@ func _set_state(s: S) -> void:
 	match s:
 		S.ALERT:
 			AudioManager.play_sfx_3d("enemy_alert", global_position, -4.0)
+			var now: int = Time.get_ticks_msec()
+			if now - _last_enemy_bark > 20000:
+				_last_enemy_bark = now
+				var lvl: Node = get_tree().get_first_node_in_group(&"level")
+				var party: Party = lvl.get("party") as Party if lvl != null else null
+				if party != null and party.companion() != null:
+					var cid: String = String(party.companion().character_id).to_upper()
+					DialogueManager.bark(party.companion().character_id, "BARK_ENEMY_" + cid, 1.8)
 		S.TELEGRAPH:
 			AudioManager.play_sfx_3d("enemy_telegraph", global_position, -2.0)
 			_exclaim.modulate = Color("ffd35c")

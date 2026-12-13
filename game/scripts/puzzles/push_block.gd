@@ -39,7 +39,8 @@ func push(axis: Vector3, speed: float, delta: float) -> bool:
 	if a.length() < 0.5:
 		return false
 	var motion: Vector3 = a.normalized() * speed * delta
-	if test_move(global_transform, motion):
+	# Test slightly raised so resting floor contact doesn't count as an obstacle.
+	if test_move(global_transform.translated(Vector3.UP * 0.12), motion * 3.0):
 		return false
 	_push_v = a.normalized() * speed
 	_sound_t -= delta

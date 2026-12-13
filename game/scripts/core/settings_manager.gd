@@ -35,6 +35,7 @@ const DEFAULTS: Dictionary = {
 		"auto_recenter": true,
 		"vibration": true,
 		"tutorial_hints": true,
+		"golden_outfit": false,
 		"text_speed": 1.0,
 	},
 	"accessibility": {
@@ -43,7 +44,6 @@ const DEFAULTS: Dictionary = {
 		"camera_shake": 1.0,  # 0..1 multiplier
 		"reduced_flashing": false,
 		"sprint_toggle": false,
-		"companion_hold_toggle": false,
 		"extended_timers": false,
 		"jump_assist": false,
 		"navigation_hints": true,

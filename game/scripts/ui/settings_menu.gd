@@ -162,6 +162,10 @@ func _build_gameplay() -> void:
 	_toggle(v, "SET_AUTO_RECENTER", "gameplay", "auto_recenter")
 	_toggle(v, "SET_VIBRATION", "gameplay", "vibration")
 	_toggle(v, "SET_TUTORIALS", "gameplay", "tutorial_hints")
+	var outfit: CheckButton = _toggle(v, "SET_GOLDEN_OUTFIT", "gameplay", "golden_outfit")
+	if ProgressionManager.total_tickets() < 30:
+		outfit.disabled = true
+		outfit.tooltip_text = tr("UI_TICKETS_NEEDED") % 30
 	_slider(v, "SET_TEXT_SPEED", "gameplay", "text_speed", 0.5, 3.0, 0.1)
 
 

@@ -72,6 +72,7 @@ func _build_diorama() -> void:
 		if ap != null:
 			_play_loop(ap, String(spec[3]))
 	_cam = Camera3D.new()
+	_cam.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	_cam.fov = 50
 	add_child(_cam)
 	_cam.current = true
